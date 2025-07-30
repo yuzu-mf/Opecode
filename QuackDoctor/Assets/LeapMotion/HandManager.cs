@@ -5,6 +5,7 @@ using Leap;
 
 public class HandManager : MonoBehaviour
 {
+    //プロバイダーを設定している前提で使用できる
     [SerializeField] private LeapServiceProvider provider;
 
     //目的の指が伸びているか
