@@ -42,8 +42,8 @@ public class GotoSceneGameLauncher : MonoBehaviour, INetworkRunnerCallbacks
 
         // 1人目のプレイヤーには mocopi を割り当てる
         NetworkPrefabRef prefabToSpawn = (playerIndex == 1)
-            ? mocopiPlayerPrefab
-            : leapPlayerPrefab;
+            ? leapPlayerPrefab
+            : mocopiPlayerPrefab;
 
         // アバターの初期位置を計算する（半径5の円の内部のランダムな点）
         var rand = UnityEngine.Random.insideUnitCircle * 5f;
