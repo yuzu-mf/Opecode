@@ -13,6 +13,7 @@ namespace Mocopi.Receiver
     [RequireComponent(typeof(Animator))]
     public sealed class MocopiAvatar : MocopiAvatarBase
     {
+
         #region --Fields--
         /// <summary>
         /// Table of mocopi sensor bone information
@@ -280,6 +281,38 @@ namespace Mocopi.Receiver
         #endregion --Fields--
 
         #region --Properties--
+
+        // --- 上半身 ---
+        public Transform HeadTransform => bones.FirstOrDefault(b => b.BoneName == "head")?.Transform;
+        public Transform NeckTransform => bones.FirstOrDefault(b => b.BoneName == "neck_1")?.Transform;
+        public Transform ChestTransform => bones.FirstOrDefault(b => b.BoneName == "torso_5")?.Transform;
+        public Transform SpineTransform => bones.FirstOrDefault(b => b.BoneName == "torso_3")?.Transform;
+        public Transform HipsTransform => bones.FirstOrDefault(b => b.BoneName == "root")?.Transform;
+
+        // --- 左腕 ---
+        public Transform LeftShoulderTransform => bones.FirstOrDefault(b => b.BoneName == "l_shoulder")?.Transform;
+        public Transform LeftUpperArmTransform => bones.FirstOrDefault(b => b.BoneName == "l_up_arm")?.Transform;
+        public Transform LeftLowerArmTransform => bones.FirstOrDefault(b => b.BoneName == "l_low_arm")?.Transform;
+        public Transform LeftHandTransform => bones.FirstOrDefault(b => b.BoneName == "l_hand")?.Transform;
+
+        // --- 右腕 ---
+        public Transform RightShoulderTransform => bones.FirstOrDefault(b => b.BoneName == "r_shoulder")?.Transform;
+        public Transform RightUpperArmTransform => bones.FirstOrDefault(b => b.BoneName == "r_up_arm")?.Transform;
+        public Transform RightLowerArmTransform => bones.FirstOrDefault(b => b.BoneName == "r_low_arm")?.Transform;
+        public Transform RightHandTransform => bones.FirstOrDefault(b => b.BoneName == "r_hand")?.Transform;
+
+        // --- 左脚 ---
+        public Transform LeftUpperLegTransform => bones.FirstOrDefault(b => b.BoneName == "l_up_leg")?.Transform;
+        public Transform LeftLowerLegTransform => bones.FirstOrDefault(b => b.BoneName == "l_low_leg")?.Transform;
+        public Transform LeftFootTransform => bones.FirstOrDefault(b => b.BoneName == "l_foot")?.Transform;
+        public Transform LeftToesTransform => bones.FirstOrDefault(b => b.BoneName == "l_toes")?.Transform;
+
+        // --- 右脚 ---
+        public Transform RightUpperLegTransform => bones.FirstOrDefault(b => b.BoneName == "r_up_leg")?.Transform;
+        public Transform RightLowerLegTransform => bones.FirstOrDefault(b => b.BoneName == "r_low_leg")?.Transform;
+        public Transform RightFootTransform => bones.FirstOrDefault(b => b.BoneName == "r_foot")?.Transform;
+        public Transform RightToesTransform => bones.FirstOrDefault(b => b.BoneName == "r_toes")?.Transform;
+
         /// <summary>
         /// Animator
         /// </summary>
@@ -1165,7 +1198,7 @@ namespace Mocopi.Receiver
         /// </summary>
         private sealed class MocopiBone
         {
-            /// <summary>
+         /// <summary>
             /// Bone name
             /// </summary>
             public string BoneName;
