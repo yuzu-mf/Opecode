@@ -463,7 +463,68 @@ MonoBehaviour:
   leapPlayerPrefab:
     RawGuidValue: 2682fc0d1d7967545acc4483e0af25d6
   mocopiPlayerPrefab:
-    RawGuidValue: 02db752cc24821f488af1466e157c734
+    RawGuidValue: 4c5855e5034b0c748872deb3ba9afaa9
+--- !u!1001 &1222031688885857617
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 337210195627956446, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935734079322936993, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: m_Name
+      value: MocopiSimpleReceiver
+      objectReference: {fileID: 0}
+    - target: {fileID: 9019275399365743543, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
+      propertyPath: AvatarSettings.Array.data[0].MocopiAvatar
+      value: 
+      objectReference: {fileID: 5752961159778480259, guid: 11b68a76b1bf7454ea0f142429118e01, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a86d4068dac0fb04499b5c23ad446e8e, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -472,3 +533,4 @@ SceneRoots:
   - {fileID: 94468099}
   - {fileID: 1081110234}
   - {fileID: 1739411142}
+  - {fileID: 1222031688885857617}
