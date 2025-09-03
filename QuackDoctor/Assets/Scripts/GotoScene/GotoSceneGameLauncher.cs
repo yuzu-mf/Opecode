@@ -37,8 +37,10 @@ public class GotoSceneGameLauncher : MonoBehaviour, INetworkRunnerCallbacks
         if (!runner.IsServer)
             return;
 
+        // 現在のプレイヤー数を取得
         int playerIndex = runner.ActivePlayers.Count();
 
+        // 1人目のプレイヤーには mocopi を割り当てる
         NetworkPrefabRef prefabToSpawn = (playerIndex == 1)
             ? leapPlayerPrefab
             : mocopiPlayerPrefab;
@@ -47,7 +49,11 @@ public class GotoSceneGameLauncher : MonoBehaviour, INetworkRunnerCallbacks
         var rand = UnityEngine.Random.insideUnitCircle * 5f;
         var spawnPosition = new Vector3(rand.x, 0.5f, rand.y);
 
-        runner.Spawn(prefabToSpawn, spawnPosition, Quaternion.identity, player);
+        // プレイヤーをSpawn
+        var obj = runner.Spawn(prefabToSpawn, spawnPosition, Quaternion.identity, player);
+
+        // 入力権限を付与
+        obj.AssignInputAuthority(player);
     }
 
     void INetworkRunnerCallbacks.OnObjectExitAOI(NetworkRunner runner, NetworkObject obj, PlayerRef player) { }
