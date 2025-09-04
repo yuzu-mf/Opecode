@@ -42,8 +42,8 @@ public class GotoSceneGameLauncher : MonoBehaviour, INetworkRunnerCallbacks
 
         // 1人目のプレイヤーには mocopi を割り当てる
         NetworkPrefabRef prefabToSpawn = (playerIndex == 1)
-            ? leapPlayerPrefab
-            : mocopiPlayerPrefab;
+            ? mocopiPlayerPrefab
+            : leapPlayerPrefab;
 
         // アバターの初期位置を計算する（半径5の円の内部のランダムな点）
         var rand = UnityEngine.Random.insideUnitCircle * 5f;
@@ -54,6 +54,30 @@ public class GotoSceneGameLauncher : MonoBehaviour, INetworkRunnerCallbacks
 
         // 入力権限を付与
         obj.AssignInputAuthority(player);
+
+        // --- mocopiプレイヤーだった場合、MocopiSimpleReceiver に登録 ---
+        if (playerIndex == 1)
+        {
+            var mocopiAvatar = obj.GetComponentInChildren<Mocopi.Receiver.MocopiAvatar>();
+            Debug.Log($"Found avatar: {mocopiAvatar}, scene valid? {mocopiAvatar?.gameObject.scene.IsValid()}");
+            if (mocopiAvatar != null)
+            {
+                var receiver = FindObjectOfType<Mocopi.Receiver.MocopiSimpleReceiver>();
+                if (receiver != null)
+                {
+                    // ポート番号
+                    receiver.AddAvatar(mocopiAvatar, 12345);
+                    // 再起動
+                    receiver.StopReceiving();
+                    receiver.StartReceiving();
+                    Debug.Log("Mocopi: RestartReceiving!!");
+                }
+            }
+            else
+            {
+                Debug.LogWarning("Spawned mocopi player has no MocopiAvatar component!");
+            }
+        }
     }
 
     void INetworkRunnerCallbacks.OnObjectExitAOI(NetworkRunner runner, NetworkObject obj, PlayerRef player) { }

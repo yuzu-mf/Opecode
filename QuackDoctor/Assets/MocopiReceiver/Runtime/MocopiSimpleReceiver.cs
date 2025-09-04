@@ -198,6 +198,8 @@ namespace Mocopi.Receiver
         public void AddAvatar(MocopiAvatar mocopiAvatar, int port)
         {
             AvatarSettings.Add(new MocopiSimpleReceiverAvatarSettings(mocopiAvatar, port));
+            InitializeUdpReceiver(); // ★追加
+            UdpStart();              // ★追加（必要なら）
         }
         #endregion --Methods--
 
