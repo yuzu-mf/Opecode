@@ -360,6 +360,8 @@ namespace Mocopi.Receiver
             this.skeletonDefinitionData.PositionsZ = positionsZ;
 
             this.isSkeletonInitializeReserved = true;
+
+            Debug.Log("Mocopi: InitializeSkeleton called!!");
         }
 
         /// <summary>
