@@ -17007,7 +17007,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6652766784977874370}
   - component: {fileID: 2478356070748742635}
-  - component: {fileID: 1657724371236480585}
+  - component: {fileID: 2636006794248468813}
+  - component: {fileID: -4520515191542043107}
   m_Layer: 0
   m_Name: NetworkMocopi
   m_TagString: Untagged
@@ -17048,9 +17049,28 @@ MonoBehaviour:
   Flags: 262145
   NestedObjects: []
   NetworkedBehaviours:
-  - {fileID: 1657724371236480585}
+  - {fileID: 2636006794248468813}
+  - {fileID: -4520515191542043107}
   ForceRemoteRenderTimeframe: 0
---- !u!114 &1657724371236480585
+--- !u!114 &2636006794248468813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5061767858212673268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 108beba279aa9b548974f450d5e3d40c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _HeadRot: {x: 0, y: 0, z: 0, w: 0}
+  _LeftHandRot: {x: 0, y: 0, z: 0, w: 0}
+  _RightHandRot: {x: 0, y: 0, z: 0, w: 0}
+  head: {fileID: 5226342336919468718}
+  leftHand: {fileID: 2264403163979786095}
+  rightHand: {fileID: 8965268070175817361}
+--- !u!114 &-4520515191542043107
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

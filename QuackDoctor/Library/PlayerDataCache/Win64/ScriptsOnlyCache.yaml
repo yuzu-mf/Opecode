@@ -1,6 +1,8 @@
 ScriptsOnlyBuild:
   usedScripts:
     Assembly-CSharp:
+    - LeapSync
+    - MocopiSync
     - SABoneCollider
     - SABoneColliderBuilder
     - SABoneColliderChild
@@ -213,29 +215,29 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 18926}
     - Class: 114
-      Script: {instanceID: 19582}
+      Script: {instanceID: 19580}
     - Class: 114
-      Script: {instanceID: 19886}
+      Script: {instanceID: 19884}
     - Class: 114
-      Script: {instanceID: 20402}
+      Script: {instanceID: 20400}
     - Class: 114
-      Script: {instanceID: 20744}
+      Script: {instanceID: 20742}
     - Class: 114
-      Script: {instanceID: 20756}
+      Script: {instanceID: 20754}
     - Class: 114
-      Script: {instanceID: 20980}
+      Script: {instanceID: 20978}
     - Class: 114
-      Script: {instanceID: 21058}
+      Script: {instanceID: 21056}
     - Class: 114
-      Script: {instanceID: 21152}
+      Script: {instanceID: 21150}
     - Class: 114
-      Script: {instanceID: 21308}
+      Script: {instanceID: 21306}
     - Class: 114
-      Script: {instanceID: 21486}
+      Script: {instanceID: 21484}
     - Class: 114
-      Script: {instanceID: 21514}
+      Script: {instanceID: 21512}
     - Class: 114
-      Script: {instanceID: 21656}
+      Script: {instanceID: 21654}
     - Class: 114
       Script: {instanceID: 21866}
     - Class: 114
@@ -261,19 +263,23 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 23082}
     - Class: 114
-      Script: {instanceID: 23558}
+      Script: {instanceID: 23562}
     - Class: 114
-      Script: {instanceID: 23656}
+      Script: {instanceID: 23660}
     - Class: 114
-      Script: {instanceID: 23904}
+      Script: {instanceID: 23908}
     - Class: 114
-      Script: {instanceID: 23964}
+      Script: {instanceID: 23968}
     - Class: 114
-      Script: {instanceID: 24294}
+      Script: {instanceID: 24298}
     - Class: 114
-      Script: {instanceID: 24336}
+      Script: {instanceID: 24340}
     - Class: 114
-      Script: {instanceID: 24840}
+      Script: {instanceID: 24844}
+    - Class: 114
+      Script: {instanceID: 50980}
+    - Class: 114
+      Script: {instanceID: 98718}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -871,12 +877,6 @@ ScriptsOnlyBuild:
     assemblyName: Ultraleap.Tracking.Hands
     namespaceName: Leap.HandsModule
     className: HandBinder
-  - hash:
-      serializedVersion: 2
-      Hash: 07e2077678af97263bb689e6eaeac2a0
-    assemblyName: Assembly-CSharp
-    namespaceName: 
-    className: MocopiSync
   - hash:
       serializedVersion: 2
       Hash: f6831ac80ec81c5d5b370c0ed0fee997
@@ -1971,6 +1971,12 @@ ScriptsOnlyBuild:
     className: UnityOnScrollRectValueChangedMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 2dff1729b1f4ab521427b983596d0743
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: NetworkSync
+  - hash:
+      serializedVersion: 2
       Hash: 353739a026ebb2ae942bf1cda030f1d7
     assemblyName: Ultraleap.Tracking.HandRays
     namespaceName: Leap.Preview.HandRays
@@ -2347,7 +2353,19 @@ ScriptsOnlyBuild:
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: UnityOnSliderValueChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: f5de00c0d700fba083631c396df3aae3
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MocopiSync
+  - hash:
+      serializedVersion: 2
+      Hash: 1b778cd33991caa6c9f7a663bd7b7089
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: LeapSync
   platform: 19
   scenePathNames:
   - Assets/Scenes/GotoScene.unity
-  playerPath: C:/Users/it232113/Downloads/mocopi&leap NetWorkTest#2/QuackDoctor.exe
+  playerPath: C:/Users/it232113/Downloads/mocopi&leap NetWorkTest#8/QuackDoctor.exe
