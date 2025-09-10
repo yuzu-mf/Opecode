@@ -1,9 +1,25 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class SurgeryTool : MonoBehaviour
 {
     public TextMeshProUGUI clearText; // UI参照（Inspectorで割り当て）
+
+    private bool isSceneChange = false;
+
+    private float time = 0.0f;
+    private void Update()
+    {
+        if (isSceneChange==true)
+        {
+            time += Time.deltaTime;
+            if(time>1.0f)
+            {
+                SceneManager.LoadScene("ResultScene");
+            }
+        }
+    }
 
     private void OnTriggerEnter(Collider other)
     {
@@ -21,11 +37,8 @@ public class SurgeryTool : MonoBehaviour
             if (organRenderer != null)
             {
                 organRenderer.material.color = Color.green; // 緑にする
-            }
 
-            if (clearText != null)
-            {
-                clearText.text = "クリア！"; // 出しっぱなし
+                isSceneChange = true;
             }
 
             Debug.Log("臓器に注射成功 → 緑色に変化 & クリア！");
