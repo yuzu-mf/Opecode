@@ -1,22 +1,32 @@
 ScriptsOnlyBuild:
   usedScripts:
     Assembly-CSharp:
+<<<<<<< HEAD
+=======
+    - LeapSync
+>>>>>>> origin/hayaaaaaaaaa
     - MocopiSync
     - SABoneCollider
     - SABoneColliderBuilder
     - SABoneColliderChild
+<<<<<<< HEAD
     - SurgeryTool
     Assembly-CSharp.dll:
     - GotoSceneGameLauncher
     - HandManager
     - Watcher
+=======
+>>>>>>> origin/hayaaaaaaaaa
     Fusion.Realtime.dll:
     - Fusion.Photon.Realtime.PhotonAppSettings
     Fusion.Runtime.dll:
     - Fusion.NetworkObject
     - Fusion.NetworkObjectPrefabData
     - Fusion.NetworkProjectConfigAsset
+<<<<<<< HEAD
     - Fusion.NetworkRunner
+=======
+>>>>>>> origin/hayaaaaaaaaa
     - Fusion.NetworkTransform
     Fusion.Unity:
     - Fusion.Statistics.FusionNetworkObjectStatsGraph
@@ -25,8 +35,11 @@ ScriptsOnlyBuild:
     - Fusion.Statistics.FusionStatsConfig
     - Fusion.Statistics.FusionStatsGraphDefault
     - Fusion.Statistics.FusionStatsPanelHeader
+<<<<<<< HEAD
     Fusion.Unity.Editor.dll:
     - Fusion.Editor.FusionEditorSkin
+=======
+>>>>>>> origin/hayaaaaaaaaa
     Ultraleap.Tracking.Aggregation:
     - JointOcclusion
     Ultraleap.Tracking.Core:
@@ -34,7 +47,10 @@ ScriptsOnlyBuild:
     - Leap.HandEnableDisable
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Core.dll:
+<<<<<<< HEAD
     - Leap.LeapServiceProvider
+=======
+>>>>>>> origin/hayaaaaaaaaa
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Hands:
     - Leap.HandsModule.HandBinder
@@ -68,8 +84,11 @@ ScriptsOnlyBuild:
     com.sony.mocopi.receiver:
     - Mocopi.Receiver.MocopiAvatar
     - Mocopi.Receiver.MocopiSimpleReceiver
+<<<<<<< HEAD
     com.sony.mocopi.receiver.dll:
     - Mocopi.Receiver.MocopiSimpleReceiver
+=======
+>>>>>>> origin/hayaaaaaaaaa
   serializedClasses:
     Assembly-CSharp:
     - SABoneColliderCommon/BoneProperty
@@ -90,7 +109,10 @@ ScriptsOnlyBuild:
     - Fusion.LagCompensationSettings
     - Fusion.NetworkConfiguration
     - Fusion.NetworkObjectGuid
+<<<<<<< HEAD
     - Fusion.NetworkPrefabRef
+=======
+>>>>>>> origin/hayaaaaaaaaa
     - Fusion.NetworkPrefabTableOptions
     - Fusion.NetworkProjectConfig
     - Fusion.NetworkProjectConfigAsset/SerializableSimulationBehaviourMeta
@@ -157,7 +179,11 @@ ScriptsOnlyBuild:
     fullTypeName: Fusion.Statistics.FusionNetworkObjectStatsGraphCombine
     methodName: DestroyCombinedGraph
   sceneClasses:
+<<<<<<< HEAD
     Assets/Scenes/GotoScene.unity:
+=======
+    Assets/Scenes/KaoruScene.unity:
+>>>>>>> origin/hayaaaaaaaaa
     - Class: 1
       Script: {instanceID: 0}
     - Class: 4
@@ -178,8 +204,11 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 54
       Script: {instanceID: 0}
+<<<<<<< HEAD
     - Class: 64
       Script: {instanceID: 0}
+=======
+>>>>>>> origin/hayaaaaaaaaa
     - Class: 65
       Script: {instanceID: 0}
     - Class: 81
@@ -197,6 +226,7 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
+<<<<<<< HEAD
       Script: {instanceID: 16684}
     - Class: 114
       Script: {instanceID: 16840}
@@ -280,6 +310,81 @@ ScriptsOnlyBuild:
       Script: {instanceID: 24346}
     - Class: 114
       Script: {instanceID: 24850}
+=======
+      Script: {instanceID: 1642}
+    - Class: 114
+      Script: {instanceID: 1798}
+    - Class: 114
+      Script: {instanceID: 3056}
+    - Class: 114
+      Script: {instanceID: 3182}
+    - Class: 114
+      Script: {instanceID: 3202}
+    - Class: 114
+      Script: {instanceID: 3574}
+    - Class: 114
+      Script: {instanceID: 3668}
+    - Class: 114
+      Script: {instanceID: 3810}
+    - Class: 114
+      Script: {instanceID: 3884}
+    - Class: 114
+      Script: {instanceID: 4486}
+    - Class: 114
+      Script: {instanceID: 4542}
+    - Class: 114
+      Script: {instanceID: 4846}
+    - Class: 114
+      Script: {instanceID: 5362}
+    - Class: 114
+      Script: {instanceID: 5716}
+    - Class: 114
+      Script: {instanceID: 5940}
+    - Class: 114
+      Script: {instanceID: 6018}
+    - Class: 114
+      Script: {instanceID: 6112}
+    - Class: 114
+      Script: {instanceID: 6446}
+    - Class: 114
+      Script: {instanceID: 6474}
+    - Class: 114
+      Script: {instanceID: 6826}
+    - Class: 114
+      Script: {instanceID: 6842}
+    - Class: 114
+      Script: {instanceID: 6996}
+    - Class: 114
+      Script: {instanceID: 7000}
+    - Class: 114
+      Script: {instanceID: 7002}
+    - Class: 114
+      Script: {instanceID: 7006}
+    - Class: 114
+      Script: {instanceID: 7070}
+    - Class: 114
+      Script: {instanceID: 7516}
+    - Class: 114
+      Script: {instanceID: 7724}
+    - Class: 114
+      Script: {instanceID: 7854}
+    - Class: 114
+      Script: {instanceID: 7952}
+    - Class: 114
+      Script: {instanceID: 8044}
+    - Class: 114
+      Script: {instanceID: 8524}
+    - Class: 114
+      Script: {instanceID: 8622}
+    - Class: 114
+      Script: {instanceID: 8870}
+    - Class: 114
+      Script: {instanceID: 8930}
+    - Class: 114
+      Script: {instanceID: 9260}
+    - Class: 114
+      Script: {instanceID: 9302}
+>>>>>>> origin/hayaaaaaaaaa
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -2031,10 +2136,17 @@ ScriptsOnlyBuild:
     className: UnityOnSubmitMessageListener
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
       Hash: 99b5fc3781b66911db1d3d3c3c2e9923
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: GameLauncher
+=======
+      Hash: 21458b64fdf3b1c35574c2a0e82b859d
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Dropdown
+>>>>>>> origin/hayaaaaaaaaa
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
@@ -2043,12 +2155,15 @@ ScriptsOnlyBuild:
     className: Scalpel
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
       Hash: 21458b64fdf3b1c35574c2a0e82b859d
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
     className: Dropdown
   - hash:
       serializedVersion: 2
+=======
+>>>>>>> origin/hayaaaaaaaaa
       Hash: d1cb6e55d217309a52f7b4f4b0fb0e19
     assemblyName: Ultraleap.Tracking.Core
     namespaceName: Leap
@@ -2379,5 +2494,10 @@ ScriptsOnlyBuild:
     className: UnityOnSliderValueChangedMessageListener
   platform: 19
   scenePathNames:
+<<<<<<< HEAD
   - Assets/Scenes/GotoScene.unity
   playerPath: C:/Users/it232113/Downloads/leap maruti#1/QuackDoctor.exe
+=======
+  - Assets/Scenes/KaoruScene.unity
+  playerPath: C:/Users/it232227/Desktop/kaoruScene/QuackDoctor.exe
+>>>>>>> origin/hayaaaaaaaaa
