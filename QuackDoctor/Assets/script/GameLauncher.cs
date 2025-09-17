@@ -45,9 +45,9 @@ public class GameLauncher : MonoBehaviour, INetworkRunnerCallbacks
             ? leapPlayerPrefab
             : mocopiPlayerPrefab;
 
-        // アバターの初期位置を計算する（半径5の円の内部のランダムな点）
-        var rand = UnityEngine.Random.insideUnitCircle * 5f;
-        var spawnPosition = new Vector3(rand.x, 0.5f, rand.y);
+        // アバターの初期位置を計算する
+        // var rand = UnityEngine.Random.insideUnitCircle * 5f;
+        var spawnPosition = new Vector3(0f, 0.5f, 0f);
 
         // プレイヤーをSpawn
         var obj = runner.Spawn(prefabToSpawn, spawnPosition, Quaternion.identity, player);

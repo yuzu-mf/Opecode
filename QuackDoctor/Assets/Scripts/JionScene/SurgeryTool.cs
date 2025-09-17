@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
+using Fusion;
 
 public class SurgeryTool : MonoBehaviour
 {
@@ -42,6 +43,29 @@ public class SurgeryTool : MonoBehaviour
             }
 
             Debug.Log("臓器に注射成功 → 緑色に変化 & クリア！");
+        }
+    }
+
+    // 掴んだ瞬間に呼ばれる想定
+    public void OnGrab(NetworkObject box, PlayerRef player)
+    {
+        if (box.HasStateAuthority)
+        {
+            // まだ誰も掴んでなければ掴んだ人に権限を渡す
+            if (!box.HasInputAuthority)
+            {
+                box.AssignInputAuthority(player);
+            }
+        }
+    }
+
+    // 離した瞬間に呼ばれる想定
+    public void OnRelease(NetworkObject box)
+    {
+        if (box.HasStateAuthority)
+        {
+            // 掴んでいた人の権限を外す
+            box.RemoveInputAuthority();
         }
     }
 }
