@@ -56,7 +56,7 @@ public class GameLauncher : MonoBehaviour, INetworkRunnerCallbacks
         obj.AssignInputAuthority(player);
 
         // --- mocopiプレイヤーだった場合、MocopiSimpleReceiver に登録 ---
-        if (playerIndex == 1)
+        if (playerIndex == 2)
         {
             var mocopiAvatar = obj.GetComponentInChildren<Mocopi.Receiver.MocopiAvatar>();
             Debug.Log($"Found avatar: {mocopiAvatar}, scene valid? {mocopiAvatar?.gameObject.scene.IsValid()}");
