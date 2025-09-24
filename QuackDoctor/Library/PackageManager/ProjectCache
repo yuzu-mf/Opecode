@@ -1283,12 +1283,14 @@ m_ResolvedPackages:
     - 4.4.1
     - 4.5.0
     - 4.5.1
+    - 4.5.2
     compatible:
     - 4.3.3
     - 4.4.0
     - 4.4.1
     - 4.5.0
     - 4.5.1
+    - 4.5.2
     recommended: 4.3.3
     deprecated: []
   dependencies:
@@ -3638,6 +3640,7 @@ m_ResolvedPackages:
     - 3.0.35
     - 3.0.36
     - 3.0.37
+    - 3.0.38
     compatible:
     - 3.0.24
     - 3.0.25
@@ -3649,8 +3652,10 @@ m_ResolvedPackages:
     - 3.0.35
     - 3.0.36
     - 3.0.37
-    recommended: 3.0.37
-    deprecated: []
+    - 3.0.38
+    recommended: 3.0.38
+    deprecated:
+    - 3.0.37
   dependencies:
   - name: com.unity.ext.nunit
     version: 1.0.6
