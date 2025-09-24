@@ -123,6 +123,17 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!114 &25163848 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8788186043562059116, guid: 1304eae285dea584ebd2df63537d9284, type: 3}
+  m_PrefabInstance: {fileID: 990727998409390605}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &77467725
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -675,6 +686,51 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &656032379
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 656032381}
+  - component: {fileID: 656032380}
+  m_Layer: 0
+  m_Name: StaminaTest
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &656032380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 656032379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30743d05ff9d034281f9977cf3df587, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stamina: {fileID: 25163848}
+--- !u!4 &656032381
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 656032379}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 477.20917, y: 132.81683, z: -19.514725}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &839289910 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5389832585830182042, guid: 1304eae285dea584ebd2df63537d9284, type: 3}
@@ -738,6 +794,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 0.00000003306195
       objectReference: {fileID: 0}
+    - target: {fileID: 802943009349653395, guid: 49ca50e4105c201429b90b99c47b567b, type: 3}
+      propertyPath: leapProvider
+      value: 
+      objectReference: {fileID: 476975699}
     - target: {fileID: 1156766451435338523, guid: 49ca50e4105c201429b90b99c47b567b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.048462648
@@ -922,6 +982,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.000000012223609
       objectReference: {fileID: 0}
+    - target: {fileID: 2717942342471612331, guid: 49ca50e4105c201429b90b99c47b567b, type: 3}
+      propertyPath: leapProvider
+      value: 
+      objectReference: {fileID: 476975699}
     - target: {fileID: 2951880221950523291, guid: 49ca50e4105c201429b90b99c47b567b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.040181175
@@ -3010,6 +3074,14 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0.02914564
       objectReference: {fileID: 0}
+    - target: {fileID: 4707920499198540197, guid: 49ca50e4105c201429b90b99c47b567b, type: 3}
+      propertyPath: leapProvider
+      value: 
+      objectReference: {fileID: 476975699}
+    - target: {fileID: 4769204863348667631, guid: 49ca50e4105c201429b90b99c47b567b, type: 3}
+      propertyPath: leapProvider
+      value: 
+      objectReference: {fileID: 476975699}
     - target: {fileID: 4874194955644289265, guid: 49ca50e4105c201429b90b99c47b567b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.040284716
@@ -6832,6 +6904,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2899633473486706971, guid: 1304eae285dea584ebd2df63537d9284, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2899633473486706971, guid: 1304eae285dea584ebd2df63537d9284, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5645211414141486329, guid: 1304eae285dea584ebd2df63537d9284, type: 3}
       propertyPath: m_Name
       value: Canvas
@@ -7075,3 +7155,4 @@ SceneRoots:
   - {fileID: 2492877536081567459}
   - {fileID: 4685653495062557320}
   - {fileID: 990727998409390605}
+  - {fileID: 656032381}

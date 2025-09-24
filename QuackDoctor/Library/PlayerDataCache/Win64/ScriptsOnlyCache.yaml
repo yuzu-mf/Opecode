@@ -1,27 +1,42 @@
 ScriptsOnlyBuild:
   usedScripts:
     Assembly-CSharp:
+<<<<<<< HEAD
     - HandNetworkSync
     - MocopiSync
     - RemoteHandVisualizer
+=======
+    - MocopiSync
+>>>>>>> origin/manato
     - SABoneCollider
     - SABoneColliderBuilder
     - SABoneColliderChild
     - SurgeryTool
     Assembly-CSharp.dll:
+<<<<<<< HEAD
     - GameLauncher
     - HandNetworkSync
     - PlayChanger
     - ResultChanger
     - Timer
     - TimerUI
+=======
+    - HandManager
+    - StaminaTest
+    - Timer
+    - TimerUI
+    - Watcher
+>>>>>>> origin/manato
     Fusion.Realtime.dll:
     - Fusion.Photon.Realtime.PhotonAppSettings
     Fusion.Runtime.dll:
     - Fusion.NetworkObject
     - Fusion.NetworkObjectPrefabData
     - Fusion.NetworkProjectConfigAsset
+<<<<<<< HEAD
     - Fusion.NetworkRunner
+=======
+>>>>>>> origin/manato
     - Fusion.NetworkTransform
     Fusion.Unity:
     - Fusion.Statistics.FusionNetworkObjectStatsGraph
@@ -30,8 +45,11 @@ ScriptsOnlyBuild:
     - Fusion.Statistics.FusionStatsConfig
     - Fusion.Statistics.FusionStatsGraphDefault
     - Fusion.Statistics.FusionStatsPanelHeader
+<<<<<<< HEAD
     Fusion.Unity.Editor.dll:
     - Fusion.Editor.FusionEditorSkin
+=======
+>>>>>>> origin/manato
     Ultraleap.Tracking.Aggregation:
     - JointOcclusion
     Ultraleap.Tracking.Core:
@@ -39,7 +57,16 @@ ScriptsOnlyBuild:
     - Leap.HandEnableDisable
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Core.dll:
+<<<<<<< HEAD
     - Leap.CapsuleHand
+=======
+    - Leap.Attachments.AttachmentHand
+    - Leap.Attachments.AttachmentHandEnableDisable
+    - Leap.Attachments.AttachmentHands
+    - Leap.Attachments.AttachmentPointBehaviour
+    - Leap.CapsuleHand
+    - Leap.HandEnableDisable
+>>>>>>> origin/manato
     - Leap.LeapServiceProvider
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Hands:
@@ -87,6 +114,10 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.CanvasScaler
     - UnityEngine.UI.GraphicRaycaster
     - UnityEngine.UI.Image
+<<<<<<< HEAD
+=======
+    - UnityEngine.UI.Slider
+>>>>>>> origin/manato
     com.sony.mocopi.receiver:
     - Mocopi.Receiver.MocopiAvatar
     - Mocopi.Receiver.MocopiSimpleReceiver
@@ -110,7 +141,10 @@ ScriptsOnlyBuild:
     - Fusion.LagCompensationSettings
     - Fusion.NetworkConfiguration
     - Fusion.NetworkObjectGuid
+<<<<<<< HEAD
     - Fusion.NetworkPrefabRef
+=======
+>>>>>>> origin/manato
     - Fusion.NetworkPrefabTableOptions
     - Fusion.NetworkProjectConfig
     - Fusion.NetworkProjectConfigAsset/SerializableSimulationBehaviourMeta
@@ -197,7 +231,11 @@ ScriptsOnlyBuild:
     fullTypeName: Fusion.Statistics.FusionNetworkObjectStatsGraphCombine
     methodName: DestroyCombinedGraph
   sceneClasses:
+<<<<<<< HEAD
     Assets/SceneChange/PlayScene.unity:
+=======
+    Assets/Scenes/OmoteScene.unity:
+>>>>>>> origin/manato
     - Class: 1
       Script: {instanceID: 0}
     - Class: 4
@@ -239,6 +277,7 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
+<<<<<<< HEAD
       Script: {instanceID: 16710}
     - Class: 114
       Script: {instanceID: 16862}
@@ -344,6 +383,119 @@ ScriptsOnlyBuild:
       Script: {instanceID: 61620}
     - Class: 114
       Script: {instanceID: 93028}
+=======
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 1668}
+    - Class: 114
+      Script: {instanceID: 1824}
+    - Class: 114
+      Script: {instanceID: 2054}
+    - Class: 114
+      Script: {instanceID: 2418}
+    - Class: 114
+      Script: {instanceID: 2488}
+    - Class: 114
+      Script: {instanceID: 2876}
+    - Class: 114
+      Script: {instanceID: 2958}
+    - Class: 114
+      Script: {instanceID: 3084}
+    - Class: 114
+      Script: {instanceID: 3210}
+    - Class: 114
+      Script: {instanceID: 3230}
+    - Class: 114
+      Script: {instanceID: 3440}
+    - Class: 114
+      Script: {instanceID: 3498}
+    - Class: 114
+      Script: {instanceID: 3602}
+    - Class: 114
+      Script: {instanceID: 3696}
+    - Class: 114
+      Script: {instanceID: 3838}
+    - Class: 114
+      Script: {instanceID: 3912}
+    - Class: 114
+      Script: {instanceID: 4110}
+    - Class: 114
+      Script: {instanceID: 4146}
+    - Class: 114
+      Script: {instanceID: 4514}
+    - Class: 114
+      Script: {instanceID: 4570}
+    - Class: 114
+      Script: {instanceID: 4700}
+    - Class: 114
+      Script: {instanceID: 4874}
+    - Class: 114
+      Script: {instanceID: 4892}
+    - Class: 114
+      Script: {instanceID: 5224}
+    - Class: 114
+      Script: {instanceID: 5390}
+    - Class: 114
+      Script: {instanceID: 5732}
+    - Class: 114
+      Script: {instanceID: 5744}
+    - Class: 114
+      Script: {instanceID: 5968}
+    - Class: 114
+      Script: {instanceID: 6046}
+    - Class: 114
+      Script: {instanceID: 6134}
+    - Class: 114
+      Script: {instanceID: 6140}
+    - Class: 114
+      Script: {instanceID: 6474}
+    - Class: 114
+      Script: {instanceID: 6502}
+    - Class: 114
+      Script: {instanceID: 6644}
+    - Class: 114
+      Script: {instanceID: 6854}
+    - Class: 114
+      Script: {instanceID: 6870}
+    - Class: 114
+      Script: {instanceID: 7024}
+    - Class: 114
+      Script: {instanceID: 7028}
+    - Class: 114
+      Script: {instanceID: 7030}
+    - Class: 114
+      Script: {instanceID: 7034}
+    - Class: 114
+      Script: {instanceID: 7544}
+    - Class: 114
+      Script: {instanceID: 7752}
+    - Class: 114
+      Script: {instanceID: 7882}
+    - Class: 114
+      Script: {instanceID: 7980}
+    - Class: 114
+      Script: {instanceID: 8050}
+    - Class: 114
+      Script: {instanceID: 8072}
+    - Class: 114
+      Script: {instanceID: 8334}
+    - Class: 114
+      Script: {instanceID: 8568}
+    - Class: 114
+      Script: {instanceID: 8654}
+    - Class: 114
+      Script: {instanceID: 8902}
+    - Class: 114
+      Script: {instanceID: 8962}
+    - Class: 114
+      Script: {instanceID: 9232}
+    - Class: 114
+      Script: {instanceID: 9294}
+    - Class: 114
+      Script: {instanceID: 9336}
+    - Class: 114
+      Script: {instanceID: 9840}
+>>>>>>> origin/manato
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -364,6 +516,7 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 224
       Script: {instanceID: 0}
+<<<<<<< HEAD
     Assets/SceneChange/ResultScene.unity:
     - Class: 1
       Script: {instanceID: 0}
@@ -403,6 +556,8 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 196
       Script: {instanceID: 0}
+=======
+>>>>>>> origin/manato
   scriptHashData:
   - hash:
       serializedVersion: 2
@@ -424,6 +579,15 @@ ScriptsOnlyBuild:
     className: PlayerInput
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SelectChanger
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 01bf6cc4f89c612b67e4917c31a0d32e
     assemblyName: UnityEngine.XR.LegacyInputHelpers
     namespaceName: UnityEngine.XR.LegacyInputHelpers
@@ -532,6 +696,15 @@ ScriptsOnlyBuild:
     className: PhysicalHandsSlider
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 1edbfe69636719cafe806fde38e6fc2d
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: SpringCollider
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 12fc84ebf9cfde135cc74dd0e46c1163
     assemblyName: Ultraleap.Tracking.Core
     namespaceName: Leap
@@ -592,6 +765,15 @@ ScriptsOnlyBuild:
     className: UnityOnJointBreakMessageListener
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 2e4c32c8a89a3b20e04bde7b63692c74
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Timer
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: d31167fd9cab2b6f607d0b65215cb2d9
     assemblyName: Ultraleap.Tracking.Aggregation
     namespaceName: Leap
@@ -646,6 +828,21 @@ ScriptsOnlyBuild:
     className: TrackingMarker
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 309c750e119614f02569fbdb59efd452
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandBallCreator
+  - hash:
+      serializedVersion: 2
+      Hash: f0898cc1c28d55f552b7123edaf80d3a
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SAMeshCollider
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 82f959fb7c620e019f63c1ca6cb7a6cb
     assemblyName: Ultraleap.Tracking.PhysicalHands
     namespaceName: Leap.PhysicalHands
@@ -724,6 +921,15 @@ ScriptsOnlyBuild:
     className: WristShoulderHandRay
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 3b7431a03c79fe0d2e37b07843d04544
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: SpringManager
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -850,6 +1056,15 @@ ScriptsOnlyBuild:
     className: PhysicalHandsButton
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 5039118fd12841069d01a26a7872d6d2
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: ThirdPersonCamera
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -868,6 +1083,15 @@ ScriptsOnlyBuild:
     className: UnityOnMouseDownMessageListener
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TitleChanger
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: daf97403376cbdc4f90db2c926e3a401
     assemblyName: Ultraleap.Tracking.PhysicalHands
     namespaceName: Leap.PhysicalHands
@@ -1108,6 +1332,15 @@ ScriptsOnlyBuild:
     className: InputDebuggerWindow
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PlayChanger
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 7ea639c0d2d6097d2ba088e3c2f1f44e
     assemblyName: Ultraleap.Tracking.Core
     namespaceName: Leap.Attachments
@@ -1180,18 +1413,45 @@ ScriptsOnlyBuild:
     className: TMP_Settings
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: f413e9c0c1da372550636a5cecdcb983
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: FaceUpdate
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: UnityOnJointBreak2DMessageListener
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: SplashScreen
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: f6831ac80ec81c5d5b370c0ed0fee997
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: DictionaryAsset
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ResultChanger
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 6298a10412e94e11ad85ac6148c9dda1
     assemblyName: Unity.TextMeshPro
     namespaceName: TMPro
@@ -1216,6 +1476,15 @@ ScriptsOnlyBuild:
     className: OnScreenStick
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Play3Changer
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: fcc569162a8d9bd9df34e8c9dee84212
     assemblyName: Unity.TextMeshPro
     namespaceName: TMPro
@@ -1324,6 +1593,21 @@ ScriptsOnlyBuild:
     className: Watcher
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: a6450f12e1e0e69bde292a39e74e077c
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: SpringBone
+  - hash:
+      serializedVersion: 2
+      Hash: ecb3012fd8df1fae485053df31f08a2c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SABoneColliderBuilder
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -1378,6 +1662,21 @@ ScriptsOnlyBuild:
     className: TransitionArmModel
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: ce2081778152705c8855d7399d5a26d6
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TestScript
+  - hash:
+      serializedVersion: 2
+      Hash: b3283d5888700e3dcb36ea2488449ded
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: CameraController
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: fa7c62595553866a25a1f687b1914fd2
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
@@ -1402,6 +1701,15 @@ ScriptsOnlyBuild:
     className: Slider
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: bb2848b4e203dbcb45d07859395efad2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: DirectionalHandShooter
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -1426,6 +1734,15 @@ ScriptsOnlyBuild:
     className: UltraleapSettings
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 4159ee97e72afda71b66a895329f8e43
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: NewBehaviourScript
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 99b5fc3781b66911db1d3d3c3c2e9923
     assemblyName: Assembly-CSharp
     namespaceName: 
@@ -1468,6 +1785,15 @@ ScriptsOnlyBuild:
     className: Text
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 7994fec2692bd6e5e5fc4be587750cc2
+    assemblyName: com.sony.mocopi.receiver
+    namespaceName: Mocopi.Receiver
+    className: MocopiAvatar
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 1d23a9ba6a8b2f88c478f4cc0584b2e4
     assemblyName: Ultraleap.Tracking.PhysicalHands
     namespaceName: Leap.PhysicalHands
@@ -1660,6 +1986,15 @@ ScriptsOnlyBuild:
     className: TextMeshProUGUI
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 874a209738351a3b493bb5adcfae3f34
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: RandomWind
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -1720,6 +2055,15 @@ ScriptsOnlyBuild:
     className: SimpleAnchorFeedback
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 27b11ccb539efba57ab3f76a6c85bd61
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: IKCtrlRightHand
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: a03cf6f60c605d858f83449f4b4fc400
     assemblyName: UnityEngine.TestRunner
     namespaceName: UnityEngine.TestTools
@@ -1732,6 +2076,15 @@ ScriptsOnlyBuild:
     className: RunnerLagCompensationGizmos
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 0c7dfde6f93e1cce05cd087cd74a3f92
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: IdleChanger
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 98d1e11ee3bca680697519f2cd9928d5
     assemblyName: Ultraleap.Tracking.Aggregation
     namespaceName: Leap
@@ -1750,6 +2103,15 @@ ScriptsOnlyBuild:
     className: PlayerInputEditor
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 9140c06985f685ef082e2223bc2919c1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SABoneCollider
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.UI.Editor
@@ -1762,6 +2124,15 @@ ScriptsOnlyBuild:
     className: TextContainer
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 1d0bdec2272395ab1ad87e09c257e06d
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: AutoBlink
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.Editor
@@ -1805,6 +2176,15 @@ ScriptsOnlyBuild:
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
+<<<<<<< HEAD
+=======
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SABoneColliderChild
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+>>>>>>> origin/manato
     assemblyName: Ultraleap.Tracking.PhysicalHands
     namespaceName: Leap.PhysicalHands
     className: PhysicalHandsButtonHelper
@@ -1828,12 +2208,30 @@ ScriptsOnlyBuild:
     className: UnityOnPointerEnterMessageListener
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 5c22c32c9ba1e98ddc847b3ebd4500d0
+    assemblyName: Assembly-CSharp
+    namespaceName: UnityChan
+    className: UnityChanControlScriptWithRgidBody
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: be140ea01a11255b651c097661ac55b1
     assemblyName: Unity.Timeline
     namespaceName: UnityEngine.Timeline
     className: PlayableTrack
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 94236444ba81a43058f3345f47914da0
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TimerUI
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 41ac98c9880a6f3758ca69dbaa1e7777
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
@@ -1864,6 +2262,15 @@ ScriptsOnlyBuild:
     className: IgnoreCollisionsInChildren
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: b3f3b51875babfeea1395bfc9ea152b6
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SwordEquipTrigger
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.Timeline
     namespaceName: UnityEngine.Timeline
@@ -1972,7 +2379,11 @@ ScriptsOnlyBuild:
     className: UnityOnSubmitMessageListener
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
       Hash: 6b3d5c4fe1273545a60ddfe4c1c64887
+=======
+      Hash: 99b5fc3781b66911db1d3d3c3c2e9923
+>>>>>>> origin/manato
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: GameLauncher
@@ -2122,6 +2533,15 @@ ScriptsOnlyBuild:
     className: NetworkSceneManagerDefault
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 40123b7dfef53b71eb0c395359c6e5b0
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SAMeshColliderBuilder
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: abc12d39a7404c516cc04bc9bacc3d3f
     assemblyName: Ultraleap.Tracking.Locomotion
     namespaceName: Leap.Preview.Locomotion
@@ -2158,6 +2578,15 @@ ScriptsOnlyBuild:
     className: FusionBootstrap
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 7c95890a5d4cf97248d2021f8671c237
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandProjectileLauncher
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -2170,6 +2599,15 @@ ScriptsOnlyBuild:
     className: MultiplayerEventSystem
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: ca5ad9778e44d4aa24fd8e162953abee
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: StaminaTest
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: beb698d8e69a08f4889b130207e49d71
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.XR
@@ -2248,6 +2686,15 @@ ScriptsOnlyBuild:
     className: FloatDatum
   - hash:
       serializedVersion: 2
+<<<<<<< HEAD
+=======
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Play2Changer
+  - hash:
+      serializedVersion: 2
+>>>>>>> origin/manato
       Hash: 699805ab81eb27ee2c50edc552e265b4
     assemblyName: Ultraleap.Tracking.Core
     namespaceName: Leap
@@ -2300,6 +2747,7 @@ ScriptsOnlyBuild:
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: UnityOnSliderValueChangedMessageListener
+<<<<<<< HEAD
   - hash:
       serializedVersion: 2
       Hash: 5c22c32c9ba1e98ddc847b3ebd4500d0
@@ -2515,3 +2963,9 @@ ScriptsOnlyBuild:
   - Assets/SceneChange/PlayScene.unity
   - Assets/SceneChange/ResultScene.unity
   playerPath: C:/Users/it232113/Downloads/leapmotion#6/QuackDoctor.exe
+=======
+  platform: 19
+  scenePathNames:
+  - Assets/Scenes/OmoteScene.unity
+  playerPath: C:/Users/it232063/Desktop/Ts/QuackDoctor.exe
+>>>>>>> origin/manato
