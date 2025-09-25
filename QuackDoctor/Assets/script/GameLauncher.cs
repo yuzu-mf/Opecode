@@ -70,10 +70,14 @@ public class GameLauncher : MonoBehaviour, INetworkRunnerCallbacks
         }
         else // --- mocopiプレイヤーだった場合、MocopiSimpleReceiver に登録 ---
         {
-            var spawnPosition = new Vector3(-0.75f, 0.1f, 0.45f);
+            // 位置を指定
+            var spawnPosition = new Vector3(0.78f, 0.55f, 0.35f);
+
+            // 回転を指定
+            var spawnRotation = Quaternion.Euler(-90f, 90f, 0f);
 
             // プレイヤーをSpawn
-            var obj = runner.Spawn(prefabToSpawn, spawnPosition, Quaternion.identity, player);
+            var obj = runner.Spawn(prefabToSpawn, spawnPosition, spawnRotation, player);
 
             // 入力権限を付与
             obj.AssignInputAuthority(player);
