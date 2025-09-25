@@ -799,8 +799,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5225166374236703895}
-  - component: {fileID: 4214925853071262917}
-  - component: {fileID: 529287107776269492}
+  - component: {fileID: 8840252503263783019}
   m_Layer: 0
   m_Name: Ghost Capsule Hands
   m_TagString: Untagged
@@ -827,7 +826,7 @@ Transform:
   - {fileID: 3001947842951899296}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4214925853071262917
+--- !u!114 &8840252503263783019
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -839,30 +838,14 @@ MonoBehaviour:
   m_Script: {fileID: -1552182283, guid: e725a070cec140c4caffb81624c8c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  SortKey: 403553514
+  SortKey: 2625349581
   ObjectInterest: 1
   Flags: 262145
   NestedObjects: []
   NetworkedBehaviours:
-  - {fileID: 529287107776269492}
+  - {fileID: 5028077569163094230}
+  - {fileID: 5004251295726609025}
   ForceRemoteRenderTimeframe: 0
---- !u!114 &529287107776269492
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3064475165582560169}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 158639473, guid: e725a070cec140c4caffb81624c8c787, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _stateAuthorityChangeErrorCorrectionDelta: 0
-  SyncScale: 0
-  SyncParent: 0
-  _autoAOIOverride: 1
-  DisableSharedModeInterpolation: 0
 --- !u!1 &3155863125499542958
 GameObject:
   m_ObjectHideFlags: 0
@@ -1001,7 +984,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2816352408383191730}
   - component: {fileID: 4337814336202566515}
-  - component: {fileID: 9120572822991080603}
   m_Layer: 0
   m_Name: Capsule Hand Left
   m_TagString: Untagged
@@ -1055,28 +1037,6 @@ MonoBehaviour:
   _sphereColor: {r: 0.1981132, g: 0.1981132, b: 0.1981132, a: 1}
   _cylinderColor: {r: 0.43529412, g: 0.43529412, b: 0.43529412, a: 1}
   SetIndividualSphereColors: 0
---- !u!114 &9120572822991080603
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3505260373809949218}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8bcd03e00992e084c8be61565d44b8bd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  leapProvider: {fileID: 0}
-  chirality: 0
-  disableOnAwake: 1
-  freezeHandState: 0
-  fadeOnHandFound: 0
-  fadeInTime: 0.1
-  fadeOnHandLost: 1
-  fadeOutTime: 0.1
-  customFadeRenderers: 0
-  renderersToFade: []
 --- !u!1 &3607833840533794317
 GameObject:
   m_ObjectHideFlags: 0
@@ -1087,7 +1047,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6695121468144238898}
   - component: {fileID: 8876923553090249517}
-  - component: {fileID: 7865666652718313472}
   m_Layer: 0
   m_Name: Capsule Hand Right
   m_TagString: Untagged
@@ -1141,28 +1100,6 @@ MonoBehaviour:
   _sphereColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   _cylinderColor: {r: 0.4339623, g: 0.4339623, b: 0.4339623, a: 1}
   SetIndividualSphereColors: 0
---- !u!114 &7865666652718313472
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3607833840533794317}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8bcd03e00992e084c8be61565d44b8bd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  leapProvider: {fileID: 0}
-  chirality: 1
-  disableOnAwake: 1
-  freezeHandState: 0
-  fadeOnHandFound: 0
-  fadeInTime: 0.1
-  fadeOnHandLost: 1
-  fadeOutTime: 0.1
-  customFadeRenderers: 0
-  renderersToFade: []
 --- !u!1 &3653280979777716370
 GameObject:
   m_ObjectHideFlags: 0
@@ -1887,7 +1824,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4749994336853625066}
   - component: {fileID: 174006168120147092}
-  - component: {fileID: 4181731753488333205}
+  - component: {fileID: 5028077569163094230}
   m_Layer: 0
   m_Name: Generic Hand_Left
   m_TagString: Untagged
@@ -2546,7 +2483,7 @@ MonoBehaviour:
   DebugModelRotationAxis: 0
   FineTuning: 1
   DebugOptions: 0
---- !u!114 &4181731753488333205
+--- !u!114 &5028077569163094230
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2555,19 +2492,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 8002808557471689566}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8bcd03e00992e084c8be61565d44b8bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 8a6b6f54df4455e41b1b8a07d52a0201, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  leapProvider: {fileID: 0}
-  chirality: 0
-  disableOnAwake: 1
-  freezeHandState: 0
-  fadeOnHandFound: 0
-  fadeInTime: 0.1
-  fadeOnHandLost: 1
-  fadeOutTime: 0.1
-  customFadeRenderers: 0
-  renderersToFade: []
+  handBinder: {fileID: 174006168120147092}
 --- !u!1 &8205958035930785414
 GameObject:
   m_ObjectHideFlags: 0
@@ -2896,7 +2824,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3001947842951899296}
   - component: {fileID: 1079581474603930415}
-  - component: {fileID: 6219647733277115124}
+  - component: {fileID: 5004251295726609025}
   m_Layer: 0
   m_Name: Generic Hand_Right
   m_TagString: Untagged
@@ -3555,7 +3483,7 @@ MonoBehaviour:
   DebugModelRotationAxis: 0
   FineTuning: 1
   DebugOptions: 0
---- !u!114 &6219647733277115124
+--- !u!114 &5004251295726609025
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3564,16 +3492,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 9038132107893692930}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8bcd03e00992e084c8be61565d44b8bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 8a6b6f54df4455e41b1b8a07d52a0201, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  leapProvider: {fileID: 0}
-  chirality: 1
-  disableOnAwake: 1
-  freezeHandState: 0
-  fadeOnHandFound: 0
-  fadeInTime: 0.1
-  fadeOnHandLost: 1
-  fadeOutTime: 0.1
-  customFadeRenderers: 0
-  renderersToFade: []
+  handBinder: {fileID: 1079581474603930415}
