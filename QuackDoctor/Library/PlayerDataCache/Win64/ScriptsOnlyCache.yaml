@@ -10,7 +10,10 @@ ScriptsOnlyBuild:
     - SurgeryTool
     Assembly-CSharp.dll:
     - GameLauncher
+<<<<<<< HEAD
     - HandManager
+=======
+>>>>>>> Goto
     - PlayChanger
     - ResultChanger
     - SelectChanger
@@ -33,8 +36,6 @@ ScriptsOnlyBuild:
     - Fusion.Statistics.FusionStatsConfig
     - Fusion.Statistics.FusionStatsGraphDefault
     - Fusion.Statistics.FusionStatsPanelHeader
-    Fusion.Unity.Editor.dll:
-    - Fusion.Editor.FusionEditorSkin
     Ultraleap.Tracking.Aggregation:
     - JointOcclusion
     Ultraleap.Tracking.Core:
@@ -42,12 +43,13 @@ ScriptsOnlyBuild:
     - Leap.HandEnableDisable
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Core.dll:
+<<<<<<< HEAD
     - Leap.HandEnableDisable
+=======
+>>>>>>> Goto
     - Leap.LeapServiceProvider
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Hands:
-    - Leap.HandsModule.HandBinder
-    Ultraleap.Tracking.Hands.dll:
     - Leap.HandsModule.HandBinder
     Ultraleap.Tracking.PhysicalHands.dll:
     - Leap.PhysicalHands.GrabHelper
@@ -243,6 +245,7 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 1668}
     - Class: 114
+<<<<<<< HEAD
       Script: {instanceID: 2054}
     - Class: 114
       Script: {instanceID: 2488}
@@ -268,6 +271,111 @@ ScriptsOnlyBuild:
       Script: {instanceID: 8054}
     - Class: 114
       Script: {instanceID: 8554}
+=======
+      Script: {instanceID: 16866}
+    - Class: 114
+      Script: {instanceID: 17096}
+    - Class: 114
+      Script: {instanceID: 17460}
+    - Class: 114
+      Script: {instanceID: 17530}
+    - Class: 114
+      Script: {instanceID: 17918}
+    - Class: 114
+      Script: {instanceID: 18000}
+    - Class: 114
+      Script: {instanceID: 18126}
+    - Class: 114
+      Script: {instanceID: 18252}
+    - Class: 114
+      Script: {instanceID: 18272}
+    - Class: 114
+      Script: {instanceID: 18540}
+    - Class: 114
+      Script: {instanceID: 18644}
+    - Class: 114
+      Script: {instanceID: 18738}
+    - Class: 114
+      Script: {instanceID: 18880}
+    - Class: 114
+      Script: {instanceID: 18954}
+    - Class: 114
+      Script: {instanceID: 19152}
+    - Class: 114
+      Script: {instanceID: 19556}
+    - Class: 114
+      Script: {instanceID: 19612}
+    - Class: 114
+      Script: {instanceID: 19702}
+    - Class: 114
+      Script: {instanceID: 19916}
+    - Class: 114
+      Script: {instanceID: 19934}
+    - Class: 114
+      Script: {instanceID: 20140}
+    - Class: 114
+      Script: {instanceID: 20268}
+    - Class: 114
+      Script: {instanceID: 20434}
+    - Class: 114
+      Script: {instanceID: 20788}
+    - Class: 114
+      Script: {instanceID: 21012}
+    - Class: 114
+      Script: {instanceID: 21090}
+    - Class: 114
+      Script: {instanceID: 21178}
+    - Class: 114
+      Script: {instanceID: 21184}
+    - Class: 114
+      Script: {instanceID: 21518}
+    - Class: 114
+      Script: {instanceID: 21546}
+    - Class: 114
+      Script: {instanceID: 21690}
+    - Class: 114
+      Script: {instanceID: 21900}
+    - Class: 114
+      Script: {instanceID: 21916}
+    - Class: 114
+      Script: {instanceID: 22070}
+    - Class: 114
+      Script: {instanceID: 22074}
+    - Class: 114
+      Script: {instanceID: 22076}
+    - Class: 114
+      Script: {instanceID: 22078}
+    - Class: 114
+      Script: {instanceID: 22080}
+    - Class: 114
+      Script: {instanceID: 22590}
+    - Class: 114
+      Script: {instanceID: 22798}
+    - Class: 114
+      Script: {instanceID: 22928}
+    - Class: 114
+      Script: {instanceID: 23026}
+    - Class: 114
+      Script: {instanceID: 23096}
+    - Class: 114
+      Script: {instanceID: 23118}
+    - Class: 114
+      Script: {instanceID: 23596}
+    - Class: 114
+      Script: {instanceID: 23614}
+    - Class: 114
+      Script: {instanceID: 23700}
+    - Class: 114
+      Script: {instanceID: 23948}
+    - Class: 114
+      Script: {instanceID: 24008}
+    - Class: 114
+      Script: {instanceID: 24338}
+    - Class: 114
+      Script: {instanceID: 24380}
+    - Class: 114
+      Script: {instanceID: 24760}
+>>>>>>> Goto
     - Class: 115
       Script: {instanceID: 0}
     - Class: 135
@@ -314,9 +422,15 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
+<<<<<<< HEAD
       Script: {instanceID: 5010}
     - Class: 114
       Script: {instanceID: 7036}
+=======
+      Script: {instanceID: 20052}
+    - Class: 114
+      Script: {instanceID: 22078}
+>>>>>>> Goto
     - Class: 115
       Script: {instanceID: 0}
     - Class: 157
@@ -2650,4 +2764,8 @@ ScriptsOnlyBuild:
   - Assets/SceneChange/SelectScene.unity
   - Assets/SceneChange/PlayScene.unity
   - Assets/SceneChange/ResultScene.unity
+<<<<<<< HEAD
   playerPath: C:/Users/it232063/Desktop/Ts/QuackDoctor.exe
+=======
+  playerPath: C:/Users/it232113/Downloads/leapmotion#10/QuackDoctor.exe
+>>>>>>> Goto
