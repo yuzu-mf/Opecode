@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 1694259134643061925}
   - component: {fileID: 2956534579829069837}
   - component: {fileID: 2831716272504389232}
+  - component: {fileID: 2003474145698699087}
   m_Layer: 0
   m_Name: TempMocopi
   m_TagString: Untagged
@@ -31,7 +32,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 3, y: 0.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -125,6 +126,7 @@ MonoBehaviour:
   NestedObjects: []
   NetworkedBehaviours:
   - {fileID: 2831716272504389232}
+  - {fileID: 2003474145698699087}
   ForceRemoteRenderTimeframe: 0
 --- !u!114 &2831716272504389232
 MonoBehaviour:
@@ -143,3 +145,18 @@ MonoBehaviour:
   SyncParent: 0
   _autoAOIOverride: 1
   DisableSharedModeInterpolation: 0
+--- !u!114 &2003474145698699087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2587413030620191432}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cf2599fcaf518b49aad515ecac963d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _wristPos: {x: 0, y: 0, z: 0}
+  _wristRot: {x: 0, y: 0, z: 0, w: 0}
+  _isGrabbing: 0

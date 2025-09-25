@@ -16,6 +16,12 @@ public class GameLauncher : MonoBehaviour, INetworkRunnerCallbacks
     [SerializeField]
     private NetworkPrefabRef mocopiPlayerPrefab;
 
+    [SerializeField]
+    private NetworkPrefabRef MesPrefab;
+
+    [SerializeField]
+    private NetworkPrefabRef SyringePrefab;
+
     async void Start()
     {
         var networkRunner = Instantiate(networkRunnerPrefab);
@@ -46,18 +52,36 @@ public class GameLauncher : MonoBehaviour, INetworkRunnerCallbacks
             : mocopiPlayerPrefab;
 
         // アバターの初期位置を計算する
-        // var rand = UnityEngine.Random.insideUnitCircle * 5f;
-        var spawnPosition = new Vector3(0f, 0.5f, 0f);
-
-        // プレイヤーをSpawn
-        var obj = runner.Spawn(prefabToSpawn, spawnPosition, Quaternion.identity, player);
-
-        // 入力権限を付与
-        obj.AssignInputAuthority(player);
-
-        // --- mocopiプレイヤーだった場合、MocopiSimpleReceiver に登録 ---
-        if (playerIndex == 2)
+        if (playerIndex == 1)
         {
+            var spawnPosition = new Vector3(0.18f, 0.5f, -0.58f);
+
+            // プレイヤーをSpawn
+            var obj = runner.Spawn(prefabToSpawn, spawnPosition, Quaternion.identity, player);
+
+            // 入力権限を付与
+            obj.AssignInputAuthority(player);
+
+            // 道具をスポーン
+            var MesSpawnPos = new Vector3(0.16f, 0.2f, -0.28f);
+            var objMes = runner.Spawn(MesPrefab, MesSpawnPos, Quaternion.identity, player);
+            var SyringeSpawnPos = new Vector3(-0.16f, 0.2f, -0.28f);
+            var objSyringe = runner.Spawn(SyringePrefab, SyringeSpawnPos, Quaternion.identity, player);
+        }
+        else // --- mocopiプレイヤーだった場合、MocopiSimpleReceiver に登録 ---
+        {
+            // 位置を指定
+            var spawnPosition = new Vector3(0.78f, 0.55f, 0.35f);
+
+            // 回転を指定
+            var spawnRotation = Quaternion.Euler(-90f, 90f, 0f);
+
+            // プレイヤーをSpawn
+            var obj = runner.Spawn(prefabToSpawn, spawnPosition, spawnRotation, player);
+
+            // 入力権限を付与
+            obj.AssignInputAuthority(player);
+
             var mocopiAvatar = obj.GetComponentInChildren<Mocopi.Receiver.MocopiAvatar>();
             Debug.Log($"Found avatar: {mocopiAvatar}, scene valid? {mocopiAvatar?.gameObject.scene.IsValid()}");
             if (mocopiAvatar != null)
