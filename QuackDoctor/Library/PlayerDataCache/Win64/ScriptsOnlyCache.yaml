@@ -1,7 +1,6 @@
 ScriptsOnlyBuild:
   usedScripts:
     Assembly-CSharp:
-    - HandNetworkSync
     - MocopiSync
     - RemoteHandVisualizer
     - SABoneCollider
@@ -10,17 +9,10 @@ ScriptsOnlyBuild:
     - SurgeryTool
     Assembly-CSharp.dll:
     - GameLauncher
-<<<<<<< HEAD
-    - HandManager
-=======
->>>>>>> Goto
     - PlayChanger
     - ResultChanger
-    - SelectChanger
     - Timer
     - TimerUI
-    - TitleChanger
-    - Watcher
     Fusion.Realtime.dll:
     - Fusion.Photon.Realtime.PhotonAppSettings
     Fusion.Runtime.dll:
@@ -36,6 +28,8 @@ ScriptsOnlyBuild:
     - Fusion.Statistics.FusionStatsConfig
     - Fusion.Statistics.FusionStatsGraphDefault
     - Fusion.Statistics.FusionStatsPanelHeader
+    Fusion.Unity.Editor.dll:
+    - Fusion.Editor.FusionEditorSkin
     Ultraleap.Tracking.Aggregation:
     - JointOcclusion
     Ultraleap.Tracking.Core:
@@ -43,19 +37,17 @@ ScriptsOnlyBuild:
     - Leap.HandEnableDisable
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Core.dll:
-<<<<<<< HEAD
-    - Leap.HandEnableDisable
-=======
->>>>>>> Goto
+    - Leap.CapsuleHand
     - Leap.LeapServiceProvider
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Hands:
+    - Leap.HandsModule.HandBinder
+    Ultraleap.Tracking.Hands.dll:
     - Leap.HandsModule.HandBinder
     Ultraleap.Tracking.PhysicalHands.dll:
     - Leap.PhysicalHands.GrabHelper
     - Leap.PhysicalHands.HardContactParent
     - Leap.PhysicalHands.IgnorePhysicalHands
-    - Leap.PhysicalHands.PhysicalHandsButton
     - Leap.PhysicalHands.PhysicalHandsManager
     Unity.InputSystem.dll:
     - UnityEngine.InputSystem.InputSettings
@@ -90,12 +82,9 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.Toggle
     - UnityEngine.UI.VerticalLayoutGroup
     UnityEngine.UI.dll:
-    - UnityEngine.EventSystems.EventSystem
-    - UnityEngine.EventSystems.StandaloneInputModule
     - UnityEngine.UI.CanvasScaler
     - UnityEngine.UI.GraphicRaycaster
     - UnityEngine.UI.Image
-    - UnityEngine.UI.Slider
     com.sony.mocopi.receiver:
     - Mocopi.Receiver.MocopiAvatar
     - Mocopi.Receiver.MocopiSimpleReceiver
@@ -159,8 +148,6 @@ ScriptsOnlyBuild:
     - UnityEngine.Events.ArgumentCache
     - UnityEngine.Events.PersistentCallGroup
     - UnityEngine.Events.PersistentListenerMode
-    - UnityEngine.Events.UnityEvent
-    - UnityEngine.Events.UnityEvent`1[Leap.PhysicalHands.ContactHand]
     - UnityEngine.Events.UnityEvent`2[Leap.PhysicalHands.ContactHand,UnityEngine.Rigidbody]
     - UnityEngine.RectOffset
     UnityEngine.TextCoreFontEngineModule:
@@ -183,9 +170,6 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.SpriteState
     - UnityEngine.UI.Toggle/ToggleEvent
   methodsToPreserve:
-  - assembly: Assembly-CSharp
-    fullTypeName: TitleChanger
-    methodName: OnPush
   - assembly: Fusion.Unity
     fullTypeName: Fusion.Statistics.FusionStatsGraphBase
     methodName: ToggleRenderDisplay
@@ -230,48 +214,31 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 48
       Script: {instanceID: 0}
+    - Class: 49
+      Script: {instanceID: 0}
+    - Class: 54
+      Script: {instanceID: 0}
     - Class: 64
       Script: {instanceID: 0}
     - Class: 65
       Script: {instanceID: 0}
     - Class: 81
       Script: {instanceID: 0}
+    - Class: 84
+      Script: {instanceID: 0}
     - Class: 89
+      Script: {instanceID: 0}
+    - Class: 90
+      Script: {instanceID: 0}
+    - Class: 95
       Script: {instanceID: 0}
     - Class: 104
       Script: {instanceID: 0}
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 1668}
+      Script: {instanceID: 16710}
     - Class: 114
-<<<<<<< HEAD
-      Script: {instanceID: 2054}
-    - Class: 114
-      Script: {instanceID: 2488}
-    - Class: 114
-      Script: {instanceID: 2876}
-    - Class: 114
-      Script: {instanceID: 2958}
-    - Class: 114
-      Script: {instanceID: 3230}
-    - Class: 114
-      Script: {instanceID: 3498}
-    - Class: 114
-      Script: {instanceID: 4660}
-    - Class: 114
-      Script: {instanceID: 6048}
-    - Class: 114
-      Script: {instanceID: 6648}
-    - Class: 114
-      Script: {instanceID: 6874}
-    - Class: 114
-      Script: {instanceID: 7036}
-    - Class: 114
-      Script: {instanceID: 8054}
-    - Class: 114
-      Script: {instanceID: 8554}
-=======
       Script: {instanceID: 16866}
     - Class: 114
       Script: {instanceID: 17096}
@@ -311,8 +278,6 @@ ScriptsOnlyBuild:
       Script: {instanceID: 19916}
     - Class: 114
       Script: {instanceID: 19934}
-    - Class: 114
-      Script: {instanceID: 20140}
     - Class: 114
       Script: {instanceID: 20268}
     - Class: 114
@@ -370,15 +335,18 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 24008}
     - Class: 114
-      Script: {instanceID: 24338}
+      Script: {instanceID: 24340}
     - Class: 114
-      Script: {instanceID: 24380}
+      Script: {instanceID: 24382}
     - Class: 114
-      Script: {instanceID: 24760}
->>>>>>> Goto
+      Script: {instanceID: 24762}
     - Class: 115
       Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
     - Class: 135
+      Script: {instanceID: 0}
+    - Class: 137
       Script: {instanceID: 0}
     - Class: 157
       Script: {instanceID: 0}
@@ -422,228 +390,14 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-<<<<<<< HEAD
-      Script: {instanceID: 5010}
-    - Class: 114
-      Script: {instanceID: 7036}
-=======
       Script: {instanceID: 20052}
     - Class: 114
       Script: {instanceID: 22078}
->>>>>>> Goto
     - Class: 115
       Script: {instanceID: 0}
     - Class: 157
       Script: {instanceID: 0}
     - Class: 196
-      Script: {instanceID: 0}
-    Assets/SceneChange/SelectScene.unity:
-    - Class: 1
-      Script: {instanceID: 0}
-    - Class: 4
-      Script: {instanceID: 0}
-    - Class: 20
-      Script: {instanceID: 0}
-    - Class: 21
-      Script: {instanceID: 0}
-    - Class: 23
-      Script: {instanceID: 0}
-    - Class: 28
-      Script: {instanceID: 0}
-    - Class: 33
-      Script: {instanceID: 0}
-    - Class: 43
-      Script: {instanceID: 0}
-    - Class: 48
-      Script: {instanceID: 0}
-    - Class: 64
-      Script: {instanceID: 0}
-    - Class: 81
-      Script: {instanceID: 0}
-    - Class: 89
-      Script: {instanceID: 0}
-    - Class: 104
-      Script: {instanceID: 0}
-    - Class: 108
-      Script: {instanceID: 0}
-    - Class: 114
-      Script: {instanceID: 1680}
-    - Class: 114
-      Script: {instanceID: 7036}
-    - Class: 115
-      Script: {instanceID: 0}
-    - Class: 157
-      Script: {instanceID: 0}
-    - Class: 196
-      Script: {instanceID: 0}
-    Assets/SceneChange/TitleScene.unity:
-    - Class: 1
-      Script: {instanceID: 0}
-    - Class: 4
-      Script: {instanceID: 0}
-    - Class: 20
-      Script: {instanceID: 0}
-    - Class: 21
-      Script: {instanceID: 0}
-    - Class: 23
-      Script: {instanceID: 0}
-    - Class: 28
-      Script: {instanceID: 0}
-    - Class: 33
-      Script: {instanceID: 0}
-    - Class: 43
-      Script: {instanceID: 0}
-    - Class: 48
-      Script: {instanceID: 0}
-    - Class: 49
-      Script: {instanceID: 0}
-    - Class: 54
-      Script: {instanceID: 0}
-    - Class: 64
-      Script: {instanceID: 0}
-    - Class: 65
-      Script: {instanceID: 0}
-    - Class: 81
-      Script: {instanceID: 0}
-    - Class: 84
-      Script: {instanceID: 0}
-    - Class: 89
-      Script: {instanceID: 0}
-    - Class: 90
-      Script: {instanceID: 0}
-    - Class: 95
-      Script: {instanceID: 0}
-    - Class: 104
-      Script: {instanceID: 0}
-    - Class: 108
-      Script: {instanceID: 0}
-    - Class: 114
-      Script: {instanceID: 1668}
-    - Class: 114
-      Script: {instanceID: 1824}
-    - Class: 114
-      Script: {instanceID: 2054}
-    - Class: 114
-      Script: {instanceID: 2418}
-    - Class: 114
-      Script: {instanceID: 2958}
-    - Class: 114
-      Script: {instanceID: 2966}
-    - Class: 114
-      Script: {instanceID: 3084}
-    - Class: 114
-      Script: {instanceID: 3210}
-    - Class: 114
-      Script: {instanceID: 3230}
-    - Class: 114
-      Script: {instanceID: 3498}
-    - Class: 114
-      Script: {instanceID: 3602}
-    - Class: 114
-      Script: {instanceID: 3612}
-    - Class: 114
-      Script: {instanceID: 3696}
-    - Class: 114
-      Script: {instanceID: 3714}
-    - Class: 114
-      Script: {instanceID: 3838}
-    - Class: 114
-      Script: {instanceID: 3912}
-    - Class: 114
-      Script: {instanceID: 4110}
-    - Class: 114
-      Script: {instanceID: 4514}
-    - Class: 114
-      Script: {instanceID: 4570}
-    - Class: 114
-      Script: {instanceID: 4874}
-    - Class: 114
-      Script: {instanceID: 4892}
-    - Class: 114
-      Script: {instanceID: 5098}
-    - Class: 114
-      Script: {instanceID: 5226}
-    - Class: 114
-      Script: {instanceID: 5392}
-    - Class: 114
-      Script: {instanceID: 5734}
-    - Class: 114
-      Script: {instanceID: 5746}
-    - Class: 114
-      Script: {instanceID: 5970}
-    - Class: 114
-      Script: {instanceID: 6048}
-    - Class: 114
-      Script: {instanceID: 6136}
-    - Class: 114
-      Script: {instanceID: 6142}
-    - Class: 114
-      Script: {instanceID: 6476}
-    - Class: 114
-      Script: {instanceID: 6504}
-    - Class: 114
-      Script: {instanceID: 6648}
-    - Class: 114
-      Script: {instanceID: 6858}
-    - Class: 114
-      Script: {instanceID: 6874}
-    - Class: 114
-      Script: {instanceID: 7028}
-    - Class: 114
-      Script: {instanceID: 7032}
-    - Class: 114
-      Script: {instanceID: 7034}
-    - Class: 114
-      Script: {instanceID: 7036}
-    - Class: 114
-      Script: {instanceID: 7038}
-    - Class: 114
-      Script: {instanceID: 7536}
-    - Class: 114
-      Script: {instanceID: 7548}
-    - Class: 114
-      Script: {instanceID: 7756}
-    - Class: 114
-      Script: {instanceID: 7886}
-    - Class: 114
-      Script: {instanceID: 7984}
-    - Class: 114
-      Script: {instanceID: 8076}
-    - Class: 114
-      Script: {instanceID: 8572}
-    - Class: 114
-      Script: {instanceID: 8658}
-    - Class: 114
-      Script: {instanceID: 8906}
-    - Class: 114
-      Script: {instanceID: 8966}
-    - Class: 114
-      Script: {instanceID: 9298}
-    - Class: 114
-      Script: {instanceID: 9340}
-    - Class: 114
-      Script: {instanceID: 9720}
-    - Class: 114
-      Script: {instanceID: 9846}
-    - Class: 115
-      Script: {instanceID: 0}
-    - Class: 128
-      Script: {instanceID: 0}
-    - Class: 135
-      Script: {instanceID: 0}
-    - Class: 137
-      Script: {instanceID: 0}
-    - Class: 157
-      Script: {instanceID: 0}
-    - Class: 196
-      Script: {instanceID: 0}
-    - Class: 213
-      Script: {instanceID: 0}
-    - Class: 222
-      Script: {instanceID: 0}
-    - Class: 223
-      Script: {instanceID: 0}
-    - Class: 224
       Script: {instanceID: 0}
   scriptHashData:
   - hash:
@@ -2760,12 +2514,6 @@ ScriptsOnlyBuild:
     className: UnityOnSliderValueChangedMessageListener
   platform: 19
   scenePathNames:
-  - Assets/SceneChange/TitleScene.unity
-  - Assets/SceneChange/SelectScene.unity
   - Assets/SceneChange/PlayScene.unity
   - Assets/SceneChange/ResultScene.unity
-<<<<<<< HEAD
-  playerPath: C:/Users/it232063/Desktop/Ts/QuackDoctor.exe
-=======
-  playerPath: C:/Users/it232113/Downloads/leapmotion#10/QuackDoctor.exe
->>>>>>> Goto
+  playerPath: C:/Users/it232113/Downloads/leapppp#4/QuackDoctor.exe
