@@ -3,24 +3,25 @@ ScriptsOnlyBuild:
     Assembly-CSharp:
     - HandMirror
     - MocopiSync
+    - NetworkedLeapHand
     - SABoneCollider
     - SABoneColliderBuilder
     - SABoneColliderChild
     - SurgeryTool
     Assembly-CSharp.dll:
-    - GameLauncher
-    - HandMirror
-    - PlayChanger
-    - ResultChanger
+    - HandManager
+    - LeapCamera
+    - MultiDisplay
+    - StaminaTest
     - Timer
     - TimerUI
+    - Watcher
     Fusion.Realtime.dll:
     - Fusion.Photon.Realtime.PhotonAppSettings
     Fusion.Runtime.dll:
     - Fusion.NetworkObject
     - Fusion.NetworkObjectPrefabData
     - Fusion.NetworkProjectConfigAsset
-    - Fusion.NetworkRunner
     - Fusion.NetworkTransform
     Fusion.Unity:
     - Fusion.Statistics.FusionNetworkObjectStatsGraph
@@ -29,8 +30,6 @@ ScriptsOnlyBuild:
     - Fusion.Statistics.FusionStatsConfig
     - Fusion.Statistics.FusionStatsGraphDefault
     - Fusion.Statistics.FusionStatsPanelHeader
-    Fusion.Unity.Editor.dll:
-    - Fusion.Editor.FusionEditorSkin
     Ultraleap.Tracking.Aggregation:
     - JointOcclusion
     Ultraleap.Tracking.Core:
@@ -38,7 +37,10 @@ ScriptsOnlyBuild:
     - Leap.HandEnableDisable
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Core.dll:
-    - Leap.CapsuleHand
+    - Leap.Attachments.AttachmentHand
+    - Leap.Attachments.AttachmentHandEnableDisable
+    - Leap.Attachments.AttachmentHands
+    - Leap.Attachments.AttachmentPointBehaviour
     - Leap.HandEnableDisable
     - Leap.LeapServiceProvider
     - Leap.UltraleapSettings
@@ -47,7 +49,6 @@ ScriptsOnlyBuild:
     - Leap.HandsModule.ShowArm
     Ultraleap.Tracking.Hands.dll:
     - Leap.HandsModule.HandBinder
-    - Leap.HandsModule.ShowArm
     Ultraleap.Tracking.PhysicalHands.dll:
     - Leap.PhysicalHands.GrabHelper
     - Leap.PhysicalHands.HardContactParent
@@ -89,6 +90,7 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.CanvasScaler
     - UnityEngine.UI.GraphicRaycaster
     - UnityEngine.UI.Image
+    - UnityEngine.UI.Slider
     com.sony.mocopi.receiver:
     - Mocopi.Receiver.MocopiAvatar
     - Mocopi.Receiver.MocopiSimpleReceiver
@@ -112,7 +114,6 @@ ScriptsOnlyBuild:
     - Fusion.LagCompensationSettings
     - Fusion.NetworkConfiguration
     - Fusion.NetworkObjectGuid
-    - Fusion.NetworkPrefabRef
     - Fusion.NetworkPrefabTableOptions
     - Fusion.NetworkProjectConfig
     - Fusion.NetworkProjectConfigAsset/SerializableSimulationBehaviourMeta
@@ -199,7 +200,7 @@ ScriptsOnlyBuild:
     fullTypeName: Fusion.Statistics.FusionStatsConfig
     methodName: SetWorldCanvasScale
   sceneClasses:
-    Assets/SceneChange/PlayScene.unity:
+    Assets/Scenes/OmoteScene.unity:
     - Class: 1
       Script: {instanceID: 0}
     - Class: 4
@@ -247,11 +248,11 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 20610}
     - Class: 114
-      Script: {instanceID: 20612}
-    - Class: 114
       Script: {instanceID: 20614}
     - Class: 114
       Script: {instanceID: 20688}
+    - Class: 114
+      Script: {instanceID: 21078}
     - Class: 114
       Script: {instanceID: 21154}
     - Class: 114
@@ -265,19 +266,29 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 22844}
     - Class: 114
+      Script: {instanceID: 22994}
+    - Class: 114
       Script: {instanceID: 23242}
     - Class: 114
       Script: {instanceID: 23378}
-    - Class: 114
-      Script: {instanceID: 24322}
     - Class: 114
       Script: {instanceID: 24334}
     - Class: 114
       Script: {instanceID: 24398}
     - Class: 114
+      Script: {instanceID: 24756}
+    - Class: 114
+      Script: {instanceID: 24860}
+    - Class: 114
+      Script: {instanceID: 25132}
+    - Class: 114
+      Script: {instanceID: 25140}
+    - Class: 114
       Script: {instanceID: 25748}
     - Class: 114
       Script: {instanceID: 26246}
+    - Class: 114
+      Script: {instanceID: 26370}
     - Class: 114
       Script: {instanceID: 26430}
     - Class: 114
@@ -301,8 +312,6 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 29658}
     - Class: 114
-      Script: {instanceID: 29754}
-    - Class: 114
       Script: {instanceID: 30506}
     - Class: 114
       Script: {instanceID: 30746}
@@ -321,33 +330,39 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 33112}
     - Class: 114
-      Script: {instanceID: 33520}
+      Script: {instanceID: 33320}
     - Class: 114
-      Script: {instanceID: 33898}
+      Script: {instanceID: 33524}
     - Class: 114
-      Script: {instanceID: 34346}
+      Script: {instanceID: 33902}
     - Class: 114
-      Script: {instanceID: 34558}
+      Script: {instanceID: 34350}
     - Class: 114
-      Script: {instanceID: 34816}
+      Script: {instanceID: 34562}
     - Class: 114
-      Script: {instanceID: 35758}
+      Script: {instanceID: 34820}
     - Class: 114
-      Script: {instanceID: 35970}
+      Script: {instanceID: 35762}
     - Class: 114
-      Script: {instanceID: 36066}
+      Script: {instanceID: 35974}
     - Class: 114
-      Script: {instanceID: 36510}
+      Script: {instanceID: 36070}
     - Class: 114
-      Script: {instanceID: 36610}
+      Script: {instanceID: 36514}
     - Class: 114
-      Script: {instanceID: 36886}
+      Script: {instanceID: 36614}
     - Class: 114
-      Script: {instanceID: 37052}
+      Script: {instanceID: 36890}
     - Class: 114
-      Script: {instanceID: 37308}
+      Script: {instanceID: 37024}
     - Class: 114
-      Script: {instanceID: 48966}
+      Script: {instanceID: 37056}
+    - Class: 114
+      Script: {instanceID: 37312}
+    - Class: 114
+      Script: {instanceID: 48952}
+    - Class: 114
+      Script: {instanceID: 116222}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -367,45 +382,6 @@ ScriptsOnlyBuild:
     - Class: 223
       Script: {instanceID: 0}
     - Class: 224
-      Script: {instanceID: 0}
-    Assets/SceneChange/ResultScene.unity:
-    - Class: 1
-      Script: {instanceID: 0}
-    - Class: 4
-      Script: {instanceID: 0}
-    - Class: 20
-      Script: {instanceID: 0}
-    - Class: 21
-      Script: {instanceID: 0}
-    - Class: 23
-      Script: {instanceID: 0}
-    - Class: 28
-      Script: {instanceID: 0}
-    - Class: 33
-      Script: {instanceID: 0}
-    - Class: 43
-      Script: {instanceID: 0}
-    - Class: 48
-      Script: {instanceID: 0}
-    - Class: 64
-      Script: {instanceID: 0}
-    - Class: 81
-      Script: {instanceID: 0}
-    - Class: 89
-      Script: {instanceID: 0}
-    - Class: 104
-      Script: {instanceID: 0}
-    - Class: 108
-      Script: {instanceID: 0}
-    - Class: 114
-      Script: {instanceID: 20612}
-    - Class: 114
-      Script: {instanceID: 31042}
-    - Class: 115
-      Script: {instanceID: 0}
-    - Class: 157
-      Script: {instanceID: 0}
-    - Class: 196
       Script: {instanceID: 0}
   scriptHashData:
   - hash:
@@ -2180,6 +2156,12 @@ ScriptsOnlyBuild:
     className: HardContactHand
   - hash:
       serializedVersion: 2
+      Hash: 6730c51830a39980e0dc442f50c6f670
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: NetworkedLeapHand
+  - hash:
+      serializedVersion: 2
       Hash: 654cebef8aa88cb6cd0504505364d614
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.Editor
@@ -2790,8 +2772,13 @@ ScriptsOnlyBuild:
     assemblyName: Unity.VisualScripting.State
     namespaceName: Unity.VisualScripting
     className: StateMachine
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MultiDisplay
   platform: 19
   scenePathNames:
-  - Assets/SceneChange/PlayScene.unity
-  - Assets/SceneChange/ResultScene.unity
-  playerPath: C:/Users/it232113/Downloads/leapppp#5/QuackDoctor.exe
+  - Assets/Scenes/OmoteScene.unity
+  playerPath: C:/Users/it232063/Desktop/Test/QuackDoctor.exe
