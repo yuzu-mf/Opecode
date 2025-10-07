@@ -29,14 +29,6 @@ public class LeapCamera : MonoBehaviour
             {
                 transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime);
             }
-            else if (handScreenPos.y >= Screen.height - edgeSize)
-            {
-                transform.Rotate(Vector3.right, -rotateSpeed * Time.deltaTime);
-            }
-            else if (handScreenPos.y <= edgeSize)
-            {
-                transform.Rotate(Vector3.right, rotateSpeed * Time.deltaTime);
-            }
         }
     }
 }
