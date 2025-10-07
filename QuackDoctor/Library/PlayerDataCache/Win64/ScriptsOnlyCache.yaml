@@ -12,6 +12,7 @@ ScriptsOnlyBuild:
     - HandManager
     - LeapCamera
     - MultiDisplay
+    - Play2Changer
     - StaminaTest
     - Timer
     - TimerUI
@@ -37,10 +38,6 @@ ScriptsOnlyBuild:
     - Leap.HandEnableDisable
     - Leap.UltraleapSettings
     Ultraleap.Tracking.Core.dll:
-    - Leap.Attachments.AttachmentHand
-    - Leap.Attachments.AttachmentHandEnableDisable
-    - Leap.Attachments.AttachmentHands
-    - Leap.Attachments.AttachmentPointBehaviour
     - Leap.HandEnableDisable
     - Leap.LeapServiceProvider
     - Leap.UltraleapSettings
@@ -49,10 +46,10 @@ ScriptsOnlyBuild:
     - Leap.HandsModule.ShowArm
     Ultraleap.Tracking.Hands.dll:
     - Leap.HandsModule.HandBinder
+    - Leap.HandsModule.ShowArm
     Ultraleap.Tracking.PhysicalHands.dll:
     - Leap.PhysicalHands.GrabHelper
     - Leap.PhysicalHands.HardContactParent
-    - Leap.PhysicalHands.IgnorePhysicalHands
     - Leap.PhysicalHands.PhysicalHandsManager
     Unity.InputSystem.dll:
     - UnityEngine.InputSystem.InputSettings
@@ -200,7 +197,7 @@ ScriptsOnlyBuild:
     fullTypeName: Fusion.Statistics.FusionStatsConfig
     methodName: SetWorldCanvasScale
   sceneClasses:
-    Assets/Scenes/OmoteScene.unity:
+    Assets/SceneChange/Play2Scene.unity:
     - Class: 1
       Script: {instanceID: 0}
     - Class: 4
@@ -242,127 +239,119 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 20604}
+      Script: {instanceID: 20612}
     - Class: 114
-      Script: {instanceID: 20608}
+      Script: {instanceID: 20616}
     - Class: 114
-      Script: {instanceID: 20610}
+      Script: {instanceID: 20618}
     - Class: 114
-      Script: {instanceID: 20614}
+      Script: {instanceID: 20622}
     - Class: 114
-      Script: {instanceID: 20688}
+      Script: {instanceID: 20696}
     - Class: 114
-      Script: {instanceID: 21078}
+      Script: {instanceID: 21162}
     - Class: 114
-      Script: {instanceID: 21154}
+      Script: {instanceID: 21736}
     - Class: 114
-      Script: {instanceID: 21728}
+      Script: {instanceID: 21794}
     - Class: 114
-      Script: {instanceID: 21786}
+      Script: {instanceID: 22386}
     - Class: 114
-      Script: {instanceID: 22378}
+      Script: {instanceID: 22630}
     - Class: 114
-      Script: {instanceID: 22622}
+      Script: {instanceID: 22852}
     - Class: 114
-      Script: {instanceID: 22844}
+      Script: {instanceID: 23250}
     - Class: 114
-      Script: {instanceID: 22994}
+      Script: {instanceID: 23386}
     - Class: 114
-      Script: {instanceID: 23242}
+      Script: {instanceID: 24342}
     - Class: 114
-      Script: {instanceID: 23378}
+      Script: {instanceID: 24406}
     - Class: 114
-      Script: {instanceID: 24334}
-    - Class: 114
-      Script: {instanceID: 24398}
-    - Class: 114
-      Script: {instanceID: 24756}
-    - Class: 114
-      Script: {instanceID: 24860}
-    - Class: 114
-      Script: {instanceID: 25132}
+      Script: {instanceID: 24868}
     - Class: 114
       Script: {instanceID: 25140}
     - Class: 114
-      Script: {instanceID: 25748}
+      Script: {instanceID: 25148}
     - Class: 114
-      Script: {instanceID: 26246}
+      Script: {instanceID: 25756}
     - Class: 114
-      Script: {instanceID: 26370}
+      Script: {instanceID: 26254}
     - Class: 114
-      Script: {instanceID: 26430}
+      Script: {instanceID: 26378}
     - Class: 114
-      Script: {instanceID: 26546}
+      Script: {instanceID: 26438}
     - Class: 114
-      Script: {instanceID: 26800}
+      Script: {instanceID: 26554}
     - Class: 114
-      Script: {instanceID: 27202}
+      Script: {instanceID: 26808}
     - Class: 114
-      Script: {instanceID: 27338}
+      Script: {instanceID: 27210}
     - Class: 114
-      Script: {instanceID: 27466}
+      Script: {instanceID: 27346}
     - Class: 114
-      Script: {instanceID: 28084}
+      Script: {instanceID: 27474}
+    - Class: 114
+      Script: {instanceID: 28092}
     - Class: 114
       Script: {instanceID: 28384}
     - Class: 114
-      Script: {instanceID: 28664}
+      Script: {instanceID: 28396}
     - Class: 114
-      Script: {instanceID: 29306}
+      Script: {instanceID: 28676}
     - Class: 114
-      Script: {instanceID: 29658}
+      Script: {instanceID: 29318}
     - Class: 114
-      Script: {instanceID: 30506}
+      Script: {instanceID: 29670}
     - Class: 114
-      Script: {instanceID: 30746}
+      Script: {instanceID: 30518}
     - Class: 114
-      Script: {instanceID: 31454}
+      Script: {instanceID: 30758}
     - Class: 114
-      Script: {instanceID: 31594}
+      Script: {instanceID: 31466}
     - Class: 114
-      Script: {instanceID: 32466}
+      Script: {instanceID: 31606}
     - Class: 114
-      Script: {instanceID: 32908}
+      Script: {instanceID: 31794}
     - Class: 114
-      Script: {instanceID: 32998}
+      Script: {instanceID: 32920}
     - Class: 114
-      Script: {instanceID: 33026}
+      Script: {instanceID: 33010}
     - Class: 114
-      Script: {instanceID: 33112}
+      Script: {instanceID: 33038}
     - Class: 114
-      Script: {instanceID: 33320}
+      Script: {instanceID: 33124}
     - Class: 114
-      Script: {instanceID: 33524}
+      Script: {instanceID: 33332}
     - Class: 114
-      Script: {instanceID: 33902}
+      Script: {instanceID: 33536}
     - Class: 114
-      Script: {instanceID: 34350}
+      Script: {instanceID: 33914}
     - Class: 114
-      Script: {instanceID: 34562}
+      Script: {instanceID: 34362}
     - Class: 114
-      Script: {instanceID: 34820}
+      Script: {instanceID: 34574}
     - Class: 114
-      Script: {instanceID: 35762}
+      Script: {instanceID: 34832}
     - Class: 114
-      Script: {instanceID: 35974}
+      Script: {instanceID: 35774}
     - Class: 114
-      Script: {instanceID: 36070}
+      Script: {instanceID: 35986}
     - Class: 114
-      Script: {instanceID: 36514}
+      Script: {instanceID: 36082}
     - Class: 114
-      Script: {instanceID: 36614}
+      Script: {instanceID: 36526}
     - Class: 114
-      Script: {instanceID: 36890}
+      Script: {instanceID: 36626}
     - Class: 114
-      Script: {instanceID: 37024}
+      Script: {instanceID: 36902}
     - Class: 114
-      Script: {instanceID: 37056}
+      Script: {instanceID: 37068}
     - Class: 114
-      Script: {instanceID: 37312}
+      Script: {instanceID: 37324}
     - Class: 114
-      Script: {instanceID: 48952}
-    - Class: 114
-      Script: {instanceID: 116222}
+      Script: {instanceID: 49012}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -1536,6 +1525,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.TextMeshPro
     namespaceName: TMPro
     className: TMP_SubMesh
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MultiDisplay
   - hash:
       serializedVersion: 2
       Hash: dd7365d011fb5975838f523fc9b1668a
@@ -2772,13 +2767,7 @@ ScriptsOnlyBuild:
     assemblyName: Unity.VisualScripting.State
     namespaceName: Unity.VisualScripting
     className: StateMachine
-  - hash:
-      serializedVersion: 2
-      Hash: 751e5bae2a317288c2ab58d66687092b
-    assemblyName: Assembly-CSharp
-    namespaceName: 
-    className: MultiDisplay
   platform: 19
   scenePathNames:
-  - Assets/Scenes/OmoteScene.unity
+  - Assets/SceneChange/Play2Scene.unity
   playerPath: C:/Users/it232063/Desktop/Test/QuackDoctor.exe
