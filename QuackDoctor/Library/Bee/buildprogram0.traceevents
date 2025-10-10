@@ -1,85 +1,10 @@
 { "pid": 35942, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "netcorerun.dll" } },
 { "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
 { "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-{ "pid": 35942, "tid": 1, "ts": 1759974250593886, "dur": 535222, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974250595007, "dur": 57741, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974250933519, "dur": 10288, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974250943810, "dur": 185287, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974250944955, "dur": 57029, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974251135099, "dur": 1027, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974251134747, "dur": 1560, "ph": "X", "name": "Write chrome-trace events", "args": {} },
-=======
-{ "pid": 35942, "tid": 1, "ts": 1759894605149901, "dur": 603741, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759894605151139, "dur": 71638, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759894605548728, "dur": 9892, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759894605558626, "dur": 194987, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759894605560130, "dur": 56099, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759894605761511, "dur": 1385, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759894605761042, "dur": 2094, "ph": "X", "name": "Write chrome-trace events", "args": {} },
->>>>>>> origin/JION!!!!
-=======
-{ "pid": 35942, "tid": 1, "ts": 1759974432911711, "dur": 851097, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974432913236, "dur": 95326, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974433480584, "dur": 12537, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974433493136, "dur": 269652, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974433494981, "dur": 72527, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974433772264, "dur": 1648, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1759974433771615, "dur": 2622, "ph": "X", "name": "Write chrome-trace events", "args": {} },
->>>>>>> Cshow
-=======
-{ "pid": 35942, "tid": 1, "ts": 1760075557217292, "dur": 1081024, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760075557219105, "dur": 121738, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760075557943946, "dur": 6856, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760075557950807, "dur": 347493, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760075557954681, "dur": 91337, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760075558309375, "dur": 1945, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760075558308594, "dur": 3054, "ph": "X", "name": "Write chrome-trace events", "args": {} },
->>>>>>> Cshow
-=======
-{ "pid": 35942, "tid": 1, "ts": 1760074953638698, "dur": 1842296, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760074953643564, "dur": 242271, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760074954852573, "dur": 28226, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760074954880822, "dur": 600084, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760074954884295, "dur": 156296, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760074955504142, "dur": 3597, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760074955502817, "dur": 5620, "ph": "X", "name": "Write chrome-trace events", "args": {} },
->>>>>>> origin/JION!!!!
-=======
-<<<<<<< Updated upstream
-{ "pid": 35942, "tid": 1, "ts": 1760078638062783, "dur": 571370, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078638063768, "dur": 62481, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078638443807, "dur": 8940, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078638452751, "dur": 181386, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078638454243, "dur": 45592, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078638640479, "dur": 1205, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078638640086, "dur": 1808, "ph": "X", "name": "Write chrome-trace events", "args": {} },
-=======
-{ "pid": 35942, "tid": 1, "ts": 1760077741518449, "dur": 900732, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760077741519871, "dur": 93416, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760077742149159, "dur": 14105, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760077742163268, "dur": 255897, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760077742167186, "dur": 65157, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760077742428103, "dur": 1541, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760077742427506, "dur": 2456, "ph": "X", "name": "Write chrome-trace events", "args": {} },
->>>>>>> Stashed changes
->>>>>>> origin/Cshow
-=======
-{ "pid": 35942, "tid": 1, "ts": 1760078830794011, "dur": 155508, "ph": "X", "name": "BuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830794921, "dur": 45242, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830849474, "dur": 60447, "ph": "X", "name": "RunBuildProgram", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830849923, "dur": 46095, "ph": "X", "name": "PlayerBuildProgramBase.SetupPlayerBuild", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830850481, "dur": 24859, "ph": "X", "name": "SetupDataFiles", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830875693, "dur": 1144, "ph": "X", "name": "SetupCopyPlugins", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830885314, "dur": 3106, "ph": "X", "name": "SetupUnityLinker", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830916925, "dur": 8070, "ph": "X", "name": "OutputData.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830924997, "dur": 24514, "ph": "X", "name": "Backend.Write", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830926190, "dur": 11395, "ph": "X", "name": "JsonToString", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830955450, "dur": 1075, "ph": "X", "name": "", "args": {} },
-{ "pid": 35942, "tid": 1, "ts": 1760078830955087, "dur": 1640, "ph": "X", "name": "Write chrome-trace events", "args": {} },
->>>>>>> manato
+{ "pid": 35942, "tid": 1, "ts": 1760080086762402, "dur": 689806, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760080086763513, "dur": 78972, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760080087218701, "dur": 12082, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760080087230787, "dur": 221396, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760080087232261, "dur": 62564, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760080087460165, "dur": 1525, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760080087459497, "dur": 2442, "ph": "X", "name": "Write chrome-trace events", "args": {} },
