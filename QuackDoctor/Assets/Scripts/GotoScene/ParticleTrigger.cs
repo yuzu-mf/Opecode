@@ -2,14 +2,17 @@ using UnityEngine;
 
 public class ParticleTrigger : MonoBehaviour
 {
-    [SerializeField] private GameObject particlePrefab; // 再生するパーティクルのプレハブ
-    [SerializeField] private Transform spawnPoint;      // パーティクルを出す位置（空の場合は自分の位置）
+    // 再生するパーティクルのプレハブ
+    [SerializeField] private GameObject particlePrefab;
+
+    // パーティクルを出す位置（空の場合は自分の位置）
+    [SerializeField] private Transform spawnPoint;
 
     private GameObject particleInstance;
 
     void Update()
     {
-        // 今はスペースキーを押したら再生
+        // スペースキーで再生
         if (Input.GetKeyDown(KeyCode.Space))
         {
             PlayParticleOnce();
@@ -27,22 +30,22 @@ public class ParticleTrigger : MonoBehaviour
             return;
         }
 
-        // すでにインスタンスがある場合は消す（再生成防止）
+        // すでにインスタンスがある場合は消す
         if (particleInstance != null)
         {
             Destroy(particleInstance);
         }
 
-        // パーティクル生成
+        // 生成するとこ
         Vector3 pos = spawnPoint != null ? spawnPoint.position : transform.position;
         particleInstance = Instantiate(particlePrefab, pos, Quaternion.identity);
 
-        // ParticleSystem があれば自動で再生
+        // ParticleSystemがあれば自動で再生
         var ps = particleInstance.GetComponent<ParticleSystem>();
         if (ps != null)
         {
             ps.Play();
-            // パーティクルの寿命が終わったら自動で削除
+            // 終わったら自動で削除
             Destroy(particleInstance, ps.main.duration + ps.main.startLifetime.constantMax);
         }
     }
