@@ -2,6 +2,7 @@
 { "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
 { "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
 <<<<<<< HEAD
+<<<<<<< HEAD
 { "pid": 35942, "tid": 1, "ts": 1760427110947661, "dur": 580518, "ph": "X", "name": "BuildProgram", "args": {} },
 { "pid": 35942, "tid": 1, "ts": 1760427110948621, "dur": 65441, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
 { "pid": 35942, "tid": 1, "ts": 1760427111348927, "dur": 4089, "ph": "X", "name": "OutputData.Write", "args": {} },
@@ -48,3 +49,12 @@
 >>>>>>> origin/manato
 >>>>>>> main
 >>>>>>> Cshow
+=======
+{ "pid": 35942, "tid": 1, "ts": 1760420055107575, "dur": 841952, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760420055109268, "dur": 137770, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760420055702478, "dur": 5644, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760420055708125, "dur": 241382, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760420055713097, "dur": 64409, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760420055958158, "dur": 1507, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760420055957624, "dur": 2317, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+>>>>>>> origin/manato
