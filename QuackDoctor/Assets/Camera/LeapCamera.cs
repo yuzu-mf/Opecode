@@ -7,27 +7,51 @@ public class LeapCamera : MonoBehaviour
 {
     public LeapServiceProvider provider;
 
-    public float rotateSpeed = 50f; // 回転速度
-    public float edgeSize = 10f;    // 端と判定する幅（px）
+    public float rotateSpeed = 50f;
+    public float edgeSizeX = 10f;
+    public float edgeSizeY = 10f;
+
+   
 
     void Update()
     {
         if (provider == null || provider.CurrentFrame == null) return;
 
-        // 検出中の手を取得
         var hands = provider.CurrentFrame.Hands;
         foreach (var hand in hands)
         {
-            // 手のワールド座標をスクリーン座標に変換
             Vector3 handScreenPos = Camera.main.WorldToScreenPoint(hand.Pinky.TipPosition);
 
-            if (handScreenPos.x <= edgeSize)
+            bool isMoving = false;
+
+            if (handScreenPos.x <= edgeSizeX)
             {
-                transform.Rotate(Vector3.up, -rotateSpeed * Time.deltaTime);
+                transform.Rotate(Vector3.up, -rotateSpeed * Time.deltaTime, Space.World);
+                isMoving = true;
             }
-            else if (handScreenPos.x >= Screen.width - edgeSize)
+            else if (handScreenPos.x >= Screen.width - edgeSizeX)
             {
-                transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime);
+                transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime, Space.World);
+                isMoving = true;
+            }
+
+            if (!isMoving)
+            {
+                Vector3 currentRotation = transform.localEulerAngles;
+                if (currentRotation.x > 180f)
+                    currentRotation.x -= 360f;
+
+                float minX = -20f; 
+                float maxX = 40f; 
+
+                if (handScreenPos.y <= edgeSizeY && currentRotation.x < maxX)
+                {
+                    transform.Rotate(Vector3.right, rotateSpeed * Time.deltaTime, Space.Self);
+                }
+                else if (handScreenPos.y >= Screen.height - edgeSizeY && currentRotation.x > minX)
+                {
+                    transform.Rotate(Vector3.right, -rotateSpeed * Time.deltaTime, Space.Self);
+                }
             }
         }
     }
