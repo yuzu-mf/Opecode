@@ -1,11 +1,13 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SceneChangeState : IGameState
 {
     public void Enter(GameManager manager)
     {
         Debug.Log("状態：シーンチェンジ処理に入りました。");
-        // 現時点では実際のシーン切替なし
+
+        SceneManager.LoadScene("ResultScene");
     }
 
     public void Update(GameManager manager)
