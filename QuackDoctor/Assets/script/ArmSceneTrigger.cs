@@ -8,6 +8,7 @@ public class ArmSceneTrigger : MonoBehaviour
     private static bool rightArmHit = false;
     private static bool leftArmHit = false;
     private static bool hasLoaded = false; // “ñd‘JˆÚ–h~
+    private bool isActive = false;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -29,9 +30,12 @@ public class ArmSceneTrigger : MonoBehaviour
         if (rightArmHit && leftArmHit && !hasLoaded)
         {
             hasLoaded = true;
-            Debug.Log("—¼˜r‚ªˆê“x‚¸‚Â“–‚½‚Á‚½‚Ì‚ÅƒV[ƒ“‘JˆÚ‚µ‚Ü‚·I");
-            SceneManager.LoadScene(nextSceneName);
+            isActive = true;
         }
+    }
+    public bool GetIsActive()
+    {
+        return isActive;
     }
 }
 
