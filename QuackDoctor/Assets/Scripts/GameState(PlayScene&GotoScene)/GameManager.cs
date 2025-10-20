@@ -20,10 +20,10 @@ public class GameManager : MonoBehaviour
         currentState.Update(this);
 
         // デバッグ：スペースで次のステートへ進行
-        if (Input.GetKeyDown(KeyCode.Space) && !isTransitioning)
-        {
-            AdvanceToNextState();
-        }
+        //if (Input.GetKeyDown(KeyCode.Space) && !isTransitioning)
+        //{
+        //    AdvanceToNextState();
+        //}
     }
 
     /// <summary>
@@ -31,8 +31,9 @@ public class GameManager : MonoBehaviour
     /// </summary>
     public void ChangeState(IGameState newState)
     {
-        isTransitioning = true;
+        if (isTransitioning) return; // 二重呼び出し防止
 
+        isTransitioning = true;
         if (currentState != null)
             currentState.Exit(this);
 
@@ -42,43 +43,6 @@ public class GameManager : MonoBehaviour
             currentState.Enter(this);
 
         isTransitioning = false;
-    }
-
-    /// <summary>
-    /// スペースキーで進行（デバッグ用）
-    /// </summary>
-    private void AdvanceToNextState()
-    {
-        switch (currentState)
-        {
-            case BeforeStartState:
-                ChangeState(new DecideWoundState());
-                break;
-
-            case DecideWoundState:
-                ChangeState(new FractureTreatmentState());
-                break;
-
-            case FractureTreatmentState:
-                ChangeState(new InjectionTreatmentState());
-                break;
-
-            case InjectionTreatmentState:
-                ChangeState(new TransplantTreatmentState());
-                break;
-
-            case TransplantTreatmentState:
-                ChangeState(new SurgeryCompleteState());
-                break;
-
-            case SurgeryCompleteState:
-                ChangeState(new SceneChangeState());
-                break;
-
-            case SceneChangeState:
-                Debug.Log("シーンチェンジ処理（未実装）");
-                break;
-        }
     }
 
     public WoundManager GetWoundManager() => woundManager;
