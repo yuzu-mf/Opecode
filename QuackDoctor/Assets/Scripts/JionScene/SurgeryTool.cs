@@ -12,16 +12,8 @@ public class SurgeryTool : MonoBehaviour
     private float time = 0.0f;
     private void Update()
     {
-        if (isSceneChange==true)
-        {
-            time += Time.deltaTime;
-            if(time>1.0f)
-            {
-                SceneManager.LoadScene("ResultScene");
-            }
-        }
-    }
 
+    }
     private void OnTriggerEnter(Collider other)
     {
         // --- ƒƒX‚Å”ç•†‚ğÁ‚· ---
