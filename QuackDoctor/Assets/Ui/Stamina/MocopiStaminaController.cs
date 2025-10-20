@@ -16,7 +16,7 @@ public class MocopiStaminaController : MonoBehaviour
     [Header("動作を検出するボーン（例: Hips や Chest）")]
     [SerializeField] private Transform motionReference;
 
-    [Header("mocopiアバターのAnimator")]
+    [Header("mocopiアバターのReciever")]
     [SerializeField] private MocopiSimpleReceiver mocopiSimpleReceiver;
 
     [Header("動いていると判定する最小移動距離")]
@@ -53,12 +53,14 @@ public class MocopiStaminaController : MonoBehaviour
         if (isMoving && !isExhausted)
         {
             // 動いている → 減少
-            currentStamina -= decreaseSpeed * Time.deltaTime;
+            currentStamina -= 1;
+            Debug.Log("動いてるよ！");
         }
         else
         {
             // 止まっている → 回復
-            currentStamina += recoverySpeed * Time.deltaTime;
+            currentStamina += 1;
+            Debug.Log("止まってるよ！");
         }
 
         // 範囲制限
