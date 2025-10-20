@@ -5,18 +5,19 @@ using UnityEngine.SceneManagement;
 
 public class ResultChanger : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
+    public ArmSceneTrigger armscene;
+    private bool isPush = false;
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space))
+        if (armscene.GetIsActive() == true && isPush == true)
         {
             SceneManager.LoadScene("TitleScene");
+            Debug.Log("ƒV[ƒ“‚ğ‘JˆÚ‚µ‚Ü‚·");
         }
+    }
+    public void OnPush()
+    {
+        isPush = true;
     }
 }
