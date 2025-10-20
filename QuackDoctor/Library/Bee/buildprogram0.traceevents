@@ -2,6 +2,15 @@
 { "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
 { "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
 <<<<<<< HEAD
+{ "pid": 35942, "tid": 1, "ts": 1760928010855914, "dur": 662398, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760928010857101, "dur": 72780, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760928011315647, "dur": 5938, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760928011321589, "dur": 196705, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760928011326189, "dur": 52993, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760928011526125, "dur": 1379, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1760928011525676, "dur": 2080, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+=======
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 { "pid": 35942, "tid": 1, "ts": 1760926230487070, "dur": 783004, "ph": "X", "name": "BuildProgram", "args": {} },
@@ -48,6 +57,7 @@
 >>>>>>> origin/JION!!!!
 >>>>>>> main
 >>>>>>> origin/manato
+<<<<<<< HEAD
 =======
 { "pid": 35942, "tid": 1, "ts": 1760929586431099, "dur": 662472, "ph": "X", "name": "BuildProgram", "args": {} },
 { "pid": 35942, "tid": 1, "ts": 1760929586432391, "dur": 78606, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
@@ -57,3 +67,6 @@
 { "pid": 35942, "tid": 1, "ts": 1760929587101394, "dur": 1407, "ph": "X", "name": "", "args": {} },
 { "pid": 35942, "tid": 1, "ts": 1760929587100911, "dur": 2166, "ph": "X", "name": "Write chrome-trace events", "args": {} },
 >>>>>>> origin/JION!!!!
+=======
+>>>>>>> main
+>>>>>>> origin/manato
