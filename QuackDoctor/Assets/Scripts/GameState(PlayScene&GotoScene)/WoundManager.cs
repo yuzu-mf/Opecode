@@ -19,6 +19,7 @@ public class WoundManager : MonoBehaviour
 
     private Dictionary<WoundType, Transform> woundSpots = new Dictionary<WoundType, Transform>();
     private GameObject activeParticle; // 現在治療中のパーティクル
+    private Transform activeTarget;    // 現在パーティクルが追従すべき Transform
 
     /// <summary>
     /// 患部をランダムに決定（骨折・注射・移植の3つをそれぞれ1地点ずつ）
@@ -51,11 +52,12 @@ public class WoundManager : MonoBehaviour
     }
 
     /// <summary>
-    /// 指定種類の患部に赤パーティクルを表示（ループあり）
+    /// 指定種類の患部に赤パーティクルを表示（ループあり・追従あり）
     /// </summary>
     public void ShowActiveWound(WoundType type)
     {
         ClearParticle();
+
         Transform pos = GetWoundPosition(type);
         if (pos == null)
         {
@@ -65,13 +67,14 @@ public class WoundManager : MonoBehaviour
 
         if (redParticlePrefab != null)
         {
-            activeParticle = Instantiate(redParticlePrefab, pos.position, Quaternion.identity);
-            Debug.Log($" {type} の患部に赤パーティクル表示");
+            activeParticle = Instantiate(redParticlePrefab, pos.position, Quaternion.Euler(-90f, 0f, 0f));
+            activeTarget = pos;
+            Debug.Log($"{type} の患部に赤パーティクル表示（追従開始）");
         }
     }
 
     /// <summary>
-    /// 指定種類の患部で治癒パーティクルを再生（ループなし）
+    /// 指定種類の患部で治癒パーティクルを再生
     /// </summary>
     public void PlayHealParticle(WoundType type)
     {
@@ -83,7 +86,7 @@ public class WoundManager : MonoBehaviour
         if (healParticlePrefab != null)
         {
             Instantiate(healParticlePrefab, pos.position, Quaternion.identity);
-            Debug.Log($" {type} の患部が治癒！");
+            Debug.Log($"{type} の患部が治癒！");
         }
     }
 
@@ -96,6 +99,19 @@ public class WoundManager : MonoBehaviour
         {
             Destroy(activeParticle);
             activeParticle = null;
+            activeTarget = null;
+        }
+    }
+
+    /// <summary>
+    /// 動く患部位置にパーティクルを追従させる
+    /// </summary>
+    private void Update()
+    {
+        if (activeParticle != null && activeTarget != null)
+        {
+            // 対象位置に追従
+            activeParticle.transform.position = activeTarget.position;
         }
     }
 }

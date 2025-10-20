@@ -5,8 +5,18 @@ using UnityEngine.SceneManagement;
 
 public class TitleChanger : MonoBehaviour
 {
-   public void OnPush()
+    public ArmSceneTrigger armscene;
+    private bool isPush = false;
+
+    private void Update()
     {
-        SceneManager.LoadScene("SelectScene");
+        if (armscene.GetIsActive() == true && isPush == true)
+        {
+            SceneManager.LoadScene("SelectScene");
+        }
+    }
+    public void OnPush()
+    {
+        isPush = true;
     }
 }

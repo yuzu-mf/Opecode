@@ -7,9 +7,10 @@ public class LeapCamera : MonoBehaviour
 {
     public LeapServiceProvider provider;
 
-    public float rotateSpeed = 50f; // 回転速度
-    public float edgeSizeX = 10f;    // 端と判定する幅（px）
+    public float rotateSpeed = 50f;
+    public float edgeSizeX = 10f;
     public float edgeSizeY = 10f;
+
    
 
     void Update()
@@ -36,11 +37,18 @@ public class LeapCamera : MonoBehaviour
 
             if (!isMoving)
             {
-                if (handScreenPos.y <= edgeSizeY)
+                Vector3 currentRotation = transform.localEulerAngles;
+                if (currentRotation.x > 180f)
+                    currentRotation.x -= 360f;
+
+                float minX = -20f; 
+                float maxX = 40f; 
+
+                if (handScreenPos.y <= edgeSizeY && currentRotation.x < maxX)
                 {
                     transform.Rotate(Vector3.right, rotateSpeed * Time.deltaTime, Space.Self);
                 }
-                else if (handScreenPos.y >= Screen.height - edgeSizeY)
+                else if (handScreenPos.y >= Screen.height - edgeSizeY && currentRotation.x > minX)
                 {
                     transform.Rotate(Vector3.right, -rotateSpeed * Time.deltaTime, Space.Self);
                 }
