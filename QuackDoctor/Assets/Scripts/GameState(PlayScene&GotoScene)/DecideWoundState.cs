@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class DecideWoundState : IGameState
 {
+    private bool isDone = false;
+
     public void Enter(GameManager manager)
     {
         Debug.Log("ó‘ÔFŠ³•”Œˆ’èˆ—‚É“ü‚è‚Ü‚µ‚½B");
@@ -10,7 +12,15 @@ public class DecideWoundState : IGameState
         woundManager?.DecideAllWounds();
     }
 
-    public void Update(GameManager manager) { }
+    public void Update(GameManager manager)
+    {
+        if (Input.GetKeyDown(KeyCode.P) && !isDone)
+        {
+            isDone = true;
+            Exit(manager);
+            manager.ChangeState(new FractureTreatmentState());
+        }
+    }
 
     public void Exit(GameManager manager)
     {
