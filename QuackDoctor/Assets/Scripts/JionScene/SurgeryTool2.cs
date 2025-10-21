@@ -51,6 +51,7 @@ public class SurgeryTool2 : NetworkBehaviour
             if (organRenderer != null)
             {
                 organRenderer.material.color = Color.green; // 緑にする
+                RefereeManager.isWinner = true;
                 isSceneChange = true;
             }
             Debug.Log("臓器に注射成功 → 緑色に変化 & クリア！");
