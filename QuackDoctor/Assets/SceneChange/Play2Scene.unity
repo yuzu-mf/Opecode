@@ -5721,6 +5721,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6e39877fd2b7ed64c8af91543d61c65c, type: 3}
+--- !u!1 &1134575804 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3242116379970559493, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+  m_PrefabInstance: {fileID: 1534191137}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1140194683
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11269,6 +11274,71 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c911a92d4d27e104cafd8f067d8586ea, type: 3}
+--- !u!1001 &1534191137
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.778
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.039
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.549
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6511567
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.071955174
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.750862
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.08380698
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -1.842
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -97.933
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861367991049553087, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -12.551
+      objectReference: {fileID: 0}
+    - target: {fileID: 3242116379970559493, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_Name
+      value: Syringe Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 3242116379970559493, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_TagString
+      value: anesthesia
+      objectReference: {fileID: 0}
+    - target: {fileID: 5340462658147408729, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+      propertyPath: m_UseGravity
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
 --- !u!1001 &1856822151
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11346,126 +11416,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4bb9db0c05ade7047bf0424dca948c5c, type: 3}
---- !u!1001 &1960107283
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1439595772665882982, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_Name
-      value: Syringe Color
-      objectReference: {fileID: 0}
-    - target: {fileID: 1439595772665882982, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_TagString
-      value: anesthesia
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.107
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.862
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -5.12
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.77779925
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.62851286
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: -77.881
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779388143508075484, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1439595772665882982, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1960107286}
-    - targetCorrespondingSourceObject: {fileID: 1439595772665882982, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1960107285}
-  m_SourcePrefab: {fileID: 100100000, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
---- !u!1 &1960107284 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1439595772665882982, guid: d98c3506a046d0241a81a1d76f045685, type: 3}
-  m_PrefabInstance: {fileID: 1960107283}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &1960107285
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1960107284}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 45.042385, y: 9.596839, z: 5.5725636}
-  m_Center: {x: -0.48768282, y: -8.859292, z: 2.2862277}
---- !u!54 &1960107286
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1960107284}
-  serializedVersion: 4
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!1001 &1963215926
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15164,7 +15114,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   mocopiSimpleReciever: {fileID: 498966686}
-  syringe: {fileID: 1960107284}
+  syringe: {fileID: 1134575804}
   reactivateDelay: 3
 --- !u!4 &7012556063633802806
 Transform:
@@ -18960,6 +18910,7 @@ SceneRoots:
   - {fileID: 7012556063633803120}
   - {fileID: 595396969}
 <<<<<<< HEAD
+<<<<<<< HEAD
   - {fileID: 1960107283}
 =======
   - {fileID: 842304059}
@@ -18969,3 +18920,6 @@ SceneRoots:
   - {fileID: 968504750}
   - {fileID: 478927879}
 >>>>>>> Goto
+=======
+  - {fileID: 1534191137}
+>>>>>>> Cshow
