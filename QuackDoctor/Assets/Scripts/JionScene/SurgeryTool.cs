@@ -12,7 +12,11 @@ public class SurgeryTool : MonoBehaviour
     private float time = 0.0f;
     private void Update()
     {
-
+        // シーン遷移処理（ローカルだけでOK）
+        if (isSceneChange)
+        {
+            SceneManager.LoadScene("ResultScene");
+        }
     }
     private void OnTriggerEnter(Collider other)
     {

@@ -1,24 +1,23 @@
-using UnityEngine;
-using System.Linq; // Collider‚ğŒŸo‚·‚é‚½‚ß‚É•K—v
+ï»¿using UnityEngine;
+using System.Linq; // Colliderã‚’æ¤œå‡ºã™ã‚‹ãŸã‚ã«å¿…è¦
 
 public class TransplantHoleController : MonoBehaviour
 {
-    // --- ƒCƒ“ƒXƒyƒNƒ^[İ’è ---
-    [Header("ˆÚA‘ÎÛ‚Ìƒ^ƒO")]
+    // --- ã‚¤ãƒ³ã‚¹ãƒšã‚¯ã‚¿ãƒ¼è¨­å®š ---
+    [Header("ç§»æ¤å¯¾è±¡ã®ã‚¿ã‚°")]
     [SerializeField] private string newOrganTag = "NewOrgan";
-    [SerializeField] private string oldOrganTag = "organ"; // ŒÃ‚¢‘ŸŠí‚Ìƒ^ƒO (‰æ–Êİ’è‚É‡‚í‚¹‚Ä'Organ'‚Æ‚µ‚½)
+    [SerializeField] private string oldOrganTag = "organ"; // å¤ã„è‡“å™¨ã®ã‚¿ã‚°
 
-    [Header("ƒ^ƒCƒ}[İ’è")]
-    [SerializeField] private float transplantTime = 3.0f; // ˆÚA‚É•K—v‚È•b”
+    [Header("ã‚¿ã‚¤ãƒãƒ¼è¨­å®š")]
+    [SerializeField] private float transplantTime = 3.0f; // ç§»æ¤ã«å¿…è¦ãªç§’æ•°
 
-    // --- “à•”ó‘ÔŠÇ— ---
-    private float timer = 0.0f; // ˆÚAƒ^ƒCƒ}[
-    private bool isTransplanting = false; // ˆÚAˆ—’†ƒtƒ‰ƒO
-    private bool isTransplanted = false; // ˆÚAŠ®—¹ƒtƒ‰ƒO
+    // --- å†…éƒ¨çŠ¶æ…‹ç®¡ç† ---
+    private float timer = 0.0f; // ç§»æ¤ã‚¿ã‚¤ãƒãƒ¼
+    private bool isTransplanting = false; // ç§»æ¤å‡¦ç†ä¸­ãƒ•ãƒ©ã‚°
+    private bool isTransplanted = false; // ç§»æ¤å®Œäº†ãƒ•ãƒ©ã‚°
+    private Transform newOrganTransform = null; // ã‚¹ãƒŠãƒƒãƒ—å¯¾è±¡ã®æ–°ã—ã„è‡“å™¨
 
-    private Transform newOrganTransform = null; // ƒXƒiƒbƒv‘ÎÛ‚ÌV‚µ‚¢‘ŸŠí
-
-    // ‚±‚ÌŒŠ‚ÌCollider
+    // ã“ã®ç©´ã®Collider
     private Collider holeCollider;
 
     void Start()
@@ -26,58 +25,61 @@ public class TransplantHoleController : MonoBehaviour
         holeCollider = GetComponent<Collider>();
         if (holeCollider == null)
         {
-            Debug.LogError("TransplantHoleController‚É‚ÍCollider‚ª•K—v‚Å‚·I");
+            Debug.LogError("TransplantHoleControllerã«ã¯ColliderãŒå¿…è¦ã§ã™ï¼");
             enabled = false;
         }
     }
 
     void Update()
     {
-        // Šù‚ÉˆÚAŠ®—¹‚µ‚Ä‚¢‚½‚çAƒXƒiƒbƒvˆ—‚¾‚¯‚ğs‚¤
+        // æ—¢ã«ç§»æ¤å®Œäº†ã—ã¦ã„ãŸã‚‰ã€ã‚¹ãƒŠãƒƒãƒ—å‡¦ç†ã ã‘ã‚’è¡Œã†
         if (isTransplanted)
         {
             if (newOrganTransform != null)
             {
                 newOrganTransform.position = transform.position;
                 newOrganTransform.rotation = transform.rotation;
-                // •¨—‰‰Z‚ğ–³Œø‰»
+
+                // ç‰©ç†æ¼”ç®—ã‚’ç„¡åŠ¹åŒ–
                 Rigidbody rb = newOrganTransform.GetComponent<Rigidbody>();
-                if (rb != null) rb.isKinematic = true;
+                if (rb != null)
+                {
+                    rb.isKinematic = true;
+                }
             }
             return;
         }
 
-        // ˆÚAˆ—’†‚Ìê‡
+        // ç§»æ¤å‡¦ç†ä¸­ã®å ´åˆ
         if (isTransplanting)
         {
-            // 1. ŠÌS‚Èƒ`ƒFƒbƒNIFŒÃ‚¢‘ŸŠí‚ª‚±‚ÌŒŠ‚Ì—Ìˆæ‚É“ü‚Á‚Ä‚¢‚È‚¢‚©H
+            // 1. å¤ã„è‡“å™¨ãŒã“ã®ç©´ã®é ˜åŸŸã«å…¥ã£ã¦ã„ãªã„ã‹ãƒã‚§ãƒƒã‚¯
             if (IsOldOrganInHoleArea())
             {
-                Debug.Log("ySTOPzŒÃ‚¢‘ŸŠí‚ª‚Ü‚¾• ‚ÌŒŠ‚É“ü‚Á‚Ä‚¢‚é‚½‚ßAƒ^ƒCƒ}[‚ğƒŠƒZƒbƒgI");
+                Debug.Log("ã€STOPã€‘å¤ã„è‡“å™¨ãŒã¾ã è…¹ã®ç©´ã«å…¥ã£ã¦ã„ã‚‹ãŸã‚ã€ã‚¿ã‚¤ãƒãƒ¼ã‚’ãƒªã‚»ãƒƒãƒˆï¼");
                 ResetTransplant();
                 return;
             }
 
-            // 2. V‚µ‚¢‘ŸŠí‚ª—£‚ê‚½‚çˆ—‚ğƒŠƒZƒbƒg
+            // 2. æ–°ã—ã„è‡“å™¨ãŒé›¢ã‚ŒãŸã‚‰å‡¦ç†ã‚’ãƒªã‚»ãƒƒãƒˆ
             if (newOrganTransform == null || !newOrganTransform.GetComponent<Collider>().bounds.Intersects(holeCollider.bounds))
             {
-                Debug.Log("V‚µ‚¢‘ŸŠí‚ª• ‚ÌŒŠ‚©‚ç—£‚ê‚½‚½‚ßAƒ^ƒCƒ}[‚ğƒŠƒZƒbƒg‚µ‚Ü‚µ‚½B");
+                Debug.Log("æ–°ã—ã„è‡“å™¨ãŒè…¹ã®ç©´ã‹ã‚‰é›¢ã‚ŒãŸãŸã‚ã€ã‚¿ã‚¤ãƒãƒ¼ã‚’ãƒªã‚»ãƒƒãƒˆã—ã¾ã—ãŸã€‚");
                 ResetTransplant();
                 return;
             }
 
-            // 3. ƒ^ƒCƒ}[‚ği‚ß‚é
+            // 3. ã‚¿ã‚¤ãƒãƒ¼ã‚’é€²ã‚ã‚‹
             timer += Time.deltaTime;
 
-            // 4. ‹K’èŠÔŒo‰ß‚µ‚½‚çˆÚA¬Œ÷
+            // 4. è¦å®šæ™‚é–“çµŒéã—ãŸã‚‰ç§»æ¤æˆåŠŸ
             if (timer >= transplantTime)
             {
                 isTransplanted = true;
                 isTransplanting = false;
+                Debug.Log("æ²»ç™‚ã—ã¾ã—ãŸï¼ (è‡“å™¨ç§»æ¤æˆåŠŸ: " + transplantTime + "ç§’çµŒé)");
 
-                Debug.Log("¡—Ã‚µ‚Ü‚µ‚½I (‘ŸŠíˆÚA¬Œ÷: " + transplantTime + "•bŒo‰ß)");
-
-                // ŒŠ‚ÌCollider‚ğ–³Œø‚É‚µ‚ÄAÄƒgƒŠƒK[‚ğ–h‚®
+                // ç©´ã®Colliderã‚’ç„¡åŠ¹ã«ã—ã¦ã€å†ãƒˆãƒªã‚¬ãƒ¼ã‚’é˜²ã
                 holeCollider.enabled = false;
             }
         }
@@ -87,59 +89,65 @@ public class TransplantHoleController : MonoBehaviour
     {
         if (isTransplanted) return;
 
-        // V‚µ‚¢‘ŸŠí‚ªG‚ê‚Ä‚¢‚é‚©ƒ`ƒFƒbƒN
+        // æ–°ã—ã„è‡“å™¨ãŒè§¦ã‚Œã¦ã„ã‚‹ã‹ãƒã‚§ãƒƒã‚¯
         if (other.CompareTag(newOrganTag))
         {
-            // ŒÃ‚¢‘ŸŠí‚ªŒŠ‚É“ü‚Á‚Ä‚¢‚½‚çAˆÚA‚ÍŠJn‚µ‚È‚¢
+            // å¤ã„è‡“å™¨ãŒç©´ã«å…¥ã£ã¦ã„ãŸã‚‰ã€ç§»æ¤ã¯é–‹å§‹ã—ãªã„
             if (IsOldOrganInHoleArea())
             {
-                Debug.Log("ŒÃ‚¢‘ŸŠí‚ªŒŠ‚É‚¢‚é‚½‚ßAˆÚA‚ğŠJn‚Å‚«‚Ü‚¹‚ñB");
+                Debug.Log("å¤ã„è‡“å™¨ãŒç©´ã«ã„ã‚‹ãŸã‚ã€ç§»æ¤ã‚’é–‹å§‹ã§ãã¾ã›ã‚“ã€‚");
                 ResetTransplant();
                 return;
             }
 
-            // ˆÚA‚ªn‚Ü‚Á‚Ä‚¢‚È‚¯‚ê‚ÎAŠJnƒtƒ‰ƒO‚ğON
+            // ç§»æ¤ãŒå§‹ã¾ã£ã¦ã„ãªã‘ã‚Œã°ã€é–‹å§‹ãƒ•ãƒ©ã‚°ã‚’ON
             if (!isTransplanting)
             {
-                Debug.Log("V‚µ‚¢‘ŸŠí‚ª³‚µ‚¢ˆÊ’u‚ÉŠm”F‚³‚ê‚Ü‚µ‚½BˆÚAƒ^ƒCƒ}[ŠJn...");
+                Debug.Log("æ–°ã—ã„è‡“å™¨ãŒæ­£ã—ã„ä½ç½®ã«ç¢ºèªã•ã‚Œã¾ã—ãŸã€‚ç§»æ¤ã‚¿ã‚¤ãƒãƒ¼é–‹å§‹...");
                 isTransplanting = true;
-                // ƒXƒiƒbƒv‚Æ—£’Eƒ`ƒFƒbƒN‚Ì‚½‚ß‚ÉTransform‚ğ•Û
+
+                // ã‚¹ãƒŠãƒƒãƒ—ã¨é›¢è„±ãƒã‚§ãƒƒã‚¯ã®ãŸã‚ã«Transformã‚’ä¿æŒ
                 newOrganTransform = other.transform;
             }
         }
     }
 
-    // --- V‚µ‚¢ƒ`ƒFƒbƒNƒƒWƒbƒN ---
+    // --- æ–°ã—ã„ãƒã‚§ãƒƒã‚¯ãƒ­ã‚¸ãƒƒã‚¯ ---
     private bool IsOldOrganInHoleArea()
     {
-        // ŒŠ‚ÌCollider—Ìˆæ“à‚É‘¶İ‚·‚é‚·‚×‚Ä‚ÌCollider‚ğæ“¾‚·‚é
-        Collider[] colliders = Physics.OverlapBox(holeCollider.bounds.center, holeCollider.bounds.extents, transform.rotation, LayerMask.GetMask("Default")); // LayerMask‚ÍŠÂ‹«‚É‡‚í‚¹‚Ä’²®‚ª•K—v
+        // ç©´ã®Collideré ˜åŸŸå†…ã«å­˜åœ¨ã™ã‚‹ã™ã¹ã¦ã®Colliderã‚’å–å¾—
+        Collider[] colliders = Physics.OverlapBox(
+            holeCollider.bounds.center,
+            holeCollider.bounds.extents,
+            transform.rotation,
+            LayerMask.GetMask("Default") // LayerMaskã¯ç’°å¢ƒã«åˆã‚ã›ã¦èª¿æ•´
+        );
 
-        // ŒŸo‚³‚ê‚½Collider‚Ì’†‚ÉAŒÃ‚¢‘ŸŠí‚Ìƒ^ƒO‚ğ‚Â‚à‚Ì‚ª‚ ‚é‚©ƒ`ƒFƒbƒN
+        // æ¤œå‡ºã•ã‚ŒãŸColliderã®ä¸­ã«ã€å¤ã„è‡“å™¨ã®ã‚¿ã‚°ã‚’æŒã¤ã‚‚ã®ãŒã‚ã‚‹ã‹ãƒã‚§ãƒƒã‚¯
         foreach (Collider col in colliders)
         {
             if (col.CompareTag(oldOrganTag))
             {
-                // ‚»‚ÌƒIƒuƒWƒFƒNƒg‚ª‚±‚ÌŒŠ©‘Ì‚Å‚Í‚È‚¢‚±‚Æ‚ğŠm”F
+                // ãã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆãŒã“ã®ç©´è‡ªä½“ã§ã¯ãªã„ã“ã¨ã‚’ç¢ºèª
                 if (col.gameObject != gameObject)
                 {
-                    return true; // ŒÃ‚¢‘ŸŠí‚ªŒŠ‚Ì—Ìˆæ“à‚É‚¢‚éI
+                    return true; // å¤ã„è‡“å™¨ãŒç©´ã®é ˜åŸŸå†…ã«ã„ã‚‹
                 }
             }
         }
-        return false; // ŒÃ‚¢‘ŸŠí‚Í‚¢‚È‚¢
+        return false; // å¤ã„è‡“å™¨ã¯ã„ãªã„
     }
 
     private void ResetTransplant()
     {
         isTransplanting = false;
         timer = 0.0f;
-        // newOrganTransform ‚ÍAƒ^ƒCƒ}[ƒŠƒZƒbƒgŒã‚àUpdate‚ÅNullƒ`ƒFƒbƒN‚³‚ê‚é‚½‚ßA‚±‚±‚Å‚ÍƒNƒŠƒA‚µ‚È‚¢
+        // newOrganTransform ã¯ Updateã§Nullãƒã‚§ãƒƒã‚¯ã•ã‚Œã‚‹ãŸã‚ã€ã“ã“ã§ã¯ã‚¯ãƒªã‚¢ã—ãªã„
     }
 
     private void OnTriggerExit(Collider other)
     {
-        // —£‚ê‚½ƒIƒuƒWƒFƒNƒg‚ªˆÚA’†‚Ì‘ŸŠí‚¾‚Á‚½ê‡A”O‚Ì‚½‚ßƒ^ƒCƒ}[‚ğƒŠƒZƒbƒg
+        // é›¢ã‚ŒãŸã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆãŒç§»æ¤ä¸­ã®è‡“å™¨ã ã£ãŸå ´åˆã€å¿µã®ãŸã‚ã‚¿ã‚¤ãƒãƒ¼ã‚’ãƒªã‚»ãƒƒãƒˆ
         if (isTransplanting && other.transform == newOrganTransform)
         {
             ResetTransplant();

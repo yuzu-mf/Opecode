@@ -10,6 +10,9 @@ public class WoundManager : MonoBehaviour
     [SerializeField] private GameObject redParticlePrefab;   // 患部表示用（ループあり）
     [SerializeField] private GameObject healParticlePrefab;  // 治癒用（ループなし）
 
+    [Header("骨折用トリガープレハブ")]
+    [SerializeField] private GameObject fractureTriggerPrefab;
+
     public enum WoundType
     {
         Fracture,   // 骨折
@@ -35,9 +38,21 @@ public class WoundManager : MonoBehaviour
             return;
         }
 
+        // 重複しないようにランダム抽選
+        List<Transform> availablePositions = new List<Transform>(woundPositions);
+
         foreach (WoundType type in System.Enum.GetValues(typeof(WoundType)))
         {
-            Transform pos = woundPositions[Random.Range(0, woundPositions.Length)];
+            if (availablePositions.Count == 0)
+            {
+                Debug.LogWarning("候補位置が不足しています。");
+                break;
+            }
+
+            int randIndex = Random.Range(0, availablePositions.Count);
+            Transform pos = availablePositions[randIndex];
+            availablePositions.RemoveAt(randIndex); // 被り防止
+
             woundSpots[type] = pos;
             Debug.Log($"[患部決定] 種類:{type} / 位置:{pos.name}({pos.position})");
         }
@@ -48,7 +63,14 @@ public class WoundManager : MonoBehaviour
     /// </summary>
     public Transform GetWoundPosition(WoundType type)
     {
-        return woundSpots.ContainsKey(type) ? woundSpots[type] : null;
+        // 登録済みならそのまま返す
+        if (woundSpots.TryGetValue(type, out Transform pos))
+        {
+            return pos;
+        }
+
+        Debug.LogWarning($"患部位置が未設定：{type}");
+        return null;
     }
 
     /// <summary>
@@ -90,9 +112,6 @@ public class WoundManager : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// 現在の赤パーティクルを削除
-    /// </summary>
     private void ClearParticle()
     {
         if (activeParticle != null)
@@ -103,15 +122,13 @@ public class WoundManager : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// 動く患部位置にパーティクルを追従させる
-    /// </summary>
     private void Update()
     {
         if (activeParticle != null && activeTarget != null)
         {
-            // 対象位置に追従
             activeParticle.transform.position = activeTarget.position;
         }
     }
+
+    public GameObject GetFractureTriggerPrefab() => fractureTriggerPrefab;
 }

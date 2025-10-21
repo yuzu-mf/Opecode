@@ -18,7 +18,7 @@ public class DecideWoundState : IGameState
         {
             isDone = true;
             Exit(manager);
-            manager.ChangeState(new FractureTreatmentState());
+            manager.ChangeState(new MainFractureTreatmentState());
         }
     }
 

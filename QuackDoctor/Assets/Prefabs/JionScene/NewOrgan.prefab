@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 3978002646786673736}
   - component: {fileID: 228812130998719223}
   - component: {fileID: 2287227377364284237}
-  - component: {fileID: 3664794104857355612}
   m_Layer: 0
   m_Name: NewOrgan
   m_TagString: NewOrgan
@@ -136,18 +135,3 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &3664794104857355612
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2878296598328024947}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 538725db4e6678a449aaa70222456b8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  newOrganTag: NewOrgan
-  oldOrganTag: organ
-  transplantTime: 3
