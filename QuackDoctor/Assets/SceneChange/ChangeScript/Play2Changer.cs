@@ -16,6 +16,7 @@ public class Play2Changer : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Space))
         {
+            RefereeManager.isWinner = false;
             SceneManager.LoadScene("ResultScene");
         }
     }
