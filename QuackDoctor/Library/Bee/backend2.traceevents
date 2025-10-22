@@ -1,411 +1,340 @@
 { "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
-,{ "pid":12345, "tid":0, "ts":1761036016362754, "dur":18802, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1761036016381560, "dur":108, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1761036016381717, "dur":711, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1761036016382670, "dur":63, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/resources.assets.resS" }}
-,{ "pid":12345, "tid":0, "ts":1761036016382750, "dur":52, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/RuntimeInitializeOnLoads.json" }}
-,{ "pid":12345, "tid":0, "ts":1761036016383028, "dur":57, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
-,{ "pid":12345, "tid":0, "ts":1761036016383299, "dur":59, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
-,{ "pid":12345, "tid":0, "ts":1761036016383727, "dur":62, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.InputModule.dll" }}
-,{ "pid":12345, "tid":0, "ts":1761036016384461, "dur":63, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
-,{ "pid":12345, "tid":0, "ts":1761036016384811, "dur":61, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.XR.CoreUtils.dll" }}
-,{ "pid":12345, "tid":0, "ts":1761036016384890, "dur":50, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.HandRecorder.dll" }}
-,{ "pid":12345, "tid":0, "ts":1761036016386062, "dur":63, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/app.info" }}
-,{ "pid":12345, "tid":0, "ts":1761036016386145, "dur":56, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Resources/unity default resources" }}
-,{ "pid":12345, "tid":0, "ts":1761036016382464, "dur":4400, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1761036016386867, "dur":917934, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1761036017304803, "dur":591, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1761036017305722, "dur":6141, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
-,{ "pid":12345, "tid":1, "ts":1761036016383220, "dur":3676, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":1, "ts":1761036016386912, "dur":3535, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":1, "ts":1761036016390447, "dur":5290, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":1, "ts":1761036016395744, "dur":896, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
-,{ "pid":12345, "tid":1, "ts":1761036016417457, "dur":24507, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
-,{ "pid":12345, "tid":1, "ts":1761036016442123, "dur":10058, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\mscorlib.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016442120, "dur":10064, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/mscorlib.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016455948, "dur":219618, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/mscorlib.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016675702, "dur":79496, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Fusion.Common.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016755386, "dur":70940, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.PhysicalHands.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016826600, "dur":34777, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.HandRays.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016861641, "dur":40044, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.VFXModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016901940, "dur":38900, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016941065, "dur":17720, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ProfilerModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016959087, "dur":30022, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.GridModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036016989305, "dur":27402, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ClothModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1761036017016953, "dur":22434, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/sharedassets2.assets" }}
-,{ "pid":12345, "tid":1, "ts":1761036017039825, "dur":29841, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Resources/unity_builtin_extra" }}
-,{ "pid":12345, "tid":1, "ts":1761036017069833, "dur":18017, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/globalgamemanagers" }}
-,{ "pid":12345, "tid":1, "ts":1761036017087941, "dur":216879, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1761036016383092, "dur":3788, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1761036016386889, "dur":8775, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1761036016401770, "dur":14395, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
-,{ "pid":12345, "tid":2, "ts":1761036016416174, "dur":579, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
-,{ "pid":12345, "tid":2, "ts":1761036016416775, "dur":480, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\RuntimeInitializeOnLoads.json" }}
-,{ "pid":12345, "tid":2, "ts":1761036016417257, "dur":561, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\ScriptingAssemblies.json" }}
-,{ "pid":12345, "tid":2, "ts":1761036016418068, "dur":611, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\mono\\Managed\\UnityEngine.NVIDIAModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016419033, "dur":773, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016419810, "dur":544, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.XR.Management.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016420357, "dur":502, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Locomotion.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016420862, "dur":473, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.HandRays.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016421338, "dur":424, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.ImageDistort.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016421765, "dur":998, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016422765, "dur":538, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.XR.CoreUtils.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016423306, "dur":601, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Controllers.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016423911, "dur":496, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.HandRecorder.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016424410, "dur":976, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016425389, "dur":408, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.PhysicalHandsExamples.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016425800, "dur":529, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Aggregation.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016426333, "dur":477, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.XR.LegacyInputHelpers.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016426813, "dur":527, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Hands.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016427343, "dur":1244, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016428591, "dur":589, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.SpatialTracking.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016429183, "dur":1027, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016430214, "dur":901, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.PhysicalHands.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016431118, "dur":842, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016431964, "dur":2371, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.InputSystem.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016434339, "dur":564, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.InputSystem.ForUI.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016434906, "dur":669, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.UIInput.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016435579, "dur":1057, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Fusion.Unity.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016436642, "dur":577, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\com.sony.mocopi.receiver.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016437223, "dur":627, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016437853, "dur":986, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Core.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016438847, "dur":736, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\Fusion\\Assemblies\\Fusion.Log.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016439586, "dur":1252, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\PhotonLibs\\WebSocket\\websocket-sharp.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016440842, "dur":801, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\Fusion\\Assemblies\\Fusion.Common.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016441648, "dur":658, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\Fusion\\Plugins\\NanoSockets\\NanoSockets\\Dynamic\\NanoSockets.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016442309, "dur":866, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\Fusion\\Assemblies\\Fusion.Sockets.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016443179, "dur":2448, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\Fusion\\Assemblies\\Fusion.Runtime.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016445633, "dur":920, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\PackageCache\\com.unity.visualscripting@1.8.0\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\\Unity.VisualScripting.Antlr3.Runtime.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016446557, "dur":1493, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\PhotonLibs\\netstandard2.0\\Photon3Unity3D.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016448055, "dur":1237, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Assets\\Photon\\Fusion\\Assemblies\\Fusion.Realtime.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016449297, "dur":623, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Facades\\netstandard.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016449922, "dur":920, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Mono.Security.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016450845, "dur":1177, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.ComponentModel.Composition.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016452026, "dur":821, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Configuration.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016452851, "dur":2616, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Core.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016455471, "dur":681, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Data.DataSetExtensions.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016456155, "dur":5500, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Data.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016461660, "dur":1855, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Drawing.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016463519, "dur":892, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.EnterpriseServices.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016464414, "dur":1227, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.IO.Compression.FileSystem.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016465645, "dur":780, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.IO.Compression.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016466429, "dur":761, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Net.Http.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016467194, "dur":873, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Numerics.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016468071, "dur":2279, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Runtime.Serialization.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016470354, "dur":1251, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Security.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016471632, "dur":625, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Player4a6914d5-inputdata.json" }}
-,{ "pid":12345, "tid":2, "ts":1761036016472381, "dur":31737, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.BuildTools.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016504121, "dur":1493, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Core.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016505618, "dur":108671, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.CSharpSupport.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016614294, "dur":1363, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.DotNet.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016615667, "dur":838, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.NativeProgramSupport.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016616510, "dur":1648, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Stevedore.Program.exe" }}
-,{ "pid":12345, "tid":2, "ts":1761036016618161, "dur":959, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.TinyProfiler2.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016619125, "dur":33505, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.GNU.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016652634, "dur":67806, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.LLVM.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016720444, "dur":51878, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.VisualStudio.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016772327, "dur":23504, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.Xcode.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016795834, "dur":1277, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Tools.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016797114, "dur":1602, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.TundraBackend.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016798720, "dur":498, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Bee.VisualStudioSolution.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016799221, "dur":419, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\BeeBuildProgramCommon.Data.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016799643, "dur":516, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\BeeBuildProgramCommon.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016800162, "dur":742, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\BeeLocalCacheTool.exe" }}
-,{ "pid":12345, "tid":2, "ts":1761036016800907, "dur":81989, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Newtonsoft.Json.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016882900, "dur":1278, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\NiceIO.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016884182, "dur":619, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\PlayerBuildProgramLibrary.Data.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016884804, "dur":710, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\PlayerBuildProgramLibrary.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016885517, "dur":642, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\ScriptCompilationBuildProgram.Data.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016886162, "dur":1040, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\ScriptCompilationBuildProgram.exe" }}
-,{ "pid":12345, "tid":2, "ts":1761036016887204, "dur":42903, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\SharpYaml.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016930110, "dur":25257, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Api.Attributes.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016955371, "dur":57466, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017012842, "dur":24709, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Mdb.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017037555, "dur":52444, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Pdb.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017090004, "dur":10266, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Rocks.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017100272, "dur":320, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Api.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017100594, "dur":339, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Bee.BuildLogic.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017100935, "dur":247, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.Data.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017101183, "dur":414, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Linker.Api.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036017101599, "dur":8364, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Options.dll" }}
-,{ "pid":12345, "tid":2, "ts":1761036016416171, "dur":693793, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
-,{ "pid":12345, "tid":2, "ts":1761036017109970, "dur":57, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1761036017110150, "dur":173677, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
-,{ "pid":12345, "tid":2, "ts":1761036017292804, "dur":482, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
-,{ "pid":12345, "tid":2, "ts":1761036017292803, "dur":491, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/boot.config" }}
-,{ "pid":12345, "tid":2, "ts":1761036017293317, "dur":4747, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/boot.config" }}
-,{ "pid":12345, "tid":2, "ts":1761036017298067, "dur":6733, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1761036016383547, "dur":3415, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1761036016386967, "dur":1965, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1761036016388934, "dur":6783, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1761036016395719, "dur":225, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/browscap.ini" }}
-,{ "pid":12345, "tid":3, "ts":1761036016409572, "dur":74073, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/browscap.ini" }}
-,{ "pid":12345, "tid":3, "ts":1761036016483836, "dur":152357, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Runtime.Serialization.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036016636486, "dur":78453, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036016715078, "dur":96386, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.Core.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036016811633, "dur":85802, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.VisualScripting.Flow.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036016897688, "dur":29499, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UIModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036016927408, "dur":29237, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036016956919, "dur":51939, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.IMGUIModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036017009050, "dur":905, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Assets\\Photon\\Fusion\\Plugins\\NanoSockets\\Windows\\nanosockets.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036017009048, "dur":909, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/nanosockets.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036017010372, "dur":52733, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/nanosockets.dll" }}
-,{ "pid":12345, "tid":3, "ts":1761036017063233, "dur":21652, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/level0" }}
-,{ "pid":12345, "tid":3, "ts":1761036017085009, "dur":219810, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1761036016383283, "dur":3634, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1761036016386925, "dur":1848, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1761036016388774, "dur":6976, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1761036016395764, "dur":12940, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
-,{ "pid":12345, "tid":4, "ts":1761036016395755, "dur":12952, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/web.config" }}
-,{ "pid":12345, "tid":4, "ts":1761036016411911, "dur":19971, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/web.config" }}
-,{ "pid":12345, "tid":4, "ts":1761036016432138, "dur":457, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":4, "ts":1761036016432648, "dur":60892, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":4, "ts":1761036016617131, "dur":69, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1761036016493696, "dur":123530, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.IO.Compression.dll" }}
-,{ "pid":12345, "tid":4, "ts":1761036016617432, "dur":135325, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.ComponentModel.Composition.dll" }}
-,{ "pid":12345, "tid":4, "ts":1761036016752964, "dur":74273, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.Timeline.dll" }}
-,{ "pid":12345, "tid":4, "ts":1761036016827455, "dur":70428, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Assembly-CSharp.dll" }}
-,{ "pid":12345, "tid":4, "ts":1761036016898103, "dur":82720, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UIElementsModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1761036016981078, "dur":97414, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.CoreModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1761036017078601, "dur":226243, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1761036016383409, "dur":3523, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1761036016386944, "dur":1846, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1761036016388791, "dur":6932, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1761036016395734, "dur":12958, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
-,{ "pid":12345, "tid":5, "ts":1761036016395724, "dur":12970, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/web.config" }}
-,{ "pid":12345, "tid":5, "ts":1761036016413725, "dur":19015, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/web.config" }}
-,{ "pid":12345, "tid":5, "ts":1761036016433004, "dur":231375, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" }}
-,{ "pid":12345, "tid":5, "ts":1761036016432999, "dur":231382, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
-,{ "pid":12345, "tid":5, "ts":1761036016664615, "dur":258636, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
-,{ "pid":12345, "tid":5, "ts":1761036016923542, "dur":29036, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1761036016952820, "dur":34360, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.InputModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1761036016987469, "dur":28056, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1761036017015834, "dur":28450, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/sharedassets2.assets.resS" }}
-,{ "pid":12345, "tid":5, "ts":1761036017072050, "dur":53, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1761036017044608, "dur":27536, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/resources.assets" }}
-,{ "pid":12345, "tid":5, "ts":1761036017072344, "dur":232491, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1761036016383486, "dur":3464, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1761036016386957, "dur":2706, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1761036016389668, "dur":6078, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1761036016395747, "dur":884, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":6, "ts":1761036016415676, "dur":22606, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":6, "ts":1761036016438444, "dur":1830, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
-,{ "pid":12345, "tid":6, "ts":1761036016438442, "dur":1834, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor.exe" }}
-,{ "pid":12345, "tid":6, "ts":1761036016440319, "dur":87132, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor.exe" }}
-,{ "pid":12345, "tid":6, "ts":1761036016527575, "dur":192481, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Drawing.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016720257, "dur":51260, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.VisualScripting.State.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016771712, "dur":33777, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.SpatialTracking.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016805623, "dur":39065, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.Controllers.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016844809, "dur":37659, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.WindModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016882659, "dur":23421, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016906252, "dur":35330, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016941880, "dur":30014, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036016972104, "dur":29055, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.GIModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036017001387, "dur":28074, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ARModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1761036017029673, "dur":37160, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/sharedassets0.assets.resS" }}
-,{ "pid":12345, "tid":6, "ts":1761036017066994, "dur":17009, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/globalgamemanagers.assets" }}
-,{ "pid":12345, "tid":6, "ts":1761036017084179, "dur":220662, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1761036016383690, "dur":3283, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1761036016386980, "dur":2837, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1761036016389819, "dur":5939, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1761036016395760, "dur":242, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
-,{ "pid":12345, "tid":7, "ts":1761036016413105, "dur":26336, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
-,{ "pid":12345, "tid":7, "ts":1761036016439594, "dur":285, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Resources/unity default resources" }}
-,{ "pid":12345, "tid":7, "ts":1761036016445347, "dur":27640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Resources/unity default resources" }}
-,{ "pid":12345, "tid":7, "ts":1761036016473139, "dur":147512, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Security.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036016620924, "dur":112252, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Mono.Security.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036016733305, "dur":104209, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Fusion.Unity.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036016837672, "dur":52527, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036016890415, "dur":31222, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036016921834, "dur":22945, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.SubstanceModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036016944949, "dur":27017, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.LocalizationModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036017002596, "dur":52, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1761036016972149, "dur":30570, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.DirectorModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036017002957, "dur":1291, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PackageCache\\com.ultraleap.tracking@7.2.0\\OpenXR\\Runtime\\Plugins\\x64\\UltraleapOpenXRUnity.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036017002954, "dur":1296, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/UltraleapOpenXRUnity.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036017011385, "dur":41452, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/UltraleapOpenXRUnity.dll" }}
-,{ "pid":12345, "tid":7, "ts":1761036017053035, "dur":32744, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/level1.resS" }}
-,{ "pid":12345, "tid":7, "ts":1761036017085900, "dur":218931, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1761036016383820, "dur":3250, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1761036016387096, "dur":2950, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1761036016390047, "dur":5621, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1761036016399833, "dur":3982, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
-,{ "pid":12345, "tid":8, "ts":1761036016403821, "dur":163, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/app.info" }}
-,{ "pid":12345, "tid":8, "ts":1761036016405388, "dur":7982, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/app.info" }}
-,{ "pid":12345, "tid":8, "ts":1761036016413378, "dur":13263, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
-,{ "pid":12345, "tid":8, "ts":1761036016413374, "dur":13270, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/web.config" }}
-,{ "pid":12345, "tid":8, "ts":1761036016429993, "dur":19628, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/web.config" }}
-,{ "pid":12345, "tid":8, "ts":1761036016449754, "dur":5347, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016449752, "dur":5351, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016456922, "dur":173146, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016630240, "dur":96888, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Fusion.Realtime.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016727263, "dur":45226, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/com.sony.mocopi.receiver.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016772708, "dur":37073, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.Hands.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016809954, "dur":43879, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.XR.CoreUtils.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016853988, "dur":42051, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.VehiclesModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016896417, "dur":25710, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016922475, "dur":20850, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.StreamingModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016943601, "dur":28199, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036016972014, "dur":29014, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.GameCenterModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036017001216, "dur":24397, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1761036017025788, "dur":17815, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/sharedassets1.assets" }}
-,{ "pid":12345, "tid":8, "ts":1761036017043836, "dur":51141, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/resources.assets.resS" }}
-,{ "pid":12345, "tid":8, "ts":1761036017095047, "dur":209760, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1761036016383872, "dur":3230, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1761036016387111, "dur":2021, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1761036016389133, "dur":6541, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1761036016395757, "dur":52654, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
-,{ "pid":12345, "tid":9, "ts":1761036016395749, "dur":52665, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/UnityCrashHandler64.exe" }}
-,{ "pid":12345, "tid":9, "ts":1761036016448455, "dur":70361, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/UnityCrashHandler64.exe" }}
-,{ "pid":12345, "tid":9, "ts":1761036016518969, "dur":113199, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.EnterpriseServices.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016632474, "dur":111989, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Photon3Unity3D.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016744635, "dur":40036, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.InputSystem.ForUI.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016784840, "dur":42290, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.PhysicalHandsExamples.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016827334, "dur":41199, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.XR.Management.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016868779, "dur":32730, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016901716, "dur":39546, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016941529, "dur":43112, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.Physics2DModule.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036016984832, "dur":17994, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036017003029, "dur":47619, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PackageCache\\com.ultraleap.tracking@7.2.0\\Core\\Runtime\\Plugins\\x86_64\\LeapC.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036017003026, "dur":47625, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/LeapC.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036017050896, "dur":117428, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/LeapC.dll" }}
-,{ "pid":12345, "tid":9, "ts":1761036017168417, "dur":136425, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1761036016383925, "dur":3196, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1761036016387129, "dur":2745, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1761036016389876, "dur":5885, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1761036016395771, "dur":11821, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\machine.config" }}
-,{ "pid":12345, "tid":10, "ts":1761036016395762, "dur":11832, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
-,{ "pid":12345, "tid":10, "ts":1761036016413818, "dur":18571, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
-,{ "pid":12345, "tid":10, "ts":1761036016432572, "dur":53043, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016432567, "dur":53052, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016495064, "dur":154779, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016650081, "dur":121694, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Fusion.Sockets.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016772147, "dur":102833, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.VisualScripting.Core.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016875112, "dur":32021, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016907404, "dur":29715, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016937401, "dur":37910, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.PropertiesModule.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036016975520, "dur":27489, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036017003170, "dur":1007, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Assets\\MocopiReceiver\\Runtime\\SonyMotionFormat\\Plugins\\sony_motion_format.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036017003168, "dur":1012, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/sony_motion_format.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036017008310, "dur":39989, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Plugins/x86_64/sony_motion_format.dll" }}
-,{ "pid":12345, "tid":10, "ts":1761036017048493, "dur":21221, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/level2" }}
-,{ "pid":12345, "tid":10, "ts":1761036017069936, "dur":234862, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1761036016383983, "dur":3158, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1761036016387141, "dur":8601, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1761036016395748, "dur":1128, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":11, "ts":1761036016433851, "dur":71362, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":11, "ts":1761036016505505, "dur":123656, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.IO.Compression.FileSystem.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016629321, "dur":64015, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/netstandard.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016693679, "dur":99044, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/websocket-sharp.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016792908, "dur":45359, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.HandRecorder.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016838403, "dur":43965, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.XRModule.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016882630, "dur":30763, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016913656, "dur":27617, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016941522, "dur":45425, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.PhysicsModule.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036016987337, "dur":24369, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036017011865, "dur":219005, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityPlayer.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036017011860, "dur":219013, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/UnityPlayer.dll" }}
-,{ "pid":12345, "tid":11, "ts":1761036017230926, "dur":73716, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/UnityPlayer.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016384024, "dur":3140, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":12, "ts":1761036016387165, "dur":8634, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":12, "ts":1761036016395804, "dur":1049, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":12, "ts":1761036016429033, "dur":55367, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":12, "ts":1761036016484564, "dur":125690, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Numerics.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016610457, "dur":96126, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Configuration.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016706687, "dur":44912, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Fusion.Log.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016751777, "dur":107386, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.InputSystem.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016859411, "dur":37198, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.VRModule.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016897020, "dur":26689, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UmbraModule.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016957745, "dur":78, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":12, "ts":1761036016923889, "dur":33958, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036016958547, "dur":38540, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.HotReloadModule.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036017036284, "dur":143, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":12, "ts":1761036016997275, "dur":39178, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
-,{ "pid":12345, "tid":12, "ts":1761036017036682, "dur":26868, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/RuntimeInitializeOnLoads.json" }}
-,{ "pid":12345, "tid":12, "ts":1761036017064084, "dur":26490, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/globalgamemanagers.assets.resS" }}
-,{ "pid":12345, "tid":12, "ts":1761036017090676, "dur":214163, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1761036016384072, "dur":3107, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1761036016387179, "dur":8662, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1761036016395842, "dur":1055, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":13, "ts":1761036016443405, "dur":54, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1761036016446314, "dur":21180, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":13, "ts":1761036016467727, "dur":1212, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.ServiceModel.Internals.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016467723, "dur":1218, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.ServiceModel.Internals.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016468978, "dur":89419, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.ServiceModel.Internals.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016558523, "dur":78629, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Data.DataSetExtensions.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016637350, "dur":138656, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Fusion.Runtime.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016776151, "dur":44593, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016820900, "dur":30208, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.ImageDistort.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016851310, "dur":31048, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016882598, "dur":27834, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016910620, "dur":41256, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.TerrainModule.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016952205, "dur":22731, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036016975117, "dur":27610, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036017033022, "dur":51, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1761036017002933, "dur":30159, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.AIModule.dll" }}
-,{ "pid":12345, "tid":13, "ts":1761036017033252, "dur":21604, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/ScriptingAssemblies.json" }}
-,{ "pid":12345, "tid":13, "ts":1761036017055043, "dur":30565, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/level0.resS" }}
-,{ "pid":12345, "tid":13, "ts":1761036017085725, "dur":219089, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":14, "ts":1761036016384112, "dur":3082, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":14, "ts":1761036016387195, "dur":8513, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":14, "ts":1761036016395709, "dur":214, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/config" }}
-,{ "pid":12345, "tid":14, "ts":1761036016408726, "dur":23381, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/config" }}
-,{ "pid":12345, "tid":14, "ts":1761036016432294, "dur":397, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":14, "ts":1761036016434428, "dur":30037, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":14, "ts":1761036016464658, "dur":653, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Transactions.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016464656, "dur":657, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Transactions.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016465342, "dur":25312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Transactions.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016490871, "dur":119344, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Net.Http.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016610412, "dur":147458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Core.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016758045, "dur":94476, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UI.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016852837, "dur":38458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.VideoModule.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016891515, "dur":32118, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016923796, "dur":32553, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016956631, "dur":33063, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036016990023, "dur":56598, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.AnimationModule.dll" }}
-,{ "pid":12345, "tid":14, "ts":1761036017046829, "dur":28162, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/level2.resS" }}
-,{ "pid":12345, "tid":14, "ts":1761036017075220, "dur":229620, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1761036016384238, "dur":2969, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1761036016387207, "dur":8499, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1761036016395714, "dur":10226, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
-,{ "pid":12345, "tid":15, "ts":1761036016395707, "dur":10235, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
-,{ "pid":12345, "tid":15, "ts":1761036016412898, "dur":16710, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
-,{ "pid":12345, "tid":15, "ts":1761036016429750, "dur":669, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
-,{ "pid":12345, "tid":15, "ts":1761036016430741, "dur":26206, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
-,{ "pid":12345, "tid":15, "ts":1761036016457108, "dur":7212, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016457106, "dur":7217, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Xml.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016464580, "dur":208839, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Xml.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016673551, "dur":61567, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/NanoSockets.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016735255, "dur":53996, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.UIInput.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016789438, "dur":95009, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Unity.TextMeshPro.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016884723, "dur":26533, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016942269, "dur":102, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1761036016911474, "dur":30919, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.TLSModule.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016942613, "dur":47159, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036016990009, "dur":39660, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.AudioModule.dll" }}
-,{ "pid":12345, "tid":15, "ts":1761036017029823, "dur":23448, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/sharedassets0.assets" }}
-,{ "pid":12345, "tid":15, "ts":1761036017053491, "dur":24091, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/level1" }}
-,{ "pid":12345, "tid":15, "ts":1761036017077713, "dur":227064, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":16, "ts":1761036016384279, "dur":2941, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":16, "ts":1761036016387220, "dur":8520, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":16, "ts":1761036016395743, "dur":12597, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
-,{ "pid":12345, "tid":16, "ts":1761036016395741, "dur":12601, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
-,{ "pid":12345, "tid":16, "ts":1761036016412217, "dur":18626, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
-,{ "pid":12345, "tid":16, "ts":1761036016431052, "dur":12656, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
-,{ "pid":12345, "tid":16, "ts":1761036016431048, "dur":12662, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
-,{ "pid":12345, "tid":16, "ts":1761036016443748, "dur":20166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
-,{ "pid":12345, "tid":16, "ts":1761036016464164, "dur":1024, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.Linq.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016464160, "dur":1030, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Xml.Linq.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016465327, "dur":83822, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Xml.Linq.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016549288, "dur":228947, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/System.Data.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016778364, "dur":47929, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.Aggregation.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016826694, "dur":40318, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/Ultraleap.Tracking.Locomotion.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016867283, "dur":34186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016901727, "dur":25418, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.TilemapModule.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016927393, "dur":29043, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016956681, "dur":33083, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036016990044, "dur":31521, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
-,{ "pid":12345, "tid":16, "ts":1761036017021964, "dur":54426, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop/test/QuackDoctor_Data/sharedassets1.assets.resS" }}
-,{ "pid":12345, "tid":16, "ts":1761036017076514, "dur":228323, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1761036017318904, "dur":1741, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid":12345, "tid":0, "ts":1761094453341774, "dur":16100, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094453357881, "dur":103, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094453358033, "dur":568, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094453358765, "dur":52, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/level2" }}
+,{ "pid":12345, "tid":0, "ts":1761094453359500, "dur":51, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1761094453359898, "dur":53, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1761094453361440, "dur":53, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":0, "ts":1761094453358639, "dur":3261, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094453361902, "dur":798787, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094454160690, "dur":1100, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094454161820, "dur":507, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094454162361, "dur":139, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094454162638, "dur":4858, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1761094453359557, "dur":2351, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1761094453361912, "dur":9090, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1761094453375026, "dur":7949, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":1, "ts":1761094453382982, "dur":427, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761094453383426, "dur":334, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":1, "ts":1761094453384042, "dur":420, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453384464, "dur":330, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.XR.Management.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453384796, "dur":453, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Locomotion.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453385251, "dur":598, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.HandRays.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453385852, "dur":496, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.ImageDistort.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453386351, "dur":1118, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453387472, "dur":584, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.XR.CoreUtils.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453388058, "dur":388, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Controllers.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453388448, "dur":371, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.HandRecorder.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453388822, "dur":1030, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453389856, "dur":564, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.PhysicalHandsExamples.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453390423, "dur":505, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Aggregation.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453390931, "dur":618, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.XR.LegacyInputHelpers.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453391553, "dur":759, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Hands.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453392316, "dur":1439, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453393757, "dur":553, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.SpatialTracking.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453394313, "dur":985, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453395301, "dur":929, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.PhysicalHands.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453396235, "dur":799, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453397036, "dur":2325, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453399365, "dur":514, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453399882, "dur":543, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.UIInput.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453400429, "dur":1233, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Fusion.Unity.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453401664, "dur":590, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\com.sony.mocopi.receiver.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453402258, "dur":600, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453402861, "dur":1171, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\it232063\\Documents\\Opecode\\QuackDoctor\\Library\\Bee\\PlayerScriptAssemblies\\Ultraleap.Tracking.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453404212, "dur":525, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Player30a2f52c-inputdata.json" }}
+,{ "pid":12345, "tid":1, "ts":1761094453382980, "dur":22095, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761094453405722, "dur":109, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1761094453407853, "dur":306211, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761094453731983, "dur":354, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761094453731982, "dur":357, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761094453732385, "dur":53591, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761094453786010, "dur":42837, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453829085, "dur":26794, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453856109, "dur":21227, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453877523, "dur":28157, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453905862, "dur":29769, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761094453935897, "dur":60, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1761094453935962, "dur":30262, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/sharedassets2.assets.resS" }}
+,{ "pid":12345, "tid":1, "ts":1761094453966463, "dur":33452, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/level2" }}
+,{ "pid":12345, "tid":1, "ts":1761094454000043, "dur":160635, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761094453359754, "dur":2243, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761094453364667, "dur":505, "ph":"X", "name": "File",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\sharedassets2.assets.resS" }}
+,{ "pid":12345, "tid":2, "ts":1761094453362003, "dur":3170, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761094453365174, "dur":5862, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761094453371038, "dur":515, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1761094453405149, "dur":69640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1761094453474924, "dur":104783, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453579837, "dur":145347, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453725376, "dur":26651, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.SpatialTracking.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453752177, "dur":42054, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.HandRecorder.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453794542, "dur":30329, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453825044, "dur":20538, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453845910, "dur":26826, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453872976, "dur":27345, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453900497, "dur":21901, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453922580, "dur":137, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PackageCache\\com.ultraleap.tracking@7.2.0\\OpenXR\\Runtime\\Plugins\\x64\\UltraleapOpenXRUnity.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453922577, "dur":142, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/UltraleapOpenXRUnity.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453930771, "dur":20400, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/UltraleapOpenXRUnity.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761094453951331, "dur":20750, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1761094453972341, "dur":32952, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/level1" }}
+,{ "pid":12345, "tid":2, "ts":1761094454005397, "dur":155308, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761094453359669, "dur":2303, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761094453361976, "dur":1641, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761094453363617, "dur":7424, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761094453371042, "dur":202, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1761094453387548, "dur":15033, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1761094453402757, "dur":354, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1761094453404648, "dur":27093, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1761094453431893, "dur":34787, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453466838, "dur":129636, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453596681, "dur":115526, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Photon3Unity3D.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453712365, "dur":72807, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453785318, "dur":50579, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453836058, "dur":23197, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453859451, "dur":30222, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453889899, "dur":30502, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453920648, "dur":19924, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761094453940710, "dur":36937, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1761094453977859, "dur":33513, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1761094454011440, "dur":149252, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1761094453359871, "dur":2176, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1761094453362048, "dur":8980, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1761094453371033, "dur":760, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1761094453426698, "dur":74500, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1761094453501330, "dur":182165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453683670, "dur":43667, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453727545, "dur":38864, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.Hands.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453766622, "dur":38839, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.XR.CoreUtils.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453805648, "dur":26787, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453832578, "dur":23320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453856145, "dur":33445, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453889814, "dur":30207, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453920400, "dur":39356, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761094453959945, "dur":40319, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/resources.assets" }}
+,{ "pid":12345, "tid":4, "ts":1761094454000342, "dur":160400, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1761094453360019, "dur":2047, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1761094453362067, "dur":8953, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1761094453371048, "dur":556, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":5, "ts":1761094453371022, "dur":583, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":5, "ts":1761094453415258, "dur":55975, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":5, "ts":1761094453471425, "dur":113273, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453584848, "dur":82229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453667192, "dur":44603, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Fusion.Log.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453712066, "dur":95797, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453808073, "dur":31986, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453840300, "dur":18494, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453859048, "dur":44681, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453904055, "dur":22928, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453927115, "dur":123, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Assets\\MocopiReceiver\\Runtime\\SonyMotionFormat\\Plugins\\sony_motion_format.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453927113, "dur":127, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/sony_motion_format.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453935652, "dur":34994, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/sony_motion_format.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761094453970803, "dur":36978, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/level1.resS" }}
+,{ "pid":12345, "tid":5, "ts":1761094454007885, "dur":152810, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1761094453360029, "dur":2047, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1761094453362076, "dur":8930, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1761094453371020, "dur":501, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":6, "ts":1761094453371013, "dur":509, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":6, "ts":1761094453400850, "dur":183927, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":6, "ts":1761094453585011, "dur":106043, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761094453691189, "dur":97956, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Fusion.Unity.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761094453789322, "dur":38689, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761094453828196, "dur":27893, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761094453856278, "dur":33429, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761094453889907, "dur":31094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761094453921246, "dur":31679, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761094453953202, "dur":30998, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":6, "ts":1761094453984302, "dur":26890, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":6, "ts":1761094454011282, "dur":149408, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761094453359561, "dur":2372, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761094453363691, "dur":536, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\Tools\\BuildPipeline\\BeeBuildProgramCommon.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453361946, "dur":2525, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761094453364472, "dur":6558, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761094453371030, "dur":210, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1761094453385646, "dur":14028, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1761094453399864, "dur":285, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1761094453399860, "dur":292, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1761094453400307, "dur":26433, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1761094453426959, "dur":52040, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453479136, "dur":118343, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453598157, "dur":51, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761094453598215, "dur":100140, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453698653, "dur":38309, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453780973, "dur":59, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761094453737102, "dur":43955, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.Aggregation.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453781325, "dur":29936, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.XR.Management.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453811453, "dur":30361, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453841999, "dur":21629, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453863827, "dur":38391, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453902430, "dur":21551, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453924178, "dur":313, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PackageCache\\com.ultraleap.tracking@7.2.0\\Core\\Runtime\\Plugins\\x86_64\\LeapC.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453924175, "dur":319, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/LeapC.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094453935162, "dur":115246, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/LeapC.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761094454050457, "dur":110258, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761094453359616, "dur":2341, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761094453361961, "dur":1562, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761094453363524, "dur":7507, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761094453371046, "dur":217, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
+,{ "pid":12345, "tid":8, "ts":1761094453371035, "dur":229, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":8, "ts":1761094453379140, "dur":24121, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":8, "ts":1761094453403434, "dur":282, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453403425, "dur":293, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453404942, "dur":135368, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453540426, "dur":69392, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453609951, "dur":106240, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Fusion.Sockets.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453716336, "dur":83501, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453800035, "dur":27438, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453827666, "dur":22076, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453850016, "dur":23730, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453873948, "dur":30960, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453905130, "dur":81625, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1761094453986820, "dur":173883, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761094453359606, "dur":2343, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761094453361954, "dur":1640, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761094453363595, "dur":7419, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761094453371018, "dur":245, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":9, "ts":1761094453376762, "dur":13679, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":9, "ts":1761094453390612, "dur":283, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
+,{ "pid":12345, "tid":9, "ts":1761094453390608, "dur":289, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":9, "ts":1761094453392252, "dur":31265, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":9, "ts":1761094453592384, "dur":57, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761094453423882, "dur":168602, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453592725, "dur":63967, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453656864, "dur":97564, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/websocket-sharp.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453754567, "dur":42524, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.Controllers.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453797252, "dur":30184, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453827720, "dur":21715, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453849735, "dur":23609, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453873572, "dur":31687, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453905505, "dur":75, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761094453905588, "dur":30302, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761094453936077, "dur":29392, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":9, "ts":1761094453965655, "dur":36664, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/level2.resS" }}
+,{ "pid":12345, "tid":9, "ts":1761094454002436, "dur":158280, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1761094453359632, "dur":2332, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1761094453361969, "dur":1508, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1761094453363478, "dur":7555, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1761094453371043, "dur":381, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\machine.config" }}
+,{ "pid":12345, "tid":10, "ts":1761094453371034, "dur":391, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":10, "ts":1761094453395918, "dur":28888, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":10, "ts":1761094453425000, "dur":224758, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453649936, "dur":63815, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Fusion.Common.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453713972, "dur":67047, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.PhysicalHands.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453781267, "dur":35267, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.HandRays.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453816736, "dur":24921, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453841882, "dur":44626, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453886700, "dur":31027, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453917944, "dur":19086, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761094453937267, "dur":39214, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":10, "ts":1761094453976682, "dur":27728, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/level0" }}
+,{ "pid":12345, "tid":10, "ts":1761094454004566, "dur":156122, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1761094453359835, "dur":2187, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1761094453362023, "dur":9009, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1761094453371032, "dur":191, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":11, "ts":1761094453380061, "dur":13118, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":11, "ts":1761094453393319, "dur":543, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":11, "ts":1761094453394147, "dur":19244, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":11, "ts":1761094453413628, "dur":284, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":11, "ts":1761094453416749, "dur":62491, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":11, "ts":1761094453479388, "dur":116297, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453595941, "dur":89439, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Fusion.Realtime.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453685623, "dur":40889, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/com.sony.mocopi.receiver.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453726729, "dur":88322, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453815236, "dur":29981, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453845403, "dur":24791, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453870389, "dur":23315, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453893921, "dur":26538, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453920660, "dur":28527, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761094453949316, "dur":41875, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":11, "ts":1761094453991280, "dur":169400, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761094453359712, "dur":2267, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761094453361985, "dur":1604, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761094453363589, "dur":7415, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761094453371024, "dur":265, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761094453390371, "dur":9626, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/app.info" }}
+,{ "pid":12345, "tid":12, "ts":1761094453400001, "dur":305, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":12, "ts":1761094453400328, "dur":52862, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":12, "ts":1761094453453353, "dur":137905, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453591471, "dur":90567, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453682185, "dur":85198, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.Core.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453767561, "dur":83, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761094453767654, "dur":31609, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.ImageDistort.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453799486, "dur":28547, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453828215, "dur":27759, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453856183, "dur":30347, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453886695, "dur":46580, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453933408, "dur":240, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityPlayer.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453933404, "dur":246, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//UnityPlayer.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761094453933681, "dur":226887, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//UnityPlayer.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453359750, "dur":2238, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1761094453361992, "dur":1666, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1761094453363658, "dur":7369, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1761094453371038, "dur":519, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
+,{ "pid":12345, "tid":13, "ts":1761094453371028, "dur":531, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":13, "ts":1761094453410306, "dur":35671, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":13, "ts":1761094453446240, "dur":66041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453512413, "dur":229654, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453742222, "dur":76023, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453818459, "dur":24025, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453842789, "dur":36544, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453879519, "dur":28402, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453908117, "dur":27826, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761094453936112, "dur":60410, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":13, "ts":1761094453996641, "dur":164044, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1761094453359788, "dur":2222, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1761094453362015, "dur":672, "ph":"X", "name": "File",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\sharedassets2.assets" }}
+,{ "pid":12345, "tid":14, "ts":1761094453363703, "dur":734, "ph":"X", "name": "File",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\Resources\\unity_builtin_extra" }}
+,{ "pid":12345, "tid":14, "ts":1761094453364439, "dur":541, "ph":"X", "name": "File",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\resources.assets.resS" }}
+,{ "pid":12345, "tid":14, "ts":1761094453362015, "dur":4421, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1761094453366436, "dur":4573, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1761094453371045, "dur":185, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
+,{ "pid":12345, "tid":14, "ts":1761094453371018, "dur":213, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":14, "ts":1761094453382888, "dur":26131, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":14, "ts":1761094453409150, "dur":227, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761094453409146, "dur":233, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761094453409618, "dur":438636, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761094453848436, "dur":24253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761094453872896, "dur":47211, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761094453920317, "dur":38532, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761094453959047, "dur":47916, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":14, "ts":1761094454007117, "dur":153577, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1761094453359920, "dur":2137, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1761094453362058, "dur":8966, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1761094453371026, "dur":372, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":15, "ts":1761094453392890, "dur":17976, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":15, "ts":1761094453411182, "dur":168, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":15, "ts":1761094453411180, "dur":172, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor.exe" }}
+,{ "pid":12345, "tid":15, "ts":1761094453411379, "dur":72476, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor.exe" }}
+,{ "pid":12345, "tid":15, "ts":1761094453484014, "dur":117628, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453601761, "dur":136322, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Fusion.Runtime.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453738189, "dur":42861, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.PhysicalHandsExamples.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453781290, "dur":30908, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.Locomotion.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453812401, "dur":29296, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453841898, "dur":27054, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453869113, "dur":42967, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453912396, "dur":29528, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761094453977525, "dur":68, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1761094453942194, "dur":35427, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":15, "ts":1761094453977937, "dur":31074, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":15, "ts":1761094454009119, "dur":151582, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761094453359841, "dur":2197, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761094453362038, "dur":8980, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761094453371019, "dur":163, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":16, "ts":1761094453414805, "dur":59, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761094453375165, "dur":39720, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":16, "ts":1761094453417363, "dur":194606, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453612100, "dur":83036, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/NanoSockets.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453695314, "dur":35007, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Ultraleap.Tracking.UIInput.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453730553, "dur":36814, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453767551, "dur":66, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761094453767624, "dur":68207, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453836023, "dur":69474, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453905672, "dur":25506, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453931330, "dur":125, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Assets\\Photon\\Fusion\\Plugins\\NanoSockets\\Windows\\nanosockets.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453931327, "dur":130, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/nanosockets.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453931699, "dur":40728, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/Plugins/x86_64/nanosockets.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761094453972589, "dur":37152, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/it232063/Desktop//QuackDoctor_Data/level0.resS" }}
+,{ "pid":12345, "tid":16, "ts":1761094454009827, "dur":150912, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761094454173298, "dur":2011, "ph":"X", "name": "ProfilerWriteOutput" }
 ,
