@@ -8,83 +8,22 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 1
+  m_EditorHideFlags: 0
   m_Script: {fileID: 12004, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: 
   m_PixelRect:
     serializedVersion: 2
-<<<<<<< HEAD
-    x: 0
-    y: 43.2
-    width: 1536
-    height: 772.8
+    x: 1737
+    y: 135
+    width: 1534
+    height: 771
   m_ShowMode: 4
   m_Title: Game
-  m_RootView: {fileID: 3}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> main
-    x: 0
-=======
-    x: 1536
->>>>>>> origin/manato
-    y: 43
-    width: 1920
-    height: 989
-  m_ShowMode: 4
-<<<<<<< HEAD
-  m_Title: Project
   m_RootView: {fileID: 6}
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/JION!!!!
-    x: 7.2000003
-    y: 50.4
-    width: 1521.6
-    height: 764.8
-=======
-    x: 0
-    y: 43.2
-    width: 1536
-    height: 772.8
->>>>>>> Cshow
-  m_ShowMode: 4
-<<<<<<< HEAD
-  m_Title: "\u30B7\u30FC\u30F3"
-=======
-  m_Title: Hierarchy
->>>>>>> main
-  m_RootView: {fileID: 2}
-<<<<<<< HEAD
-=======
-    x: 0
-    y: 43.2
-    width: 1536
-    height: 772.8
-  m_ShowMode: 4
-  m_Title: Game
-  m_RootView: {fileID: 5}
->>>>>>> Goto
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-  m_Title: Scene
-  m_RootView: {fileID: 2}
->>>>>>> origin/manato
->>>>>>> main
-  m_MinSize: {x: 875, y: 300}
+  m_MinSize: {x: 875, y: 321}
   m_MaxSize: {x: 10000, y: 10000}
-  m_Maximized: 1
+  m_Maximized: 0
 --- !u!114 &2
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -93,54 +32,23 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 12060, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: GameView
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 30
-    width: 1536
-    height: 722.8
-  m_MinSize: {x: 200, y: 223}
-  m_MaxSize: {x: 4000, y: 4023}
-  m_ActualView: {fileID: 6}
---- !u!114 &3
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
   m_EditorHideFlags: 1
-<<<<<<< HEAD
   m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-=======
-  m_Script: {fileID: 12008, guid: 0000000000000000e000000000000000, type: 0}
->>>>>>> origin/manato
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
-<<<<<<< HEAD
-  - {fileID: 4}
-  - {fileID: 2}
-  - {fileID: 5}
-=======
+  - {fileID: 9}
   - {fileID: 3}
-<<<<<<< HEAD
   m_Position:
     serializedVersion: 2
     x: 0
     y: 30
-    width: 1920
-    height: 939
-  m_MinSize: {x: 300, y: 100}
-  m_MaxSize: {x: 24288, y: 16192}
+    width: 1534
+    height: 721
+  m_MinSize: {x: 503, y: 271}
+  m_MaxSize: {x: 16192, y: 12117}
   vertical: 0
-  controlID: 97
+  controlID: 63
 --- !u!114 &3
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -151,17 +59,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: InspectorWindow
+  m_Name: 
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 1517
+    x: 1170
     y: 0
-    width: 403
-    height: 939
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+    width: 364
+    height: 721
+  m_MinSize: {x: 276, y: 71}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 13}
   m_Panes:
   - {fileID: 13}
@@ -180,24 +88,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children: []
-=======
-  - {fileID: 5}
-  - {fileID: 4}
->>>>>>> origin/manato
->>>>>>> main
   m_Position:
     serializedVersion: 2
     x: 0
     y: 0
-<<<<<<< HEAD
-    width: 1536
-    height: 772.8
-=======
-<<<<<<< HEAD
-    width: 362
-    height: 603
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+    width: 289
+    height: 425
+  m_MinSize: {x: 201, y: 221}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 14}
   m_Panes:
   - {fileID: 14}
@@ -219,9 +117,9 @@ MonoBehaviour:
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 603
-    width: 1517
-    height: 336
+    y: 425
+    width: 1170
+    height: 296
   m_MinSize: {x: 231, y: 271}
   m_MaxSize: {x: 10001, y: 10021}
   m_ActualView: {fileID: 12}
@@ -241,73 +139,24 @@ MonoBehaviour:
   m_EditorHideFlags: 1
   m_Script: {fileID: 12008, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
->>>>>>> origin/JION!!!!
   m_EditorClassIdentifier: 
-<<<<<<< HEAD
   m_Children:
   - {fileID: 7}
   - {fileID: 2}
   - {fileID: 8}
-=======
-  m_Children: []
->>>>>>> main
   m_Position:
     serializedVersion: 2
     x: 0
-<<<<<<< HEAD
     y: 0
-<<<<<<< HEAD
-    width: 1920
-    height: 989
-=======
-<<<<<<< HEAD
-    width: 1536
-    height: 772.8
-=======
-<<<<<<< HEAD
-    width: 1920
-    height: 989
-=======
-    width: 1521.6
-    height: 764.8
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    width: 1920
-    height: 989
->>>>>>> origin/manato
->>>>>>> main
+    width: 1534
+    height: 771
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
   m_UseTopView: 1
   m_TopViewHeight: 30
   m_UseBottomView: 1
   m_BottomViewHeight: 20
-<<<<<<< HEAD
---- !u!114 &4
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
 --- !u!114 &7
-=======
-=======
-    y: 348.8
-    width: 522.4
-    height: 374
-  m_MinSize: {x: 232, y: 271}
-  m_MaxSize: {x: 10002, y: 10021}
-  m_ActualView: {fileID: 16}
-  m_Panes:
-  - {fileID: 16}
-  m_Selected: 0
-  m_LastSelected: 0
->>>>>>> Goto
-=======
->>>>>>> origin/manato
---- !u!114 &3
->>>>>>> main
->>>>>>> main
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -324,36 +173,12 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-<<<<<<< HEAD
-    width: 1536
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-    width: 1920
-=======
-<<<<<<< HEAD
-    width: 1536
-=======
-<<<<<<< HEAD
-    width: 1920
-=======
-    width: 1521.6
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    width: 1920
->>>>>>> origin/manato
->>>>>>> main
+    width: 1534
     height: 30
   m_MinSize: {x: 0, y: 0}
   m_MaxSize: {x: 0, y: 0}
   m_LastLoadedLayoutName: 
-<<<<<<< HEAD
---- !u!114 &5
-=======
 --- !u!114 &8
->>>>>>> main
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -369,35 +194,8 @@ MonoBehaviour:
   m_Position:
     serializedVersion: 2
     x: 0
-<<<<<<< HEAD
-    y: 752.8
-    width: 1536
-    height: 20
-  m_MinSize: {x: 0, y: 0}
-  m_MaxSize: {x: 0, y: 0}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-    y: 969
-    width: 1920
-=======
-<<<<<<< HEAD
-    y: 752.8
-    width: 1536
-=======
-<<<<<<< HEAD
-    y: 969
-    width: 1920
-=======
-    y: 744.8
-    width: 1521.6
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    y: 969
-    width: 1920
->>>>>>> origin/manato
+    y: 751
+    width: 1534
     height: 20
   m_MinSize: {x: 0, y: 0}
   m_MaxSize: {x: 0, y: 0}
@@ -414,91 +212,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/manato
-  - {fileID: 6}
-  - {fileID: 11}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 30
-    width: 1920
-    height: 939
-  m_MinSize: {x: 300, y: 100}
-  m_MaxSize: {x: 24288, y: 16192}
-  vertical: 0
-  controlID: 133
->>>>>>> main
---- !u!114 &6
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-<<<<<<< HEAD
-  m_Script: {fileID: 12015, guid: 0000000000000000e000000000000000, type: 0}
-=======
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 7}
-<<<<<<< HEAD
->>>>>>> main
->>>>>>> main
-=======
->>>>>>> origin/manato
   - {fileID: 10}
   - {fileID: 5}
   m_Position:
     serializedVersion: 2
     x: 0
     y: 0
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-    width: 1162.4
-    height: 722.8
-=======
-<<<<<<< HEAD
->>>>>>> main
-    width: 1517
-=======
-    width: 1451
->>>>>>> origin/manato
-    height: 939
-  m_MinSize: {x: 200, y: 100}
-  m_MaxSize: {x: 16192, y: 16192}
-  vertical: 1
-<<<<<<< HEAD
-  controlID: 39
---- !u!114 &10
-<<<<<<< HEAD
-=======
-=======
-    width: 1150.4
-    height: 714.8
->>>>>>> origin/JION!!!!
-  m_MinSize: {x: 200, y: 100}
-  m_MaxSize: {x: 16192, y: 16192}
+    width: 1170
+    height: 721
+  m_MinSize: {x: 403, y: 271}
+  m_MaxSize: {x: 8096, y: 12117}
   vertical: 1
   controlID: 64
---- !u!114 &7
->>>>>>> main
->>>>>>> main
-=======
-  controlID: 71
---- !u!114 &7
->>>>>>> origin/manato
+--- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -506,318 +232,24 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-<<<<<<< HEAD
-<<<<<<< HEAD
   m_EditorHideFlags: 1
-=======
-=======
->>>>>>> Goto
-=======
->>>>>>> origin/manato
-  m_EditorHideFlags: 0
->>>>>>> main
   m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
-<<<<<<< HEAD
   - {fileID: 4}
-<<<<<<< HEAD
   - {fileID: 11}
-=======
-  - {fileID: 2}
->>>>>>> main
-=======
-  - {fileID: 8}
-  - {fileID: 9}
->>>>>>> origin/manato
   m_Position:
     serializedVersion: 2
     x: 0
     y: 0
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> main
-    width: 1517
-    height: 603
-  m_MinSize: {x: 200, y: 50}
-  m_MaxSize: {x: 16192, y: 8096}
-  vertical: 0
-  controlID: 40
---- !u!114 &11
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/JION!!!!
-    width: 1150.4
-    height: 422.4
-=======
-    width: 1162.4
-    height: 427.2
->>>>>>> Cshow
-  m_MinSize: {x: 200, y: 50}
-  m_MaxSize: {x: 16192, y: 8096}
+    width: 1170
+    height: 425
+  m_MinSize: {x: 403, y: 221}
+  m_MaxSize: {x: 8003, y: 4021}
   vertical: 0
   controlID: 65
-=======
-    width: 1451
-    height: 554
-  m_MinSize: {x: 200, y: 50}
-  m_MaxSize: {x: 16192, y: 8096}
-  vertical: 0
-  controlID: 72
->>>>>>> origin/manato
---- !u!114 &8
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: SceneHierarchyWindow
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 451
-    height: 554
-  m_MinSize: {x: 201, y: 221}
-  m_MaxSize: {x: 4001, y: 4021}
-  m_ActualView: {fileID: 13}
-  m_Panes:
-  - {fileID: 13}
-  m_Selected: 0
-  m_LastSelected: 0
-<<<<<<< HEAD
---- !u!114 &5
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12008, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 6}
-  - {fileID: 8}
-  - {fileID: 7}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1536
-    height: 772.8
-  m_MinSize: {x: 875, y: 300}
-  m_MaxSize: {x: 10000, y: 10000}
-  m_UseTopView: 1
-  m_TopViewHeight: 30
-  m_UseBottomView: 1
-  m_BottomViewHeight: 20
---- !u!114 &6
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12011, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1536
-    height: 30
-  m_MinSize: {x: 0, y: 0}
-  m_MaxSize: {x: 0, y: 0}
-  m_LastLoadedLayoutName: 
---- !u!114 &7
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12042, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 752.8
-    width: 1536
-    height: 20
-  m_MinSize: {x: 0, y: 0}
-  m_MaxSize: {x: 0, y: 0}
-<<<<<<< HEAD
---- !u!114 &5
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 6}
-  - {fileID: 11}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 30
-    width: 1536
-    height: 770.8
-  m_MinSize: {x: 300, y: 100}
-  m_MaxSize: {x: 24288, y: 16192}
-  vertical: 0
-  controlID: 67
---- !u!114 &6
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 7}
-  - {fileID: 10}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1166.4
-    height: 770.8
-  m_MinSize: {x: 200, y: 100}
-  m_MaxSize: {x: 16192, y: 16192}
-  vertical: 1
-  controlID: 68
---- !u!114 &7
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 8}
-  - {fileID: 9}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1166.4
-    height: 533.6
-  m_MinSize: {x: 200, y: 50}
-  m_MaxSize: {x: 16192, y: 8096}
-  vertical: 0
-  controlID: 69
-=======
->>>>>>> main
---- !u!114 &8
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 9}
-  - {fileID: 3}
-  - {fileID: 12}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 30
-    width: 1536
-    height: 722.8
-  m_MinSize: {x: 300, y: 100}
-  m_MaxSize: {x: 24288, y: 16192}
-  vertical: 0
-  controlID: 38
---- !u!114 &9
->>>>>>> main
->>>>>>> main
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 10}
-  - {fileID: 11}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-<<<<<<< HEAD
-    width: 362.4
-    height: 533.6
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
-  m_ActualView: {fileID: 13}
-  m_Panes:
-  - {fileID: 13}
-  m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &9
-=======
-    width: 588
-    height: 722.8
-  m_MinSize: {x: 100, y: 100}
-  m_MaxSize: {x: 8096, y: 16192}
-  vertical: 1
-  controlID: 39
---- !u!114 &10
->>>>>>> main
-=======
---- !u!114 &9
->>>>>>> origin/manato
+--- !u!114 &11
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -832,18 +264,10 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> main
-    x: 362
+    x: 289
     y: 0
-    width: 1155
-    height: 603
+    width: 881
+    height: 425
   m_MinSize: {x: 202, y: 221}
   m_MaxSize: {x: 4002, y: 4021}
   m_ActualView: {fileID: 15}
@@ -852,92 +276,6 @@ MonoBehaviour:
   - {fileID: 16}
   m_Selected: 0
   m_LastSelected: 1
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/JION!!!!
-    x: 358.4
-=======
-    x: 361.6
->>>>>>> Cshow
-    y: 0
-    width: 800.80005
-    height: 427.2
-=======
-    x: 451
-    y: 0
-    width: 1000
-    height: 554
->>>>>>> origin/manato
-  m_MinSize: {x: 202, y: 221}
-  m_MaxSize: {x: 4002, y: 4021}
-  m_ActualView: {fileID: 14}
-  m_Panes:
-  - {fileID: 14}
-  - {fileID: 12}
-  m_Selected: 0
-  m_LastSelected: 1
---- !u!114 &10
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ProjectBrowser
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 554
-    width: 1451
-    height: 385
-  m_MinSize: {x: 231, y: 271}
-  m_MaxSize: {x: 10001, y: 10021}
-  m_ActualView: {fileID: 15}
-  m_Panes:
-  - {fileID: 15}
-  - {fileID: 16}
-  m_Selected: 0
-  m_LastSelected: 1
---- !u!114 &11
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: InspectorWindow
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 1451
-    y: 0
-    width: 469
-    height: 939
-  m_MinSize: {x: 276, y: 71}
-  m_MaxSize: {x: 4001, y: 4021}
-  m_ActualView: {fileID: 17}
-  m_Panes:
-  - {fileID: 17}
-  m_Selected: 0
-  m_LastSelected: 0
-<<<<<<< HEAD
-<<<<<<< HEAD
---- !u!114 &13
-=======
->>>>>>> main
->>>>>>> main
-=======
->>>>>>> origin/manato
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -948,75 +286,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12014, guid: 0000000000000000e000000000000000, type: 0}
->>>>>>> main
   m_Name: 
   m_EditorClassIdentifier: 
   m_MinSize: {x: 230, y: 250}
   m_MaxSize: {x: 10000, y: 10000}
   m_TitleContent:
-<<<<<<< HEAD
     m_Text: Project
     m_Image: {fileID: -5467254957812901981, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 676
-    width: 1516
-    height: 315
-<<<<<<< HEAD
-=======
-=======
-=======
->>>>>>> origin/manato
-    m_Text: Game
-    m_Image: {fileID: 4621777727084837110, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-  m_Pos:
-    serializedVersion: 2
-<<<<<<< HEAD
-    x: 0
-    y: 73.6
-    width: 1536
-    height: 703.8
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-    x: 362.4
-    y: 73.6
-    width: 802
-    height: 512.6
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-    x: 365.6
-    y: 80.8
-    width: 790
-    height: 401.4
-<<<<<<< HEAD
-=======
-    x: 0
-    y: 423.2
-    width: 587
-    height: 352.19998
->>>>>>> Goto
-=======
-    x: 361.6
-    y: 73.6
-    width: 798.80005
-    height: 406.2
->>>>>>> Cshow
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    x: 1987
-    y: 73
-    width: 998
-    height: 533
->>>>>>> origin/manato
->>>>>>> main
+    x: 1737
+    y: 590
+    width: 1169
+    height: 275
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1027,7 +310,6 @@ MonoBehaviour:
     m_LastAppliedPresetName: Default
     m_SaveData: []
     m_OverlaysVisible: 1
-<<<<<<< HEAD
   m_SearchFilter:
     m_NameFilter: 
     m_ClassNames: []
@@ -1039,7 +321,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scenes
+    - Assets/Camera
     m_Globs: []
     m_OriginalText: 
     m_ImportLogFlags: 0
@@ -1047,16 +329,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Scenes
+  - Assets/Camera
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\it232232\Documents\GitHub\Opecode\QuackDoctor
+  m_LastProjectPath: C:\Users\it232063\Documents\Opecode\QuackDoctor
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 121}
-    m_SelectedIDs: 74060000
-    m_LastClickedID: 1652
-    m_ExpandedIDs: 000000000c0600003007000000ca9a3bffffff7f
+    scrollPos: {x: 0, y: 79}
+    m_SelectedIDs: 686f0000
+    m_LastClickedID: 28520
+    m_ExpandedIDs: 00000000d86e000000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1084,7 +366,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 
+    m_ExpandedIDs: 00000000d86e0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1112,7 +394,7 @@ MonoBehaviour:
     m_SelectedInstanceIDs: 
     m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: c6230000c0b7000008ce00000469000000000000
+    m_ExpandedInstanceIDs: c6230000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1128,7 +410,7 @@ MonoBehaviour:
       m_IsRenaming: 0
       m_OriginalEventType: 11
       m_IsRenamingFilename: 1
-      m_ClientGUIView: {fileID: 5}
+      m_ClientGUIView: {fileID: 0}
     m_CreateAssetUtility:
       m_EndAction: {fileID: 0}
       m_InstanceID: 0
@@ -1140,225 +422,6 @@ MonoBehaviour:
     m_GridSize: 64
   m_SkipHiddenPackages: 0
   m_DirectoriesAreaWidth: 207
-<<<<<<< HEAD
-=======
-=======
-=======
->>>>>>> origin/manato
-  m_SerializedViewNames: []
-  m_SerializedViewValues: []
-  m_PlayModeViewName: GameView
-  m_ShowGizmos: 0
-  m_TargetDisplay: 1
-  m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
-<<<<<<< HEAD
-  m_TargetSize: {x: 1536, y: 682.8}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-  m_TargetSize: {x: 802, y: 491.59998}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-  m_TargetSize: {x: 790, y: 380.4}
-=======
-  m_TargetSize: {x: 587, y: 330}
->>>>>>> Goto
-=======
-  m_TargetSize: {x: 798.80005, y: 385.2}
->>>>>>> Cshow
->>>>>>> main
-=======
-  m_TargetSize: {x: 998, y: 512}
->>>>>>> origin/manato
->>>>>>> main
-  m_TextureFilterMode: 0
-  m_TextureHideFlags: 61
-  m_RenderIMGUI: 1
-  m_EnterPlayModeBehavior: 0
-  m_UseMipMap: 0
-  m_VSyncEnabled: 0
-  m_Gizmos: 0
-  m_Stats: 0
-  m_SelectedSizes: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
-  m_ZoomArea:
-    m_HRangeLocked: 0
-    m_VRangeLocked: 0
-    hZoomLockedByDefault: 0
-    vZoomLockedByDefault: 0
-<<<<<<< HEAD
-    m_HBaseRangeMin: -614.4
-    m_HBaseRangeMax: 614.4
-    m_VBaseRangeMin: -273.12
-    m_VBaseRangeMax: 273.12
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_HBaseRangeMin: -320.80002
-    m_HBaseRangeMax: 320.80002
-    m_VBaseRangeMin: -196.64
-    m_VBaseRangeMax: 196.64
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_HBaseRangeMin: -316
-    m_HBaseRangeMax: 316
-    m_VBaseRangeMin: -152.16
-    m_VBaseRangeMax: 152.16
-=======
-    m_HBaseRangeMin: -234.8
-    m_HBaseRangeMax: 234.8
-    m_VBaseRangeMin: -132
-    m_VBaseRangeMax: 132
->>>>>>> Goto
-=======
-    m_HBaseRangeMin: -319.52002
-    m_HBaseRangeMax: 319.52002
-    m_VBaseRangeMin: -154.08
-    m_VBaseRangeMax: 154.08
->>>>>>> Cshow
->>>>>>> main
-=======
-    m_HBaseRangeMin: -499
-    m_HBaseRangeMax: 499
-    m_VBaseRangeMin: -256
-    m_VBaseRangeMax: 256
->>>>>>> origin/manato
->>>>>>> main
-    m_HAllowExceedBaseRangeMin: 1
-    m_HAllowExceedBaseRangeMax: 1
-    m_VAllowExceedBaseRangeMin: 1
-    m_VAllowExceedBaseRangeMax: 1
-    m_ScaleWithWindow: 0
-    m_HSlider: 1
-    m_VSlider: 1
-    m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
-    m_EnableSliderZoomHorizontal: 0
-    m_EnableSliderZoomVertical: 0
-    m_UniformScale: 1
-    m_UpDirection: 1
-    m_DrawArea:
-      serializedVersion: 2
-      x: 0
-      y: 21
-<<<<<<< HEAD
-      width: 1536
-      height: 682.8
-    m_Scale: {x: 1.25, y: 1.25}
-    m_Translation: {x: 768, y: 341.4}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-      width: 802
-      height: 491.59998
-    m_Scale: {x: 1.25, y: 1.25}
-    m_Translation: {x: 400.99994, y: 245.79996}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-      width: 790
-      height: 380.4
-    m_Scale: {x: 1.25, y: 1.25}
-    m_Translation: {x: 395, y: 190.20001}
-=======
-      width: 587
-      height: 331.19998
-    m_Scale: {x: 1.25, y: 1.25}
-    m_Translation: {x: 293.5, y: 165.59999}
->>>>>>> Goto
-=======
-      width: 798.80005
-      height: 385.2
-    m_Scale: {x: 1.25, y: 1.25}
-    m_Translation: {x: 399.40002, y: 192.6}
->>>>>>> Cshow
->>>>>>> main
-=======
-      width: 998
-      height: 512
-    m_Scale: {x: 1.25, y: 1.25}
-    m_Translation: {x: 499, y: 256}
->>>>>>> origin/manato
->>>>>>> main
-    m_MarginLeft: 0
-    m_MarginRight: 0
-    m_MarginTop: 0
-    m_MarginBottom: 0
-    m_LastShownAreaInsideMargins:
-      serializedVersion: 2
-<<<<<<< HEAD
-      x: -614.4
-      y: -273.12
-      width: 1228.8
-      height: 546.24
-    m_MinimalGUI: 1
-  m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 1920, y: 879.75}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-      x: -320.79996
-      y: -196.63997
-      width: 641.6
-      height: 393.27997
-    m_MinimalGUI: 1
-  m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 1002.5, y: 640.75}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-      x: -316
-      y: -152.16
-      width: 632
-      height: 304.32
-    m_MinimalGUI: 1
-  m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 987.5, y: 501.75}
-=======
-      x: -234.8
-      y: -132.48
-      width: 469.6
-      height: 264.96
-    m_MinimalGUI: 1
-  m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 733.75, y: 440.24997}
->>>>>>> Goto
-=======
-      x: -319.52002
-      y: -154.08
-      width: 639.04004
-      height: 308.16
-    m_MinimalGUI: 1
-  m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 998.50006, y: 507.75}
->>>>>>> Cshow
->>>>>>> main
-=======
-      x: -399.2
-      y: -204.8
-      width: 798.4
-      height: 409.6
-    m_MinimalGUI: 1
-  m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 998, y: 533}
->>>>>>> origin/manato
->>>>>>> main
-  m_ClearInEditMode: 1
-  m_NoCameraWarning: 1
-  m_LowResolutionForAspectRatios: 01000000000000000000
-  m_XRRenderMode: 0
-  m_RenderTexture: {fileID: 0}
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
---- !u!114 &14
-=======
->>>>>>> main
->>>>>>> main
-=======
->>>>>>> origin/manato
 --- !u!114 &13
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1379,10 +442,10 @@ MonoBehaviour:
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 1517
-    y: 73
-    width: 402
-    height: 918
+    x: 2907
+    y: 165
+    width: 363
+    height: 700
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1421,72 +484,15 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 200}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> main
     m_Text: Hierarchy
     m_Image: {fileID: 7966133145522015247, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 73
-    width: 361
-    height: 582
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/JION!!!!
-    m_Text: "\u30D2\u30A8\u30E9\u30EB\u30AD\u30FC"
-=======
-    m_Text: Hierarchy
->>>>>>> Goto
-=======
-    m_Text: Hierarchy
->>>>>>> Cshow
-=======
-    m_Text: Hierarchy
->>>>>>> origin/manato
-    m_Image: {fileID: -3734745235275155857, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-  m_Pos:
-    serializedVersion: 2
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    x: 7.2000003
-    y: 80.8
-    width: 357.4
-    height: 401.4
-<<<<<<< HEAD
-=======
-    x: 588
-    y: 73.6
-    width: 520.4
-    height: 327.8
->>>>>>> Goto
-=======
-    x: 0
-    y: 73.6
-    width: 360.6
-    height: 406.2
->>>>>>> Cshow
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    x: 1536
-    y: 73
-    width: 450
-    height: 533
->>>>>>> origin/manato
+    x: 1737
+    y: 165
+    width: 288
+    height: 404
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1499,72 +505,26 @@ MonoBehaviour:
     m_OverlaysVisible: 1
   m_SceneHierarchy:
     m_TreeViewState:
-<<<<<<< HEAD
-<<<<<<< HEAD
-      scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 
-      m_LastClickedID: 0
-      m_ExpandedIDs: b013feff2a18feff701afeff
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/manato
-      scrollPos: {x: 0, y: 0}
-<<<<<<< HEAD
-      m_SelectedIDs: 0ad7ffff
-      m_LastClickedID: -10486
-      m_ExpandedIDs: 28d6ffff30d6ffff34d6ffff38d6ffff40d6ffff44d6ffff4cd6ffff50d6ffff54d6ffff5cd6ffff60d6ffff64d6ffff6cd6ffff70d6ffff74d6ffff7cd6ffff80d6ffff84d6ffff88d6ffff8cd6ffff94d6ffff98d6ffff9cd6ffffa0d6ffffa4d6ffffacd6ffffb0d6ffffb4d6ffffb8d6ffffc0d6ffffc4d6ffffc8d6ffffccd6ffffd4d6ffffd8d6ffffdcd6ffffe0d6ffffe4d6ffffecd6fffff0d6fffff4d6fffff8d6fffffcd6ffff00d7ffff04d7ffff0ad7ffff14d7ffff4af9ffff0afbffff
-=======
+      scrollPos: {x: 0, y: 17}
       m_SelectedIDs: 
       m_LastClickedID: 0
       m_ExpandedIDs: 24fbffff
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-      scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 
-      m_LastClickedID: 0
-      m_ExpandedIDs: 22dafcff2edafcff94edfcff7418feffec18feff501afeff4e1bfeff401dfeff
->>>>>>> Goto
-=======
-      scrollPos: {x: 0, y: 30.799988}
-      m_SelectedIDs: e6640000
-      m_LastClickedID: 25830
-      m_ExpandedIDs: 12fbffff8e650000fa650000
->>>>>>> Cshow
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
->>>>>>> origin/manato
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: "\u30DC\u30FC\u30F3.001"
-        m_OriginalName: "\u30DC\u30FC\u30F3.001"
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
           y: 0
           width: 0
           height: 0
-        m_UserData: -1742
+        m_UserData: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
-<<<<<<< HEAD
-<<<<<<< HEAD
-        m_ClientGUIView: {fileID: 4}
-=======
-        m_ClientGUIView: {fileID: 10}
->>>>>>> main
-=======
-        m_ClientGUIView: {fileID: 8}
->>>>>>> origin/manato
+        m_ClientGUIView: {fileID: 0}
       m_SearchString: 
     m_ExpandedScenes: []
     m_CurrenRootInstanceID: 0
@@ -1572,7 +532,7 @@ MonoBehaviour:
       m_IsLocked: 0
     m_CurrentSortingName: TransformSorting
   m_WindowGUID: 4c969a2b90040154d917609493e03593
---- !u!114 &14
+--- !u!114 &15
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1587,72 +547,15 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 200}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> main
     m_Text: Scene
     m_Image: {fileID: 2593428753322112591, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 362
-    y: 73
-    width: 1153
-    height: 582
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/JION!!!!
-    m_Text: "\u30B7\u30FC\u30F3"
-=======
-    m_Text: Scene
->>>>>>> Goto
-=======
-    m_Text: Scene
->>>>>>> Cshow
-=======
-    m_Text: Scene
->>>>>>> origin/manato
-    m_Image: {fileID: 8634526014445323508, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-  m_Pos:
-    serializedVersion: 2
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    x: 365.6
-    y: 80.8
-    width: 790
-    height: 401.4
-<<<<<<< HEAD
-=======
-    x: 0
-    y: 73.6
-    width: 587
-    height: 328.6
->>>>>>> Goto
-=======
-    x: 361.6
-    y: 73.6
-    width: 798.80005
-    height: 406.2
->>>>>>> Cshow
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    x: 1987
-    y: 73
-    width: 998
-    height: 533
->>>>>>> origin/manato
+    x: 2026
+    y: 165
+    width: 879
+    height: 404
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1667,15 +570,7 @@ MonoBehaviour:
       floating: 0
       collapsed: 0
       displayed: 1
-<<<<<<< HEAD
-<<<<<<< HEAD
-      snapOffset: {x: -156, y: -26.400024}
-=======
-      snapOffset: {x: -170.4, y: -26.400024}
->>>>>>> main
-=======
-      snapOffset: {x: -161, y: -26.400024}
->>>>>>> origin/manato
+      snapOffset: {x: -156, y: -26.399994}
       snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 3
       id: Tool Settings
@@ -1701,13 +596,8 @@ MonoBehaviour:
       floating: 0
       collapsed: 0
       displayed: 1
-<<<<<<< HEAD
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
-=======
-      snapOffset: {x: 0, y: 25}
       snapOffsetDelta: {x: 0, y: 0}
->>>>>>> main
       snapCorner: 0
       id: unity-scene-view-toolbar
       index: 0
@@ -1720,7 +610,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 1
       id: unity-search-toolbar
       index: 1
@@ -1732,13 +622,8 @@ MonoBehaviour:
       floating: 0
       collapsed: 0
       displayed: 1
-<<<<<<< HEAD
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
-=======
-      snapOffset: {x: 0, y: 25}
       snapOffsetDelta: {x: 0, y: 0}
->>>>>>> main
       snapCorner: 0
       id: unity-transform-toolbar
       index: 0
@@ -1777,7 +662,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: Scene View/Light Settings
       index: 0
@@ -1803,7 +688,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: Scene View/Cloth Constraints
       index: 1
@@ -1816,7 +701,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: Scene View/Cloth Collisions
       index: 2
@@ -1868,7 +753,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: Scene View/Occlusion Culling
       index: 3
@@ -1881,7 +766,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: Scene View/Physics Debugger
       index: 4
@@ -1894,7 +779,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: Scene View/Scene Visibility
       index: 5
@@ -1907,7 +792,7 @@ MonoBehaviour:
       collapsed: 0
       displayed: 0
       snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 24.8}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: Scene View/Particles
       index: 6
@@ -1958,11 +843,7 @@ MonoBehaviour:
       floating: 0
       collapsed: 0
       displayed: 1
-<<<<<<< HEAD
-      snapOffset: {x: 48, y: 10.399963}
-=======
       snapOffset: {x: 48, y: 10}
->>>>>>> origin/manato
       snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 0
       id: UnityEditor.SceneViewCameraOverlay
@@ -1973,58 +854,17 @@ MonoBehaviour:
     m_OverlaysVisible: 1
   m_WindowGUID: cc27987af1a868c49b0894db9c0f5429
   m_Gizmos: 1
-  m_OverrideSceneCullingMask: 0
-  m_SceneIsLit: 0
+  m_OverrideSceneCullingMask: 6917529027641081856
+  m_SceneIsLit: 1
   m_SceneLighting: 1
   m_2DMode: 0
   m_isRotationLocked: 0
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_Target: {x: -0.016954906, y: -0.06013882, z: 0.18390608}
+    m_Target: {x: 0.48866916, y: 5.6581917, z: -3.128532}
     speed: 2
-    m_Value: {x: -0.016954906, y: -0.06013882, z: 0.18390608}
-=======
-    m_Target: {x: -17.200111, y: -3.3656485, z: 0.9083128}
-    speed: 2
-    m_Value: {x: -17.200111, y: -3.3656485, z: 0.9083128}
->>>>>>> origin/hayaaaaaaaaa
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_Target: {x: -39.339523, y: -43.748848, z: 34.887238}
-    speed: 2
-    m_Value: {x: -39.339523, y: -43.748848, z: 34.887238}
-=======
-    m_Target: {x: 0.14957567, y: 1.2365627, z: -0.74449444}
-    speed: 2
-    m_Value: {x: 0.14957567, y: 1.2365627, z: -0.74449444}
->>>>>>> Goto
-=======
-    m_Target: {x: -13.934108, y: -5.516397, z: 3.3921528}
-    speed: 2
-    m_Value: {x: -13.934108, y: -5.516397, z: 3.3921528}
->>>>>>> Cshow
-=======
-    m_Target: {x: -0.09534991, y: 0.088685095, z: 0.42852026}
-    speed: 2
-    m_Value: {x: -0.09534991, y: 0.088685095, z: 0.42852026}
-=======
-    m_Target: {x: -39.339523, y: -43.748848, z: 34.887238}
-    speed: 2
-    m_Value: {x: -39.339523, y: -43.748848, z: 34.887238}
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    m_Target: {x: 0.78856766, y: 0.2438209, z: -2.7268307}
-    speed: 2
-    m_Value: {x: 0.78856766, y: 0.2438209, z: -2.7268307}
->>>>>>> origin/manato
+    m_Value: {x: 0.48866916, y: 5.6581917, z: -3.128532}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -2034,11 +874,11 @@ MonoBehaviour:
   m_DoValidateTrueMetals: 0
   m_SceneViewState:
     m_AlwaysRefresh: 0
-    showFog: 0
-    showSkybox: 0
-    showFlares: 0
-    showImageEffects: 0
-    showParticleSystems: 0
+    showFog: 1
+    showSkybox: 1
+    showFlares: 1
+    showImageEffects: 1
+    showParticleSystems: 1
     showVisualEffectGraphs: 1
     m_FxEnabled: 1
   m_Grid:
@@ -2049,7 +889,7 @@ MonoBehaviour:
         m_Value: 0
       m_Color: {r: 0.5, g: 0.5, b: 0.5, a: 0.4}
       m_Pivot: {x: 0, y: 0, z: 0}
-      m_Size: {x: 1, y: 1}
+      m_Size: {x: 0, y: 0}
     yGrid:
       m_Fade:
         m_Target: 1
@@ -2065,82 +905,25 @@ MonoBehaviour:
         m_Value: 0
       m_Color: {r: 0.5, g: 0.5, b: 0.5, a: 0.4}
       m_Pivot: {x: 0, y: 0, z: 0}
-      m_Size: {x: 1, y: 1}
+      m_Size: {x: 0, y: 0}
     m_ShowGrid: 1
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_Target: {x: -0.41452312, y: -0.03766094, z: 0.017171988, w: -0.9090973}
-=======
-    m_Target: {x: -0.22607838, y: 0.046150405, z: -0.010723238, w: -0.97296053}
+    m_Target: {x: -0.16048558, y: 0.70288277, z: -0.16777381, w: -0.6723487}
     speed: 2
-    m_Value: {x: -0.2260611, y: 0.047609597, z: -0.011062297, w: -0.97288615}
+    m_Value: {x: -0.16048554, y: 0.7028826, z: -0.16777377, w: -0.6723485}
   m_Size:
-    m_Target: 25.238426
+    m_Target: 0.7247566
     speed: 2
-    m_Value: 25.238426
->>>>>>> origin/hayaaaaaaaaa
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-    m_Target: {x: 0.1969861, y: -0.32383996, z: 0.06913093, w: 0.92280203}
->>>>>>> main
-    speed: 2
-    m_Value: {x: -0.41452304, y: -0.037660934, z: 0.017171985, w: -0.9090971}
-  m_Size:
-    m_Target: 0.6857601
-    speed: 2
-<<<<<<< HEAD
-    m_Value: 0.6857601
-=======
-    m_Value: 1.6673208
-=======
->>>>>>> origin/JION!!!!
-    m_Target: {x: 0.023287805, y: 0.9767641, z: -0.14912993, w: 0.15242021}
-=======
-    m_Target: {x: -0.16107827, y: 0.57896286, z: -0.11798727, w: -0.7905835}
->>>>>>> Cshow
-    speed: 2
-    m_Value: {x: -0.1622568, y: 0.5787599, z: -0.11885048, w: -0.79030645}
-  m_Size:
-    m_Target: 10
-    speed: 2
-    m_Value: 10
-<<<<<<< HEAD
-=======
-    m_Target: {x: -0.05357316, y: -0.946349, z: 0.22828187, w: -0.22198464}
-    speed: 2
-    m_Value: {x: -0.053577546, y: -0.94642645, z: 0.22830056, w: -0.2220028}
-  m_Size:
-    m_Target: 0.08635767
-    speed: 2
-    m_Value: 0.08635767
->>>>>>> Goto
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    m_Target: {x: 0.36704502, y: 0.53869295, z: -0.2806648, w: 0.70449775}
-    speed: 2
-    m_Value: {x: 0.36704502, y: 0.53869295, z: -0.28066477, w: 0.70449775}
-  m_Size:
-    m_Target: 1.4385916
-    speed: 2
-    m_Value: 1.3766427
->>>>>>> origin/manato
+    m_Value: 0.7247566
   m_Ortho:
     m_Target: 0
     speed: 2
     m_Value: 0
   m_CameraSettings:
     m_Speed: 1
-    m_SpeedNormalized: 0.49974987
+    m_SpeedNormalized: 0.5
     m_SpeedMin: 0.001
     m_SpeedMax: 2
     m_EasingEnabled: 1
@@ -2158,7 +941,7 @@ MonoBehaviour:
   m_SceneVisActive: 1
   m_LastLockedObject: {fileID: 0}
   m_ViewIsLockedToObject: 0
---- !u!114 &15
+--- !u!114 &16
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2173,56 +956,15 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 200}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-<<<<<<< HEAD
     m_Text: Game
     m_Image: {fileID: -6423792434712278376, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 362
-    y: 73
-    width: 1153
-    height: 582
-<<<<<<< HEAD
-=======
-=======
-=======
->>>>>>> origin/manato
-    m_Text: Project
-    m_Image: {fileID: -5179483145760003458, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-  m_Pos:
-    serializedVersion: 2
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    x: 7.2000003
-    y: 503.2
-    width: 1149.4
-    height: 271.4
-<<<<<<< HEAD
-=======
-    x: 588
-    y: 422.4
-    width: 520.4
-    height: 353
->>>>>>> Goto
-=======
-    x: 0
-    y: 500.80002
-    width: 1161.4
-    height: 274.59998
->>>>>>> Cshow
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    x: 1536
-    y: 627
-    width: 1450
-    height: 364
->>>>>>> origin/manato
+    x: 2026
+    y: 165
+    width: 879
+    height: 404
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2233,14 +975,13 @@ MonoBehaviour:
     m_LastAppliedPresetName: Default
     m_SaveData: []
     m_OverlaysVisible: 1
-<<<<<<< HEAD
   m_SerializedViewNames: []
   m_SerializedViewValues: []
   m_PlayModeViewName: GameView
   m_ShowGizmos: 0
   m_TargetDisplay: 0
   m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
-  m_TargetSize: {x: 1153, y: 561}
+  m_TargetSize: {x: 879, y: 383}
   m_TextureFilterMode: 0
   m_TextureHideFlags: 61
   m_RenderIMGUI: 1
@@ -2255,10 +996,10 @@ MonoBehaviour:
     m_VRangeLocked: 0
     hZoomLockedByDefault: 0
     vZoomLockedByDefault: 0
-    m_HBaseRangeMin: -576.5
-    m_HBaseRangeMax: 576.5
-    m_VBaseRangeMin: -280.5
-    m_VBaseRangeMax: 280.5
+    m_HBaseRangeMin: -439.5
+    m_HBaseRangeMax: 439.5
+    m_VBaseRangeMin: -191.5
+    m_VBaseRangeMax: 191.5
     m_HAllowExceedBaseRangeMin: 1
     m_HAllowExceedBaseRangeMax: 1
     m_VAllowExceedBaseRangeMin: 1
@@ -2276,208 +1017,29 @@ MonoBehaviour:
       serializedVersion: 2
       x: 0
       y: 21
-      width: 1153
-      height: 561
-    m_Scale: {x: 1, y: 1}
-    m_Translation: {x: 576.5, y: 280.5}
+      width: 879
+      height: 383
+    m_Scale: {x: 1.25, y: 1.25}
+    m_Translation: {x: 439.5, y: 191.5}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -576.5
-      y: -280.5
-      width: 1153
-      height: 561
+      x: -351.6
+      y: -153.2
+      width: 703.2
+      height: 306.4
     m_MinimalGUI: 1
   m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 1153, y: 582}
+  m_LastWindowPixelSize: {x: 879, y: 404}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
   m_XRRenderMode: 0
   m_RenderTexture: {fileID: 0}
 --- !u!114 &17
-<<<<<<< HEAD
-=======
-=======
-=======
->>>>>>> origin/manato
-  m_SearchFilter:
-    m_NameFilter: 
-    m_ClassNames: []
-    m_AssetLabels: []
-    m_AssetBundleNames: []
-    m_ReferencingInstanceIDs: 
-    m_SceneHandles: 
-    m_ShowAllHits: 0
-    m_SkipHidden: 0
-    m_SearchArea: 1
-    m_Folders:
-    - Assets/ObjectManager
-    m_Globs: []
-    m_OriginalText: 
-    m_ImportLogFlags: 0
-    m_FilterByTypeIntersection: 0
-  m_ViewMode: 1
-  m_StartGridSize: 71
-  m_LastFolders:
-  - Assets/ObjectManager
-  m_LastFoldersGridSize: 71
-  m_LastProjectPath: C:\Users\it232063\Documents\Opecode\QuackDoctor
-  m_LockTracker:
-    m_IsLocked: 0
-  m_FolderTreeState:
-<<<<<<< HEAD
-<<<<<<< HEAD
-    scrollPos: {x: 0, y: 35.799988}
-    m_SelectedIDs: cc780000
-    m_LastClickedID: 30924
-    m_ExpandedIDs: 00000000fa7700009a780000a278000032790000927900009479000000ca9a3b
-=======
-    scrollPos: {x: 0, y: 0}
-<<<<<<< HEAD
-    m_SelectedIDs: ee6c0000
-    m_LastClickedID: 27886
-    m_ExpandedIDs: 00000000166c0000bc6c000000ca9a3b
-=======
-  - Assets/Scripts/JionScene
-  m_LastFoldersGridSize: 71
-  m_LastProjectPath: C:\Users\it232113\Desktop\UnityProject\Opecode\QuackDoctor
-  m_LockTracker:
-    m_IsLocked: 0
-  m_FolderTreeState:
-    scrollPos: {x: 0, y: 239}
-    m_SelectedIDs: 9e430000
-    m_LastClickedID: 17310
-    m_ExpandedIDs: 00000000ce40000062410000d6410000ee410000
->>>>>>> Goto
-=======
-    m_SelectedIDs: 34700000
-    m_LastClickedID: 28724
-    m_ExpandedIDs: 00000000086f0000ca6f000000ca9a3bffffff7f
->>>>>>> Cshow
->>>>>>> main
-=======
-    scrollPos: {x: 0, y: 79}
-    m_SelectedIDs: 366e0000
-    m_LastClickedID: 28214
-    m_ExpandedIDs: 00000000886d000000ca9a3b
->>>>>>> origin/manato
-    m_RenameOverlay:
-      m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
-      m_EditFieldRect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      m_UserData: 0
-      m_IsWaitingForDelay: 0
-      m_IsRenaming: 0
-      m_OriginalEventType: 11
-      m_IsRenamingFilename: 1
-      m_ClientGUIView: {fileID: 10}
-    m_SearchString: 
-    m_CreateAssetUtility:
-      m_EndAction: {fileID: 0}
-      m_InstanceID: 0
-      m_Path: 
-      m_Icon: {fileID: 0}
-      m_ResourceFile: 
-  m_AssetTreeState:
-    scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 
-    m_LastClickedID: 0
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_ExpandedIDs: 00000000fa770000
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_ExpandedIDs: 00000000166c0000
-=======
-    m_ExpandedIDs: 
->>>>>>> Goto
-=======
-    m_ExpandedIDs: 00000000086f0000
->>>>>>> Cshow
->>>>>>> main
-=======
-    m_ExpandedIDs: 00000000886d0000
->>>>>>> origin/manato
-    m_RenameOverlay:
-      m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
-      m_EditFieldRect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      m_UserData: 0
-      m_IsWaitingForDelay: 0
-      m_IsRenaming: 0
-      m_OriginalEventType: 11
-      m_IsRenamingFilename: 1
-      m_ClientGUIView: {fileID: 0}
-    m_SearchString: 
-    m_CreateAssetUtility:
-      m_EndAction: {fileID: 0}
-      m_InstanceID: 0
-      m_Path: 
-      m_Icon: {fileID: 0}
-      m_ResourceFile: 
-  m_ListAreaState:
-<<<<<<< HEAD
-    m_SelectedInstanceIDs: d8efffff
-    m_LastClickedInstanceID: -4136
-    m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: c6230000c0b7000008ce0000ba760000c482000064720000
-=======
-    m_SelectedInstanceIDs: 
-    m_LastClickedInstanceID: 0
-    m_HadKeyboardFocusLastEvent: 0
-    m_ExpandedInstanceIDs: c6230000c0b7000008ce0000ba760000c4820000
->>>>>>> origin/manato
-    m_RenameOverlay:
-      m_UserAcceptedRename: 0
-      m_Name: Plugins
-      m_OriginalName: Plugins
-      m_EditFieldRect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      m_UserData: 31142
-      m_IsWaitingForDelay: 0
-      m_IsRenaming: 0
-      m_OriginalEventType: 0
-      m_IsRenamingFilename: 1
-      m_ClientGUIView: {fileID: 10}
-    m_CreateAssetUtility:
-      m_EndAction: {fileID: 0}
-      m_InstanceID: 0
-      m_Path: 
-      m_Icon: {fileID: 0}
-      m_ResourceFile: 
-    m_NewAssetIndexInList: -1
-    m_ScrollPosition: {x: 0, y: 0}
-    m_GridSize: 71
-  m_SkipHiddenPackages: 0
-  m_DirectoriesAreaWidth: 150.6
---- !u!114 &16
-<<<<<<< HEAD
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
->>>>>>> origin/manato
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2492,72 +1054,15 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 100}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> main
     m_Text: Console
     m_Image: {fileID: -4327648978806127646, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 676
-    width: 1516
-    height: 315
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/JION!!!!
-    m_Text: "\u30B3\u30F3\u30BD\u30FC\u30EB"
-=======
-    m_Text: Console
->>>>>>> Goto
-=======
-    m_Text: Console
->>>>>>> Cshow
-=======
-    m_Text: Console
->>>>>>> origin/manato
-    m_Image: {fileID: -4950941429401207979, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-  m_Pos:
-    serializedVersion: 2
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    x: 7.2000003
-    y: 503.2
-    width: 1149.4
-    height: 271.4
-<<<<<<< HEAD
-=======
-    x: 0
-    y: 73.6
-    width: 587
-    height: 328.6
->>>>>>> Goto
-=======
-    x: 0
-    y: 500.80002
-    width: 1161.4
-    height: 274.59998
->>>>>>> Cshow
-=======
->>>>>>> main
->>>>>>> origin/JION!!!!
->>>>>>> main
-=======
-    x: 1536
-    y: 627
-    width: 1450
-    height: 364
->>>>>>> origin/manato
+    x: 1737
+    y: 590
+    width: 1169
+    height: 275
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2568,67 +1073,3 @@ MonoBehaviour:
     m_LastAppliedPresetName: Default
     m_SaveData: []
     m_OverlaysVisible: 1
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
---- !u!114 &18
-=======
-<<<<<<< HEAD
-=======
-=======
->>>>>>> origin/manato
---- !u!114 &17
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12019, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
-  m_TitleContent:
-    m_Text: Inspector
-    m_Image: {fileID: -2667387946076563598, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-  m_Pos:
-    serializedVersion: 2
-    x: 2987
-    y: 73
-    width: 468
-    height: 918
-  m_SerializedDataModeController:
-    m_DataMode: 0
-    m_PreferredDataMode: 0
-    m_SupportedDataModes: 
-    isAutomatic: 1
-  m_ViewDataDictionary: {fileID: 0}
-  m_OverlayCanvas:
-    m_LastAppliedPresetName: Default
-    m_SaveData: []
-    m_OverlaysVisible: 1
-  m_ObjectsLockedBeforeSerialization:
-  - {fileID: 9000000, guid: a6b3a924e3fef4d4cb00a7a89a05a479, type: 3}
-  m_InstanceIDsLockedBeforeSerialization: 
-  m_PreviewResizer:
-    m_CachedPref: 160
-    m_ControlHash: -371814159
-    m_PrefName: Preview_InspectorPreview
-  m_LastInspectedObjectInstanceID: -1
-  m_LastVerticalScrollValue: 0
-  m_GlobalObjectId: 
-  m_InspectorMode: 0
-  m_LockTracker:
-    m_IsLocked: 1
-  m_PreviewWindow: {fileID: 0}
-<<<<<<< HEAD
->>>>>>> main
->>>>>>> main
-=======
->>>>>>> origin/manato
->>>>>>> main

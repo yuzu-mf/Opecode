@@ -329,6 +329,17 @@ MonoBehaviour:
   HandToIgnoreCollisions: 2
   _disableAllHandCollisions: 0
   _disableCollisionOnChildren: 0
+--- !u!114 &438482530 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 868972955163169462, guid: d690b6558d048224382b444a3ad01591, type: 3}
+  m_PrefabInstance: {fileID: 8333543750148296151}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 158dcd8c5fbd2704383b1b98536133a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &476975698
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -530,9 +541,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   provider: {fileID: 476975699}
+  handManager: {fileID: 438482530}
   rotateSpeed: 50
-  edgeSizeX: 30
-  edgeSizeY: 20
 --- !u!1 &825593268 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4093764048520202499, guid: 0eaa1c595a36d664191a8389130cdb6e, type: 3}
@@ -7502,6 +7512,10 @@ PrefabInstance:
     - target: {fileID: 4932786845681303499, guid: 9c5004391c805bb45b21c7eaa5151b1f, type: 3}
       propertyPath: m_Name
       value: CreateObjectManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932786845681303499, guid: 9c5004391c805bb45b21c7eaa5151b1f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7888789793962828687, guid: 9c5004391c805bb45b21c7eaa5151b1f, type: 3}
       propertyPath: m_LocalPosition.x

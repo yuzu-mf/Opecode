@@ -6,30 +6,26 @@ using Leap;
 public class LeapCamera : MonoBehaviour
 {
     public LeapServiceProvider provider;
+    public HandManager handManager;
 
     public float rotateSpeed = 50f;
-    public float edgeSizeX = 10f;
-    public float edgeSizeY = 10f;
-
 
     void Update()
     {
         if (provider == null || provider.CurrentFrame == null) return;
 
-        var hands = provider.CurrentFrame.Hands;
-        foreach (var hand in hands)
-        {
-            Vector3 handScreenPos = Camera.main.WorldToScreenPoint(hand.Pinky.TipPosition);
 
             bool isMoving = false;
 
-            if (handScreenPos.x <= edgeSizeX)
+            if (handManager.IsIndexExtended && !handManager.IsMiddleExtended && !handManager.IsPinkyExtended && !handManager.IsRingExtended && !handManager.IsThumbExtended)
             {
-                transform.Rotate(Vector3.up, -rotateSpeed * Time.deltaTime, Space.World);
+            //親指
+            transform.Rotate(Vector3.up, -rotateSpeed * Time.deltaTime, Space.World);
                 isMoving = true;
             }
-            else if (handScreenPos.x >= Screen.width - edgeSizeX)
+            else if (!handManager.IsIndexExtended && !handManager.IsMiddleExtended && !handManager.IsPinkyExtended && !handManager.IsRingExtended && handManager.IsThumbExtended)
             {
+            //人差し指
                 transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime, Space.World);
                 isMoving = true;
             }
@@ -42,16 +38,16 @@ public class LeapCamera : MonoBehaviour
 
                 float minX = -20f; 
                 float maxX = 40f; 
-
-                if (handScreenPos.y <= edgeSizeY && currentRotation.x < maxX)
+            //人差し指＆中指
+                if (handManager.IsIndexExtended && handManager.IsMiddleExtended && !handManager.IsPinkyExtended && !handManager.IsRingExtended && !handManager.IsThumbExtended && currentRotation.x < maxX)
                 {
                     transform.Rotate(Vector3.right, rotateSpeed * Time.deltaTime, Space.Self);
                 }
-                else if (handScreenPos.y >= Screen.height - edgeSizeY && currentRotation.x > minX)
+                //人差し指＆中指＆親指
+                else if (handManager.IsIndexExtended && handManager.IsMiddleExtended && !handManager.IsPinkyExtended && !handManager.IsRingExtended && handManager.IsThumbExtended && currentRotation.x > minX)
                 {
                     transform.Rotate(Vector3.right, -rotateSpeed * Time.deltaTime, Space.Self);
                 }
             }
-        }
     }
 }
