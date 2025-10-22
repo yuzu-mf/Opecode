@@ -11,7 +11,6 @@ public class LeapCamera : MonoBehaviour
     public float edgeSizeX = 10f;
     public float edgeSizeY = 10f;
 
-   
 
     void Update()
     {
