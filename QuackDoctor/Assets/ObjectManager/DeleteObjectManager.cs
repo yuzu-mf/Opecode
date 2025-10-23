@@ -14,5 +14,13 @@ public class DeleteObjectManager : MonoBehaviour
         {
             Destroy(collision.gameObject);
         }
+        if (collision.gameObject.CompareTag("anesthesia"))
+        {
+            Destroy(collision.gameObject);
+        }
+        if (collision.gameObject.CompareTag("NewOrgan"))
+        {
+            Destroy(collision.gameObject);
+        }
     }
 }

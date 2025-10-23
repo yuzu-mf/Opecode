@@ -12,11 +12,6 @@ public class SurgeryTool : MonoBehaviour
     private float time = 0.0f;
     private void Update()
     {
-        // シーン遷移処理（ローカルだけでOK）
-        if (isSceneChange)
-        {
-            SceneManager.LoadScene("ResultScene");
-        }
     }
     private void OnTriggerEnter(Collider other)
     {
@@ -35,7 +30,8 @@ public class SurgeryTool : MonoBehaviour
             {
                 organRenderer.material.color = Color.green; // 緑にする
 
-                isSceneChange = true;
+                RefereeManager.isWinner = true;
+                SceneManager.LoadScene("ResultScene");
             }
 
             Debug.Log("臓器に注射成功 → 緑色に変化 & クリア！");

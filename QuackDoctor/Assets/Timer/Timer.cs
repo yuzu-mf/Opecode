@@ -21,7 +21,8 @@ public class Timer : MonoBehaviour
             timer -= Time.deltaTime;
             if(timer < 0.0f)
             {
-                timer = 0;
+                RefereeManager.isWinner = false;
+                SceneManager.LoadScene("ResultScene");
             }
         }
     }

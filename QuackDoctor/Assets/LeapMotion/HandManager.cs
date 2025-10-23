@@ -46,6 +46,8 @@ public class HandManager : MonoBehaviour
         Frame frame = provider.CurrentFrame;
         foreach (Leap.Hand hand in frame.Hands)
         {
+            if (!hand.IsLeft)
+                continue;
             foreach (Finger finger in hand.fingers)
             {
                 //w‚ªL‚Ñ‚Ä‚¢‚é‚Æ‚«

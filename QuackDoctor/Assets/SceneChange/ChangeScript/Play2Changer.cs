@@ -8,7 +8,7 @@ public class Play2Changer : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+        RefereeManager.ResetResult();
     }
 
     // Update is called once per frame

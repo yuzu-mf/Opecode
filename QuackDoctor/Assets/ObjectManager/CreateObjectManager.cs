@@ -4,13 +4,16 @@ using UnityEngine;
 
 public class CreateObjectManager : MonoBehaviour
 {
-    public GameObject prefab; 
-    public float minDistance = 0.7f; 
+    public GameObject prefab;
+    public float minDistance = 0.7f;
 
     private List<GameObject> spawnedObjects = new List<GameObject>();
 
     void Update()
     {
+        // nullになったオブジェクトをリストから除外
+        spawnedObjects.RemoveAll(obj => obj == null);
+
         if (spawnedObjects.Count == 0)
         {
             SpawnNewObject();
@@ -19,17 +22,21 @@ public class CreateObjectManager : MonoBehaviour
 
         GameObject lastObject = spawnedObjects[spawnedObjects.Count - 1];
 
-        float distance = Vector3.Distance(transform.position, lastObject.transform.position);
-
-        if (distance >= minDistance)
+        // lastObjectがまだ存在しているかチェック
+        if (prefab != null && lastObject != null)
         {
-            SpawnNewObject();
+            float distance = Vector3.Distance(transform.position, lastObject.transform.position);
+
+            if (distance >= minDistance)
+            {
+                SpawnNewObject();
+            }
         }
     }
 
     void SpawnNewObject()
     {
-        GameObject obj = Instantiate(prefab, transform.position,transform.rotation);
+        GameObject obj = Instantiate(prefab, transform.position, transform.rotation);
         spawnedObjects.Add(obj);
     }
 }
