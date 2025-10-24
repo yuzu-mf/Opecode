@@ -1,3 +1,4 @@
+using Leap;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -12,23 +13,24 @@ public class mocopiStopMotion : MonoBehaviour
     {
         if (other.gameObject.CompareTag("anesthesia") && gameObject.CompareTag("patient"))
         {
-            // 一度mocopiSimpleRecieverを非アクティブにして、自分を破棄
+            // 一度mocopiSimpleRecieverとGrabHelperを非アクティブにして、自分を破棄
             mocopiSimpleReciever.SetActive(false);
-            Destroy(other.gameObject);
             Debug.Log("a");
-
+            other.gameObject.GetComponent<Collider>().enabled = false;
+            
             // 数秒後に再アクティブ化処理を呼ぶ
-            StartCoroutine(ReactivateTarget());
+            StartCoroutine(ReactivateTarget(other.gameObject));
         }
     }
 
-    private IEnumerator ReactivateTarget()
+    private IEnumerator ReactivateTarget(GameObject target)
     {
         yield return new WaitForSeconds(reactivateDelay);
 
         if (mocopiSimpleReciever != null)
         {
             mocopiSimpleReciever.SetActive(true);
+            Destroy(target.gameObject);
         }
     }
 }
