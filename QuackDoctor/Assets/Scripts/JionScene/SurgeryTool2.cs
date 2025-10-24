@@ -56,6 +56,19 @@ public class SurgeryTool2 : NetworkBehaviour
             }
             Debug.Log("臓器に注射成功 → 緑色に変化 & クリア！");
         }
+
+        // 注射器が患者に刺さったと仮定するタグチェック
+        if (CompareTag("syringe") && other.CompareTag("patient"))
+        {
+            // プレイヤーのカメラオブジェクトを探す
+            AnesthesiaEffectController aec = FindObjectOfType<AnesthesiaEffectController>();
+            if (aec != null)
+            {
+                // エフェクト発動！
+                aec.TriggerAnesthesiaEffect();
+                Debug.Log("麻酔が注入されました。エフェクト発動！");
+            }
+        }
     }
 
     // 掴んだ瞬間に呼ばれる想定
