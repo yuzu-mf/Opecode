@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 772.8
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Scene
   m_RootView: {fileID: 5}
   m_MinSize: {x: 875, y: 371}
   m_MaxSize: {x: 10000, y: 10000}
@@ -196,7 +196,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 27
+  controlID: 130
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -266,8 +266,8 @@ MonoBehaviour:
     y: 0
     width: 566.4
     height: 364
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 221}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 16}
   m_Panes:
   - {fileID: 16}
@@ -319,8 +319,8 @@ MonoBehaviour:
     y: 0
     width: 418.40002
     height: 722.8
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 71}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 19}
   m_Panes:
   - {fileID: 19}
@@ -461,9 +461,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: defaffff
-      m_LastClickedID: -1314
-      m_ExpandedIDs: 1cfbffff
+      m_SelectedIDs: 
+      m_LastClickedID: 0
+      m_ExpandedIDs: cefaffff
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -830,9 +830,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: -2.29376, y: 1.8836544, z: 6.0147567}
+    m_Target: {x: 2.0765123, y: -8.251874, z: -7.511959}
     speed: 2
-    m_Value: {x: -2.29376, y: 1.8836544, z: 6.0147567}
+    m_Value: {x: 2.0765123, y: -8.251874, z: -7.511959}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -878,9 +878,9 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.03261104, y: 0.14994514, z: 0.004945289, w: -0.9881391}
+    m_Target: {x: 0.056496985, y: 0.867151, z: -0.4843761, w: 0.101126775}
     speed: 2
-    m_Value: {x: 0.032611195, y: 0.14994587, z: 0.0049453126, w: -0.98814386}
+    m_Value: {x: 0.05577065, y: 0.86730623, z: -0.4844628, w: 0.09982645}
   m_Size:
     m_Target: 5.9750137
     speed: 2
@@ -954,7 +954,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Item/ObjectinCollider
+    - Assets/Scripts/NewGameState
     m_Globs: []
     m_OriginalText: 
     m_ImportLogFlags: 0
@@ -962,16 +962,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Item/ObjectinCollider
+  - Assets/Scripts/NewGameState
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Users\it232113\Desktop\UnityProject\Opecode\QuackDoctor
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 127}
-    m_SelectedIDs: 62890000
-    m_LastClickedID: 35170
-    m_ExpandedIDs: 00000000b8820000b0840000c0840000
+    scrollPos: {x: 0, y: 162.20001}
+    m_SelectedIDs: a0890000
+    m_LastClickedID: 35232
+    m_ExpandedIDs: 00000000048300000c8500001c850000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -999,7 +999,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 00000000b8820000
+    m_ExpandedIDs: 0000000004830000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
