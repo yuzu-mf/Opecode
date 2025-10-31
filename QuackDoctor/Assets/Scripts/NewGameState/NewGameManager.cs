@@ -51,9 +51,9 @@ public class NewGameManager : MonoBehaviour
                 break;
 
             case Step.Bone:
-                if (IsTagNear("houtai", boneHealPoint.position, 0.2f))
+                if (IsTagNear("houtai", boneHealPoint.position, 0.3f))
                 {
-                    CompleteStep();
+                    CompleteStep(boneHealPoint.position);
                     Debug.Log("臓器移植ステップへ");
 
                     spawnedOrgan = Instantiate(organPrefab, organHealPoint.position, Quaternion.identity);
@@ -63,9 +63,9 @@ public class NewGameManager : MonoBehaviour
                 break;
 
             case Step.Organ:
-                if (IsTagNear("NewOrgan", organHealPoint.position, 0.2f))
+                if (IsTagNear("NewOrgan", organHealPoint.position, 0.3f))
                 {
-                    CompleteStep();
+                    CompleteStep(organHealPoint.position);
                     Debug.Log("注射治療ステップへ");
 
                     currentWoundParticle = Instantiate(woundParticlePrefab, syringeHealPoint.position, Quaternion.identity);
@@ -75,10 +75,11 @@ public class NewGameManager : MonoBehaviour
                 break;
 
             case Step.Syringe:
-                if (IsTagNear("syringe", syringeHealPoint.position, 0.2f))
+                if (IsTagNear("syringe", syringeHealPoint.position, 0.3f))
                 {
-                    CompleteStep();
+                    CompleteStep(syringeHealPoint.position);
                     Debug.Log("治療完了！Resultシーンへ");
+                    RefereeManager.isWinner = true;
                     SceneManager.LoadScene("ResultScene");
                     currentStep = Step.Complete;
                 }
@@ -100,7 +101,7 @@ public class NewGameManager : MonoBehaviour
         return false;
     }
 
-    private void CompleteStep()
+    private void CompleteStep(Vector3 targetPos)
     {
         if (currentWoundParticle != null)
         {
@@ -108,6 +109,6 @@ public class NewGameManager : MonoBehaviour
         }
 
         // 治療パーティクルをその場で一度再生
-        Instantiate(healParticlePrefab, transform.position, Quaternion.identity);
+        Instantiate(healParticlePrefab, targetPos, Quaternion.identity);
     }
 }
