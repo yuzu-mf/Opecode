@@ -1,21 +1,27 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+#pragma warning disable IDE0051
 
 public class NewGameManager : MonoBehaviour
 {
-    [Header("治療箇所")]
-    public Transform boneHealPoint;
-    public Transform organHealPoint;
-    public Transform syringeHealPoint;
-    public Transform patientCenter;
+    [Header("治療箇所（座標）")]
+    [SerializeField] Transform boneHealPoint;
+    [SerializeField] Transform organHealPoint;
+    [SerializeField] Transform syringeHealPoint;
+    [SerializeField] Transform patientCenter;
 
-    [Header("プレハブ")]
-    public GameObject healParticlePrefab;
-    public GameObject woundParticlePrefab;
-    public GameObject organPrefab;
+    [Header("プレハブ - パーティクル")]
+    [SerializeField] GameObject healParticlePrefab;
+    [SerializeField] GameObject woundParticlePrefab;
+    [SerializeField] GameObject houtaiParticlePrefab;
 
+    [Header("プレハブ - 移植用臓器")]
+    [SerializeField] GameObject organPrefab;
+
+#pragma warning disable IDE0052
     private GameObject currentWoundParticle;
     private GameObject spawnedOrgan;
+#pragma warning restore IDE0052
 
     private enum Step
     {
@@ -27,18 +33,18 @@ public class NewGameManager : MonoBehaviour
         Complete
     }
 
-    private Step currentStep = Step.Start;
+    private Step currentStep = Step.Mes;
 
-    void Update()
+    private void Update()
     {
         switch (currentStep)
         {
             case Step.Start:
-                if (Input.GetKeyDown(KeyCode.Space))
-                {
-                    Debug.Log("メスステップへ");
-                    currentStep = Step.Mes;
-                }
+                //if (Input.GetKeyDown(KeyCode.Space))
+                //{
+                //    Debug.Log("メスステップへ");
+                //    currentStep = Step.Mes;
+                //}
                 break;
 
             case Step.Mes:
@@ -53,7 +59,7 @@ public class NewGameManager : MonoBehaviour
             case Step.Bone:
                 if (IsTagNear("houtai", boneHealPoint.position, 0.3f))
                 {
-                    CompleteStep(boneHealPoint.position);
+                    CompleteStepKossetu(boneHealPoint.position);
                     Debug.Log("臓器移植ステップへ");
 
                     spawnedOrgan = Instantiate(organPrefab, organHealPoint.position, Quaternion.identity);
@@ -110,5 +116,16 @@ public class NewGameManager : MonoBehaviour
 
         // 治療パーティクルをその場で一度再生
         Instantiate(healParticlePrefab, targetPos, Quaternion.identity);
+    }
+
+    private void CompleteStepKossetu(Vector3 targetPos)
+    {
+        if (currentWoundParticle != null)
+        {
+            Destroy(currentWoundParticle);
+        }
+
+        // 治療パーティクルをその場で一度再生
+        Instantiate(houtaiParticlePrefab, targetPos, Quaternion.identity);
     }
 }
