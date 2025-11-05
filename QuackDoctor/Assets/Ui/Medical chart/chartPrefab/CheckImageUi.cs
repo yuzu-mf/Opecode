@@ -42,18 +42,18 @@ public class CheckImageUi : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Z))
-        {
-            FractureCheck();
-        }
-        if (Input.GetKeyDown(KeyCode.X))
-        {
-            TransplantCheck();
-        }
-        if (Input.GetKeyDown(KeyCode.C))
-        {
-            InjectionCheck();
-        }
+        //if(Input.GetKeyDown(KeyCode.Z))
+        //{
+        //    FractureCheck();
+        //}
+        //if (Input.GetKeyDown(KeyCode.X))
+        //{
+        //    TransplantCheck();
+        //}
+        //if (Input.GetKeyDown(KeyCode.C))
+        //{
+        //    InjectionCheck();
+        //}
 
         if (isFractureFilling)
         {
