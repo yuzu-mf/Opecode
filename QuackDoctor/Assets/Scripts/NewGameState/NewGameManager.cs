@@ -65,6 +65,12 @@ public class NewGameManager : MonoBehaviour
                     Debug.Log("骨折治療ステップへ");
                     currentWoundParticle = Instantiate(woundParticlePrefab, boneHealPoint.position, Quaternion.identity);
                     currentStep = Step.Bone;
+                    // StomachCheck呼び出し
+                    if (checkImageUi != null)
+                    {
+                        checkImageUi.StomachCheck();
+                        Debug.Log("StomachCheck() 呼び出し完了");
+                    }
                 }
                 break;
 
