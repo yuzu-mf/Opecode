@@ -413,6 +413,7 @@ Transform:
   - {fileID: 669551827}
   - {fileID: 720943520}
   - {fileID: 613452168}
+  - {fileID: 1941156559}
   - {fileID: 5590810}
   - {fileID: 1009883849}
   - {fileID: 1635252368}
@@ -1520,8 +1521,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1941156559}
+  m_Children: []
   m_Father: {fileID: 194510299}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!224 &647283768 stripped
@@ -9730,7 +9730,7 @@ MonoBehaviour:
   woundParticlePrefab: {fileID: 5571963186690823113, guid: 5939aad16bcfc124fa85b12bcfdf716c, type: 3}
   houtaiParticlePrefab: {fileID: 8799165934371154834, guid: 47c50533f1adbf74fba2e18c93b85c66, type: 3}
   organPrefab: {fileID: 7890179304394020035, guid: 6f5672fc67745944483dd1905f3f9374, type: 3}
-  checkImageUi: {fileID: 0}
+  checkImageUi: {fileID: 3168414419485523473}
 --- !u!4 &1877544415
 Transform:
   m_ObjectHideFlags: 0
@@ -10147,7 +10147,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 613452168}
+    m_TransformParent: {fileID: 194510299}
     m_Modifications:
     - target: {fileID: 304929716561930422, guid: 2ddb97acd7c329f4684cef46d090f6f5, type: 3}
       propertyPath: m_Name
@@ -10250,6 +10250,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2ddb97acd7c329f4684cef46d090f6f5, type: 3}
+--- !u!114 &3168414419485523473 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5949774896955885652, guid: 2ddb97acd7c329f4684cef46d090f6f5, type: 3}
+  m_PrefabInstance: {fileID: 3168414419485523472}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcaa4c1b3ce65e640aa5bbb65df3010a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!20 &4121793510295780831
 Camera:
   m_ObjectHideFlags: 0
