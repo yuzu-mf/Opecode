@@ -18,6 +18,9 @@ public class NewGameManager : MonoBehaviour
     [Header("プレハブ - 移植用臓器")]
     [SerializeField] GameObject organPrefab;
 
+    [Header("スクリプト - UIチェック参照")]
+    [SerializeField] private CheckImageUi checkImageUi;
+
 #pragma warning disable IDE0052
     private GameObject currentWoundParticle;
     private GameObject spawnedOrgan;
@@ -35,24 +38,39 @@ public class NewGameManager : MonoBehaviour
 
     private Step currentStep = Step.Mes;
 
+    private void Awake()
+    {
+        // Inspectorで設定されていない場合、自動で検索
+        if (checkImageUi == null)
+        {
+            checkImageUi = FindObjectOfType<CheckImageUi>();
+            if (checkImageUi == null)
+            {
+                Debug.LogError("CheckImageUi がシーン内に見つかりません！");
+            }
+            else
+            {
+                Debug.Log("CheckImageUi を自動検出しました: " + checkImageUi.name);
+            }
+        }
+    }
+
     private void Update()
     {
         switch (currentStep)
         {
-            case Step.Start:
-                //if (Input.GetKeyDown(KeyCode.Space))
-                //{
-                //    Debug.Log("メスステップへ");
-                //    currentStep = Step.Mes;
-                //}
-                break;
-
             case Step.Mes:
                 if (IsTagNear("mes", patientCenter.position, 0.7f))
                 {
                     Debug.Log("骨折治療ステップへ");
                     currentWoundParticle = Instantiate(woundParticlePrefab, boneHealPoint.position, Quaternion.identity);
                     currentStep = Step.Bone;
+                    // StomachCheck呼び出し
+                    if (checkImageUi != null)
+                    {
+                        checkImageUi.StomachCheck();
+                        Debug.Log("StomachCheck() 呼び出し完了");
+                    }
                 }
                 break;
 
@@ -64,6 +82,14 @@ public class NewGameManager : MonoBehaviour
 
                     spawnedOrgan = Instantiate(organPrefab, organHealPoint.position, Quaternion.identity);
                     currentWoundParticle = Instantiate(woundParticlePrefab, organHealPoint.position, Quaternion.identity);
+
+                    // fractureCheck呼び出し
+                    if (checkImageUi != null)
+                    {
+                        checkImageUi.FractureCheck();
+                        Debug.Log("FractureCheck() 呼び出し完了");
+                    }
+
                     currentStep = Step.Organ;
                 }
                 break;
@@ -76,6 +102,12 @@ public class NewGameManager : MonoBehaviour
 
                     currentWoundParticle = Instantiate(woundParticlePrefab, syringeHealPoint.position, Quaternion.identity);
 
+                    if (checkImageUi != null)
+                    {
+                        checkImageUi.TransplantCheck();
+                        Debug.Log("TransplantCheck() 呼び出し完了");
+                    }
+
                     currentStep = Step.Syringe;
                 }
                 break;
@@ -85,13 +117,19 @@ public class NewGameManager : MonoBehaviour
                 {
                     CompleteStep(syringeHealPoint.position);
                     Debug.Log("治療完了！Resultシーンへ");
+
+                    if (checkImageUi != null)
+                    {
+                        checkImageUi.InjectionCheck();
+                        Debug.Log("InjectionCheck() 呼び出し完了");
+                    }
+
                     RefereeManager.isWinner = true;
+
                     SceneManager.LoadScene("ResultScene");
+
                     currentStep = Step.Complete;
                 }
-                break;
-
-            case Step.Complete:
                 break;
         }
     }
@@ -113,8 +151,6 @@ public class NewGameManager : MonoBehaviour
         {
             Destroy(currentWoundParticle);
         }
-
-        // 治療パーティクルをその場で一度再生
         Instantiate(healParticlePrefab, targetPos, Quaternion.identity);
     }
 
@@ -124,8 +160,6 @@ public class NewGameManager : MonoBehaviour
         {
             Destroy(currentWoundParticle);
         }
-
-        // 治療パーティクルをその場で一度再生
         Instantiate(houtaiParticlePrefab, targetPos, Quaternion.identity);
     }
 }
