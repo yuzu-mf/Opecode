@@ -10,15 +10,29 @@ public class SurgeryTool : MonoBehaviour
     private bool isSceneChange = false;
 
     private float time = 0.0f;
+    private GameObject mesObject;
+
+    private void Start()
+    {
+        // 事前に参照しておく
+        mesObject = GameObject.FindWithTag("mes");
+    }
     private void Update()
     {
     }
     private void OnTriggerEnter(Collider other)
     {
         // --- メスで皮膚を消す ---
-        if (CompareTag("mes") && other.CompareTag("skin"))
+        if (mesObject!=null && other.CompareTag("skin"))
         {
             Destroy(other.gameObject);
+            mesObject.SetActive(false);
+            // 非表示にする
+            time += Time.deltaTime; // 3秒経過したら
+            if (time >= 3f)
+            {
+                mesObject.SetActive(true);
+            }
             Debug.Log("皮膚を切開しました！");
         }
 
