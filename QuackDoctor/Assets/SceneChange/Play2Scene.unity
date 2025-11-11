@@ -1224,7 +1224,9 @@ MonoBehaviour:
   mocopiSimpleReciever: {fileID: 0}
   reactivateDelay: 3
   leftArmRoot: {fileID: 0}
+  leftForeArmRoot: {fileID: 0}
   rightArmRoot: {fileID: 0}
+  rightForeArmRoot: {fileID: 0}
 --- !u!4 &498423024 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 991624794913068053, guid: 6e39877fd2b7ed64c8af91543d61c65c, type: 3}
@@ -1585,7 +1587,9 @@ MonoBehaviour:
   mocopiSimpleReciever: {fileID: 0}
   reactivateDelay: 3
   leftArmRoot: {fileID: 0}
+  leftForeArmRoot: {fileID: 0}
   rightArmRoot: {fileID: 0}
+  rightForeArmRoot: {fileID: 0}
 --- !u!4 &595396969
 Transform:
   m_ObjectHideFlags: 0
@@ -14031,8 +14035,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mocopiSimpleReciever: {fileID: 498966686}
   reactivateDelay: 8
-  leftArmCollider: {fileID: 7012556063633802815}
-  rightArmCollider: {fileID: 7012556063633802867}
+  leftArmCollider: {fileID: 7012556063633802811}
+  rightArmCollider: {fileID: 7012556063633802879}
 --- !u!4 &7012556063633802806
 Transform:
   m_ObjectHideFlags: 0

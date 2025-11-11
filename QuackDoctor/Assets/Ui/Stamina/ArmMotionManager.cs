@@ -7,9 +7,10 @@ public class ArmMotionManager : MonoBehaviour
     [SerializeField] private float reactivateDelay = 3f; // 数秒後に復活
 
     [Header("腕のCollider（当たり判定）")]
-    [SerializeField] private GameObject leftArmRoot;   // 左腕のルートオブジェクト（子含むCollider対象）
+    [SerializeField] private GameObject leftArmRoot;
+    [SerializeField] private GameObject leftForeArmRoot;   // 左腕のルートオブジェクト（子含むCollider対象）
     [SerializeField] private GameObject rightArmRoot;  // 右腕のルートオブジェクト（子含むCollider対象）
-
+    [SerializeField] private GameObject rightForeArmRoot;
     private void OnCollisionEnter(Collision other)
     {
         if (other.gameObject.CompareTag("anesthesia") && gameObject.CompareTag("patient"))
@@ -58,6 +59,19 @@ public class ArmMotionManager : MonoBehaviour
         if (rightArmRoot != null)
         {
             var colliders = rightArmRoot.GetComponentsInChildren<Collider>(true);
+            foreach (var c in colliders)
+                c.enabled = enabled;
+        }
+        if (leftForeArmRoot != null)
+        {
+            var colliders = leftForeArmRoot.GetComponentsInChildren<Collider>(true);
+            foreach (var c in colliders)
+                c.enabled = enabled;
+        }
+
+        if (rightForeArmRoot != null)
+        {
+            var colliders = rightForeArmRoot.GetComponentsInChildren<Collider>(true);
             foreach (var c in colliders)
                 c.enabled = enabled;
         }
