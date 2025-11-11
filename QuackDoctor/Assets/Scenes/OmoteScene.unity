@@ -268,7 +268,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 900413a227975bb4aa495876ac3d529b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  prefab: {fileID: 3242116379970559493, guid: 51b383836ba10b64fbd315c16b60c89b, type: 3}
+  prefab: {fileID: 845114098234631860, guid: e2a03c02d9e2dfa488c3c267103cdab0, type: 3}
   minDistance: 0.7
 --- !u!4 &123823579
 Transform:
@@ -278,13 +278,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 123823577}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -0.909, y: 5.595, z: -3.298}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!1 &161873520
 GameObject:
   m_ObjectHideFlags: 0
@@ -6891,9 +6891,29 @@ PrefabInstance:
       propertyPath: m_Name
       value: Syringe Color
       objectReference: {fileID: 0}
+    - target: {fileID: 6298037948491781552, guid: 2b49c33e081f3be4d991823173b38ded, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6298037948491781552, guid: 2b49c33e081f3be4d991823173b38ded, type: 3}
+      propertyPath: m_TagString
+      value: syringe
+      objectReference: {fileID: 0}
+    - target: {fileID: 7325196537734864831, guid: 2b49c33e081f3be4d991823173b38ded, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.019129645
+      objectReference: {fileID: 0}
+    - target: {fileID: 7325196537734864831, guid: 2b49c33e081f3be4d991823173b38ded, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.019129645
+      objectReference: {fileID: 0}
+    - target: {fileID: 7325196537734864831, guid: 2b49c33e081f3be4d991823173b38ded, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.019129645
+      objectReference: {fileID: 0}
     - target: {fileID: 7325196537734864831, guid: 2b49c33e081f3be4d991823173b38ded, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.751
+      value: -0.799
       objectReference: {fileID: 0}
     - target: {fileID: 7325196537734864831, guid: 2b49c33e081f3be4d991823173b38ded, type: 3}
       propertyPath: m_LocalPosition.y
