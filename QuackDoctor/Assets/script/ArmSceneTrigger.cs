@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class ArmSceneTrigger : MonoBehaviour
 {
-    private bool isActive = true;
+    private bool isActive = false;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -17,6 +17,10 @@ public class ArmSceneTrigger : MonoBehaviour
     public bool GetIsActive()
     {
         return isActive;
+    }
+    public void  SetIsActive(bool isAct)
+    {
+        isActive = isAct;
     }
 }
 
