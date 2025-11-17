@@ -1,13 +1,14 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
 
 public class StartTimer : MonoBehaviour
 {
-    private float time = 4.0f;
+    private float time = 3.1f;
     public Image leapThree;
     public Image leapTwo;
     public Image leapOne;
@@ -17,6 +18,8 @@ public class StartTimer : MonoBehaviour
     public Image mocopiTwo;
     public Image mocopiOne;
     public Image mocopiStart;
+
+    private bool starttimer=false;
 
     // Start is called before the first frame update
     void Start()
@@ -72,6 +75,11 @@ public class StartTimer : MonoBehaviour
         {
             leapStart.gameObject.SetActive(false);
             mocopiStart.gameObject.SetActive(false);
+            starttimer = true;
         }
     }
+    public bool SetStartTime()
+    {
+        return starttimer;
+    } 
 }
