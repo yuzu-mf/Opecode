@@ -26,6 +26,8 @@ public class NewGameManager : MonoBehaviour
     private GameObject spawnedOrgan;
 #pragma warning restore IDE0052
 
+    public StartTimer starttimer;
+
     private enum Step
     {
         Start,
@@ -57,80 +59,83 @@ public class NewGameManager : MonoBehaviour
 
     private void Update()
     {
-        switch (currentStep)
+        if (starttimer.SetStartTime() == true)
         {
-            case Step.Mes:
-                if (IsTagNear("mes", patientCenter.position, 0.7f))
-                {
-                    Debug.Log("骨折治療ステップへ");
-                    currentWoundParticle = Instantiate(woundParticlePrefab, boneHealPoint.position, Quaternion.identity);
-                    currentStep = Step.Bone;
-                    // StomachCheck呼び出し
-                    if (checkImageUi != null)
+            switch (currentStep)
+            {
+                case Step.Mes:
+                    if (IsTagNear("mes", patientCenter.position, 0.7f))
                     {
-                        checkImageUi.StomachCheck();
-                        Debug.Log("StomachCheck() 呼び出し完了");
+                        Debug.Log("骨折治療ステップへ");
+                        currentWoundParticle = Instantiate(woundParticlePrefab, boneHealPoint.position, Quaternion.identity);
+                        currentStep = Step.Bone;
+                        // StomachCheck呼び出し
+                        if (checkImageUi != null)
+                        {
+                            checkImageUi.StomachCheck();
+                            Debug.Log("StomachCheck() 呼び出し完了");
+                        }
                     }
-                }
-                break;
+                    break;
 
-            case Step.Bone:
-                if (IsTagNear("houtai", boneHealPoint.position, 0.3f))
-                {
-                    CompleteStepKossetu(boneHealPoint.position);
-                    Debug.Log("臓器移植ステップへ");
-
-                    spawnedOrgan = Instantiate(organPrefab, organHealPoint.position, Quaternion.identity);
-                    currentWoundParticle = Instantiate(woundParticlePrefab, organHealPoint.position, Quaternion.identity);
-
-                    // fractureCheck呼び出し
-                    if (checkImageUi != null)
+                case Step.Bone:
+                    if (IsTagNear("houtai", boneHealPoint.position, 0.3f))
                     {
-                        checkImageUi.FractureCheck();
-                        Debug.Log("FractureCheck() 呼び出し完了");
+                        CompleteStepKossetu(boneHealPoint.position);
+                        Debug.Log("臓器移植ステップへ");
+
+                        spawnedOrgan = Instantiate(organPrefab, organHealPoint.position, Quaternion.identity);
+                        currentWoundParticle = Instantiate(woundParticlePrefab, organHealPoint.position, Quaternion.identity);
+
+                        // fractureCheck呼び出し
+                        if (checkImageUi != null)
+                        {
+                            checkImageUi.FractureCheck();
+                            Debug.Log("FractureCheck() 呼び出し完了");
+                        }
+
+                        currentStep = Step.Organ;
                     }
+                    break;
 
-                    currentStep = Step.Organ;
-                }
-                break;
-
-            case Step.Organ:
-                if (IsTagNear("NewOrgan", organHealPoint.position, 0.3f))
-                {
-                    CompleteStep(organHealPoint.position);
-                    Debug.Log("注射治療ステップへ");
-
-                    currentWoundParticle = Instantiate(woundParticlePrefab, syringeHealPoint.position, Quaternion.identity);
-
-                    if (checkImageUi != null)
+                case Step.Organ:
+                    if (IsTagNear("NewOrgan", organHealPoint.position, 0.3f))
                     {
-                        checkImageUi.TransplantCheck();
-                        Debug.Log("TransplantCheck() 呼び出し完了");
+                        CompleteStep(organHealPoint.position);
+                        Debug.Log("注射治療ステップへ");
+
+                        currentWoundParticle = Instantiate(woundParticlePrefab, syringeHealPoint.position, Quaternion.identity);
+
+                        if (checkImageUi != null)
+                        {
+                            checkImageUi.TransplantCheck();
+                            Debug.Log("TransplantCheck() 呼び出し完了");
+                        }
+
+                        currentStep = Step.Syringe;
                     }
+                    break;
 
-                    currentStep = Step.Syringe;
-                }
-                break;
-
-            case Step.Syringe:
-                if (IsTagNear("syringe", syringeHealPoint.position, 0.3f))
-                {
-                    CompleteStep(syringeHealPoint.position);
-                    Debug.Log("治療完了！Resultシーンへ");
-
-                    if (checkImageUi != null)
+                case Step.Syringe:
+                    if (IsTagNear("syringe", syringeHealPoint.position, 0.3f))
                     {
-                        checkImageUi.InjectionCheck();
-                        Debug.Log("InjectionCheck() 呼び出し完了");
+                        CompleteStep(syringeHealPoint.position);
+                        Debug.Log("治療完了！Resultシーンへ");
+
+                        if (checkImageUi != null)
+                        {
+                            checkImageUi.InjectionCheck();
+                            Debug.Log("InjectionCheck() 呼び出し完了");
+                        }
+
+                        RefereeManager.isWinner = true;
+
+                        SceneManager.LoadScene("ResultScene");
+
+                        currentStep = Step.Complete;
                     }
-
-                    RefereeManager.isWinner = true;
-
-                    SceneManager.LoadScene("ResultScene");
-
-                    currentStep = Step.Complete;
-                }
-                break;
+                    break;
+            }
         }
     }
 

@@ -14,6 +14,7 @@ public class TitleChanger : MonoBehaviour
         {
             SceneManager.LoadScene("Play2Scene");
             Debug.Log("ƒV[ƒ“‚ğ‘JˆÚ‚µ‚Ü‚·");
+            armscene.SetIsActive(false);
         }
     }
     public void OnPush()
