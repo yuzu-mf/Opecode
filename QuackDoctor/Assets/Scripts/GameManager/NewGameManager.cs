@@ -18,6 +18,9 @@ public class NewGameManager : MonoBehaviour
     [Header("プレハブ - 移植用臓器")]
     [SerializeField] GameObject organPrefab;
 
+    [Header("プレハブ - 皮膚")]
+    [SerializeField] GameObject skinObject;
+
     [Header("スクリプト - UIチェック参照")]
     [SerializeField] private CheckImageUi checkImageUi;
 
@@ -64,11 +67,13 @@ public class NewGameManager : MonoBehaviour
             switch (currentStep)
             {
                 case Step.Mes:
-                    if (IsTagNear("mes", patientCenter.position, 0.7f))
+                    if (AreTagsIntersecting("mes", "skin", 0.4f))
                     {
                         Debug.Log("骨折治療ステップへ");
                         currentWoundParticle = Instantiate(woundParticlePrefab, boneHealPoint.position, Quaternion.identity);
                         currentStep = Step.Bone;
+                        //Destroy(skinObject);
+
                         // StomachCheck呼び出し
                         if (checkImageUi != null)
                         {
@@ -166,5 +171,21 @@ public class NewGameManager : MonoBehaviour
             Destroy(currentWoundParticle);
         }
         Instantiate(houtaiParticlePrefab, targetPos, Quaternion.identity);
+    }
+
+    private bool AreTagsIntersecting(string tagA, string tagB, float range)
+    {
+        GameObject[] objsA = GameObject.FindGameObjectsWithTag(tagA);
+        GameObject[] objsB = GameObject.FindGameObjectsWithTag(tagB);
+
+        foreach (var a in objsA)
+        {
+            foreach (var b in objsB)
+            {
+                if (Vector3.Distance(a.transform.position, b.transform.position) <= range)
+                    return true;
+            }
+        }
+        return false;
     }
 }

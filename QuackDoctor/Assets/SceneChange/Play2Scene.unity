@@ -1856,6 +1856,11 @@ Transform:
   - {fileID: 1000636177}
   m_Father: {fileID: 1517785918}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &637743303 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8886727786767593984, guid: 79a85cf9d813f6b44b952a4faefce639, type: 3}
+  m_PrefabInstance: {fileID: 953893284}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &647283768 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6882146209227705446, guid: 2bad89f2f8255cb4e89cb8ae4e730ff4, type: 3}
@@ -3977,7 +3982,7 @@ Transform:
   m_GameObject: {fileID: 1027241574}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0.77, y: 2.41, z: -0.16}
+  m_LocalPosition: {x: 0.77, y: 2.41, z: -0.3}
   m_LocalScale: {x: 0.10000001, y: 5.0394, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10156,6 +10161,60 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2217212579362088184, guid: 21ca9a82cb87b0b489e6fc416c774412, type: 3}
   m_PrefabInstance: {fileID: 1173303731}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1587912892
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1587912894}
+  - component: {fileID: 1587912893}
+  m_Layer: 0
+  m_Name: GameManagerRemake
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1587912893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587912892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53619c9ee955ad440964f2fa6212d71c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  boneHealPoint: {fileID: 441130418}
+  organHealPoint: {fileID: 930955064}
+  syringeHealPoint: {fileID: 688158740}
+  patientCenter: {fileID: 1492816912}
+  healParticlePrefab: {fileID: 269236634998706495, guid: 31485dc76cd10ab4bae23dea4e5d6700, type: 3}
+  woundParticlePrefab: {fileID: 5571963186690823113, guid: 5939aad16bcfc124fa85b12bcfdf716c, type: 3}
+  houtaiParticlePrefab: {fileID: 8799165934371154834, guid: 47c50533f1adbf74fba2e18c93b85c66, type: 3}
+  skinPrefab: {fileID: 637743303}
+  checkImageUi: {fileID: 3168414419485523473}
+  startTimer: {fileID: 1437293077}
+--- !u!4 &1587912894
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587912892}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1617155514
 GameObject:
   m_ObjectHideFlags: 0
@@ -10839,60 +10898,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1133026229}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1877544413
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1877544415}
-  - component: {fileID: 1877544414}
-  m_Layer: 0
-  m_Name: NewGameManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1877544414
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1877544413}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 01c8bcca5272c464babb9b8a91bf6f07, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  boneHealPoint: {fileID: 441130418}
-  organHealPoint: {fileID: 930955064}
-  syringeHealPoint: {fileID: 688158740}
-  patientCenter: {fileID: 1492816912}
-  healParticlePrefab: {fileID: 269236634998706495, guid: 31485dc76cd10ab4bae23dea4e5d6700, type: 3}
-  woundParticlePrefab: {fileID: 5571963186690823113, guid: 5939aad16bcfc124fa85b12bcfdf716c, type: 3}
-  houtaiParticlePrefab: {fileID: 8799165934371154834, guid: 47c50533f1adbf74fba2e18c93b85c66, type: 3}
-  organPrefab: {fileID: 7890179304394020035, guid: 6f5672fc67745944483dd1905f3f9374, type: 3}
-  checkImageUi: {fileID: 3168414419485523473}
-  starttimer: {fileID: 0}
---- !u!4 &1877544415
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1877544413}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.0367402, y: 1.0428363, z: -1.7002851}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1882116431
 GameObject:
@@ -19198,6 +19203,6 @@ SceneRoots:
   - {fileID: 235540936}
   - {fileID: 1133026229}
   - {fileID: 194510299}
-  - {fileID: 1877544415}
+  - {fileID: 1587912894}
   - {fileID: 1137769451}
   - {fileID: 7012556063633803120}

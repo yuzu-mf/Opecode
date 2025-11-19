@@ -23,18 +23,18 @@ public class SurgeryTool : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         // --- メスで皮膚を消す ---
-        if (mesObject!=null && other.CompareTag("skin"))
-        {
-            Destroy(other.gameObject);
-            mesObject.SetActive(false);
-            // 非表示にする
-            time += Time.deltaTime; // 3秒経過したら
-            if (time >= 3f)
-            {
-                mesObject.SetActive(true);
-            }
-            Debug.Log("皮膚を切開しました！");
-        }
+        //if (mesObject!=null && other.CompareTag("skin"))
+        //{
+        //    Destroy(other.gameObject);
+        //    mesObject.SetActive(false);
+        //    // 非表示にする
+        //    time += Time.deltaTime; // 3秒経過したら
+        //    if (time >= 3f)
+        //    {
+        //        mesObject.SetActive(true);
+        //    }
+        //    Debug.Log("皮膚を切開しました！");
+        //}
 
         // --- 注射器で臓器の色を変える ---
         if (CompareTag("syringe") && other.CompareTag("organ"))
