@@ -233,6 +233,63 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5355056105605193103, guid: 8a541763f59fe2f4bbc7fce132f37679, type: 3}
   m_PrefabInstance: {fileID: 7410853099681979544}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &118454684
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.8099456
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.474
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.8401606
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
+      propertyPath: m_Name
+      value: patient_body_organ_off
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6a1a2178a05ee3242ad579e265548aae, type: 3}
 --- !u!1 &123823577
 GameObject:
   m_ObjectHideFlags: 0
@@ -649,63 +706,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5418113507324437768, guid: ca2b9fa92683ce2459f2ca7962959979, type: 3}
   m_PrefabInstance: {fileID: 1763861769572832665}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &421280900
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 2.1177847
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 6.23
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.5938754
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
-      propertyPath: m_Name
-      value: patient_body
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 40cf55ff271b3b44bbebab7989c5e5cc, type: 3}
 --- !u!114 &438482530 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 868972955163169462, guid: d690b6558d048224382b444a3ad01591, type: 3}
@@ -6805,7 +6805,7 @@ Transform:
   m_GameObject: {fileID: 1977664907}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.94, y: 5.431, z: -3.402}
+  m_LocalPosition: {x: -0.94, y: 5.431, z: -3.3439}
   m_LocalScale: {x: 0.1487234, y: 0.1487234, z: 0.1487234}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10818,4 +10818,4 @@ SceneRoots:
   - {fileID: 1132768705}
   - {fileID: 949801785}
   - {fileID: 1977664912}
-  - {fileID: 421280900}
+  - {fileID: 118454684}
