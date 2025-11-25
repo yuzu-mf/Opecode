@@ -7,7 +7,7 @@ public class TitleChanger : MonoBehaviour
 {
     public ArmSceneTrigger armscene;
     private bool isPush = false;
-
+    private bool isEndPush = false;
     private void Update()
     {
         if (armscene.GetIsActive() == true && isPush == true)
@@ -16,9 +16,20 @@ public class TitleChanger : MonoBehaviour
             Debug.Log("ƒV[ƒ“‚ğ‘JˆÚ‚µ‚Ü‚·");
             armscene.SetIsActive(false);
         }
+
+        if(isEndPush==true)
+        {
+            Application.Quit();
+        }
+
     }
     public void OnPush()
     {
         isPush = true;
+    }
+    
+    public void EndPush()
+    {
+        isEndPush = true;
     }
 }
