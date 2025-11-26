@@ -7,13 +7,9 @@ public class TitleChanger : MonoBehaviour
 {
     public ArmSceneTrigger armscene;
     private bool isPush = false;
-<<<<<<< HEAD
-
-=======
     private bool isEndPush = false;
     private float openDoor=3.1f;
     public Animation anim;
->>>>>>> origin/manato
     private void Update()
     {
         if (armscene.GetIsActive() == true && isPush == true)
@@ -27,9 +23,17 @@ public class TitleChanger : MonoBehaviour
                 armscene.SetIsActive(false);
             }
         }
+        if (isEndPush == true)
+        {
+            Application.Quit();
+        }
     }
     public void OnPush()
     {
         isPush = true;
+    }
+    public void OnPushEnd()
+    {
+        isEndPush = true;
     }
 }
