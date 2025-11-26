@@ -7,14 +7,25 @@ public class TitleChanger : MonoBehaviour
 {
     public ArmSceneTrigger armscene;
     private bool isPush = false;
+<<<<<<< HEAD
 
+=======
+    private bool isEndPush = false;
+    private float openDoor=3.1f;
+    public Animation anim;
+>>>>>>> origin/manato
     private void Update()
     {
         if (armscene.GetIsActive() == true && isPush == true)
         {
-            SceneManager.LoadScene("Play2Scene");
-            Debug.Log("シーンを遷移します");
-            armscene.SetIsActive(false);
+            openDoor -= Time.deltaTime;
+            anim.Play("Door");
+            if (openDoor<0)
+            {
+                SceneManager.LoadScene("Play2Scene");
+                Debug.Log("シーンを遷移します");
+                armscene.SetIsActive(false);
+            }
         }
     }
     public void OnPush()

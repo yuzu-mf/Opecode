@@ -8,7 +8,7 @@ using UnityEngine.UI;
 
 public class StartTimer : MonoBehaviour
 {
-    private float time = 3.1f;
+    private float time = 4.0f;
     public Image leapThree;
     public Image leapTwo;
     public Image leapOne;
