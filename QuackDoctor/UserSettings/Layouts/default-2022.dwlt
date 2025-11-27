@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 989
   m_ShowMode: 4
-  m_Title: Project
+  m_Title: Inspector
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -118,7 +118,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 1
-  controlID: 152
+  controlID: 101
 --- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -143,7 +143,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 153
+  controlID: 102
 --- !u!114 &7
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -168,7 +168,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 100
+  controlID: 19
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -193,7 +193,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 63
+  controlID: 20
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -341,7 +341,7 @@ MonoBehaviour:
     m_CachedPref: 160
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
-  m_LastInspectedObjectInstanceID: -1
+  m_LastInspectedObjectInstanceID: 141990
   m_LastVerticalScrollValue: 0
   m_GlobalObjectId: 
   m_InspectorMode: 0
@@ -385,41 +385,20 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 
-      m_LastClickedID: 0
-<<<<<<< HEAD
-      m_ExpandedIDs: 0cf5fffff6faffff68820000
-=======
-<<<<<<< HEAD
-      m_ExpandedIDs: d8ebffff44f7ffff68f8ffffa8f8ffffe8f8ffff30f9fffff6faffff
-=======
-      m_ExpandedIDs: 6850fdff4a63fdff7e65fdff382c0200422c0200462c02005c2c0200742c02000a2d02001c2d02001e2d0200
->>>>>>> Cshow
-=======
-      scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 86e6ffff
-      m_LastClickedID: -6522
-      m_ExpandedIDs: d6f1ffff98780000
->>>>>>> origin/JION!!!!
-=======
-      scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 
-      m_LastClickedID: 0
-      m_ExpandedIDs: ecf4fffff6faffff
->>>>>>> origin/manato
->>>>>>> main
->>>>>>> origin/hayaaaaaaaaa
+      m_SelectedIDs: 022a0200
+      m_LastClickedID: 141826
+      m_ExpandedIDs: 9426fdff862bfdff4c61fdffc26afdfff26cfdff30260200
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: "\u30EC\u30D0\u30FC\u4E0A"
-        m_OriginalName: "\u30EC\u30D0\u30FC\u4E0A"
+        m_Name: Start Button
+        m_OriginalName: Start Button
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
           y: 0
           width: 0
           height: 0
-        m_UserData: -3862
+        m_UserData: 141972
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
         m_OriginalEventType: 0
@@ -788,39 +767,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-<<<<<<< HEAD
-    m_Target: {x: 0.3283118, y: 5.1501603, z: -4.898315}
+    m_Target: {x: -0.4239243, y: 1.0751431, z: -9.452119}
     speed: 2
-    m_Value: {x: 0.3283118, y: 5.1501603, z: -4.898315}
-=======
-<<<<<<< HEAD
-    m_Target: {x: -11016.0625, y: 5.4212885, z: -4320.189}
-    speed: 2
-    m_Value: {x: -11016.0625, y: 5.4212885, z: -4320.189}
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_Target: {x: 14.148986, y: -5.68984, z: 7.0254908}
-    speed: 2
-    m_Value: {x: 14.148986, y: -5.68984, z: 7.0254908}
-=======
-    m_Target: {x: 2.2666056, y: -2.0908144, z: -16.656096}
-    speed: 2
-    m_Value: {x: 2.2666056, y: -2.0908144, z: -16.656096}
->>>>>>> Cshow
-=======
-    m_Target: {x: -0.15219007, y: 0.33592656, z: -0.10399446}
-    speed: 2
-    m_Value: {x: -0.15219007, y: 0.33592656, z: -0.10399446}
->>>>>>> origin/JION!!!!
-=======
-    m_Target: {x: 0.015821211, y: 5.5944386, z: -2.4278407}
-    speed: 2
-    m_Value: {x: 0.015821211, y: 5.5944386, z: -2.4278407}
->>>>>>> origin/manato
->>>>>>> main
->>>>>>> origin/hayaaaaaaaaa
+    m_Value: {x: -0.4239243, y: 1.0751431, z: -9.452119}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -866,52 +815,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-<<<<<<< HEAD
-    m_Target: {x: -0.018264482, y: -0.9817168, z: 0.13065395, w: -0.13723771}
-=======
-<<<<<<< HEAD
-    m_Target: {x: 0.054870345, y: 0.28643462, z: -0.016433945, w: 0.956389}
+    m_Target: {x: -0.10051463, y: 0.049508493, z: -0.0050082877, w: -0.99369085}
     speed: 2
-    m_Value: {x: 0.054845482, y: 0.2878681, z: -0.016516188, w: 0.9559557}
+    m_Value: {x: -0.10052199, y: 0.04801788, z: -0.0048575085, w: -0.9937636}
   m_Size:
-    m_Target: 45.29026
+    m_Target: 0.5230968
     speed: 2
-    m_Value: 45.29026
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    m_Target: {x: -0.1728586, y: -0.44593716, z: 0.08822174, w: -0.87376875}
->>>>>>> origin/hayaaaaaaaaa
-    speed: 2
-    m_Value: {x: -0.018264426, y: -0.9817138, z: 0.13065355, w: -0.13723728}
-  m_Size:
-    m_Target: 1.4066787
-    speed: 2
-<<<<<<< HEAD
-    m_Value: 1.4066787
-=======
-    m_Value: 10
-=======
-    m_Target: {x: -0.3455138, y: 0.010413427, z: -0.0038347424, w: -0.93834627}
-    speed: 2
-    m_Value: {x: -0.3455144, y: 0.010413445, z: -0.0038347489, w: -0.9383479}
-  m_Size:
-    m_Target: 0.29963464
-    speed: 2
-    m_Value: 0.29963464
->>>>>>> origin/JION!!!!
-=======
-    m_Target: {x: 0.27264845, y: -0.032885924, z: 0.009327608, w: 0.9615107}
-    speed: 2
-    m_Value: {x: 0.2740749, y: -0.034313366, z: 0.009788012, w: 0.9610463}
-  m_Size:
-    m_Target: 0.87306714
-    speed: 2
-    m_Value: 0.87306714
->>>>>>> origin/manato
->>>>>>> main
->>>>>>> origin/hayaaaaaaaaa
+    m_Value: 0.5230968
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1003,7 +913,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 0
+    m_EnableMouseInput: 1
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -1079,27 +989,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-<<<<<<< HEAD
-    - Assets
-=======
-<<<<<<< HEAD
-    - Assets/Item/Object
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    - Assets/Scripts/GameManager
-=======
-    - Assets
->>>>>>> Cshow
-=======
-    - Assets/Scripts/JionScene
->>>>>>> origin/JION!!!!
-=======
-    - Assets/Ui/Effect
->>>>>>> origin/manato
->>>>>>> main
->>>>>>> origin/hayaaaaaaaaa
+    - Assets/Title
     m_Globs: []
     m_OriginalText: 
     m_ImportLogFlags: 0
@@ -1107,73 +997,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-  - Assets/Item/Object
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  - Assets/Scripts/GameManager
-=======
-  - Assets/Ui/Effect
->>>>>>> origin/manato
->>>>>>> main
-  m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\it232113\Desktop\UnityProject\Opecode\QuackDoctor
-  m_LockTracker:
-    m_IsLocked: 0
-  m_FolderTreeState:
-<<<<<<< HEAD
-    scrollPos: {x: 0, y: 120}
-    m_SelectedIDs: 7c770000
-    m_LastClickedID: 30588
-    m_ExpandedIDs: 0000000068750000447700004877000000ca9a3b
-=======
-<<<<<<< HEAD
-    scrollPos: {x: 0, y: 74.20001}
-    m_SelectedIDs: 26440000
-    m_LastClickedID: 17446
-    m_ExpandedIDs: 00000000da40000076410000
-=======
->>>>>>> origin/hayaaaaaaaaa
-  - Assets
+  - Assets/Title
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Users\it232063\Documents\Opecode\QuackDoctor
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 79}
-<<<<<<< HEAD
-    m_SelectedIDs: de7e0000
-    m_LastClickedID: 32478
-    m_ExpandedIDs: 00000000de7e0000f0800000108100001a81000000ca9a3b
-=======
-    m_SelectedIDs: da400000
-    m_LastClickedID: 16602
-    m_ExpandedIDs: 00000000da4000001a42000000ca9a3bffffff7f
->>>>>>> Cshow
-=======
-  - Assets/Scripts/JionScene
-  m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\it232232\Documents\GitHub\Opecode\QuackDoctor
-  m_LockTracker:
-    m_IsLocked: 0
-  m_FolderTreeState:
-    scrollPos: {x: 0, y: 238}
-    m_SelectedIDs: de820000
-    m_LastClickedID: 33502
-    m_ExpandedIDs: 00000000c07e0000c4800000d4800000e480000000ca9a3b
->>>>>>> origin/JION!!!!
-=======
-    scrollPos: {x: 0, y: 252}
-    m_SelectedIDs: 78870000
-    m_LastClickedID: 34680
-    m_ExpandedIDs: 00000000fa7e00003a81000000ca9a3b
->>>>>>> origin/manato
->>>>>>> main
->>>>>>> origin/hayaaaaaaaaa
+    scrollPos: {x: 0, y: 324}
+    m_SelectedIDs: c4060000
+    m_LastClickedID: 1732
+    m_ExpandedIDs: 0000000018060000580700009c07000000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1201,23 +1034,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-<<<<<<< HEAD
-    m_ExpandedIDs: 00000000de7e0000
-=======
-<<<<<<< HEAD
-    m_ExpandedIDs: 0000000068750000
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
     m_ExpandedIDs: 
-=======
-    m_ExpandedIDs: 00000000c07e0000
->>>>>>> origin/JION!!!!
-=======
-    m_ExpandedIDs: 00000000fa7e0000
->>>>>>> origin/manato
->>>>>>> main
->>>>>>> origin/hayaaaaaaaaa
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1244,17 +1061,8 @@ MonoBehaviour:
   m_ListAreaState:
     m_SelectedInstanceIDs: 
     m_LastClickedInstanceID: 0
-<<<<<<< HEAD
-    m_HadKeyboardFocusLastEvent: 0
-    m_ExpandedInstanceIDs: c6230000582d0200d22e020058380000ee7e000010810000f27500008c87000096820000e4750000
-=======
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: c62300006c4d020000000000
-<<<<<<< HEAD
-=======
->>>>>>> origin/manato
->>>>>>> main
->>>>>>> origin/hayaaaaaaaaa
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
