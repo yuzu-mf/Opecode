@@ -1115,6 +1115,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   armscene: {fileID: 1418603535}
   anim: {fileID: 5397626661574272762}
+  cam: {fileID: 963194229}
+  start: {fileID: 2657286139638380676}
+  end: {fileID: 2007280570}
 --- !u!1 &963194225
 GameObject:
   m_ObjectHideFlags: 0
@@ -1219,10 +1222,11 @@ Animation:
   m_GameObject: {fileID: 963194225}
   m_Enabled: 1
   serializedVersion: 3
-  m_Animation: {fileID: 7400000, guid: 66c8637b5dcfbdc4ebd2cba546837912, type: 2}
-  m_Animations: []
+  m_Animation: {fileID: 0}
+  m_Animations:
+  - {fileID: 7400000, guid: 66c8637b5dcfbdc4ebd2cba546837912, type: 2}
   m_WrapMode: 0
-  m_PlayAutomatically: 1
+  m_PlayAutomatically: 0
   m_AnimatePhysics: 0
   m_CullingType: 0
 --- !u!114 &966880967 stripped
@@ -1255,6 +1259,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   armscene: {fileID: 1418603535}
   anim: {fileID: 5397626661574272762}
+  cam: {fileID: 963194229}
+  start: {fileID: 2657286139638380676}
+  end: {fileID: 2007280570}
 --- !u!1 &975274217 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9006366244579930936, guid: 7b19a8a9796b6cb448e36dcb6f1721a1, type: 3}
@@ -4722,6 +4729,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   armscene: {fileID: 1418603535}
   anim: {fileID: 5397626661574272762}
+  cam: {fileID: 963194229}
+  start: {fileID: 2657286139638380676}
+  end: {fileID: 2007280570}
 --- !u!4 &1221854004
 Transform:
   m_ObjectHideFlags: 0
@@ -5703,7 +5713,7 @@ GameObject:
   - component: {fileID: 2007280571}
   - component: {fileID: 2007280570}
   m_Layer: 11
-  m_Name: NextIcon
+  m_Name: End
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6282,7 +6292,7 @@ GameObject:
   - component: {fileID: 837307040922736052}
   - component: {fileID: 2657286139638380676}
   m_Layer: 11
-  m_Name: NextIcon
+  m_Name: Start
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
