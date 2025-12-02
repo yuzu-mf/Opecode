@@ -11,6 +11,10 @@ public class TestaaaaaaaScript : MonoBehaviour
     }
     private void OnTriggerStay(Collider other)
     {
+        if (other.gameObject.CompareTag("patient"))
+        {
+            isTouch = false;
+        }
         if (other.gameObject.CompareTag("houtai")&&isTouch==true)
         {
             Debug.Log("’u‚«Š·‚¦Š®—¹");
