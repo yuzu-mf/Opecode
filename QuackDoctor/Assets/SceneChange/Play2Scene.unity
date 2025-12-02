@@ -3543,7 +3543,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 85f09c63b1899d145b9a4c1681670a86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  fixedWorldPosition: {x: 5, y: 5, z: 5}
+  fixedWorldPosition: {x: 1, y: 1, z: -2.1}
 --- !u!114 &842655513
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13411,6 +13411,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8288299965925335515}
+  - component: {fileID: 8288299965925335517}
+  - component: {fileID: 8288299965925335516}
   m_Layer: 0
   m_Name: QuickRigCharacter4_Hips
   m_TagString: Untagged
@@ -22353,6 +22355,36 @@ Transform:
   - {fileID: 702888903}
   m_Father: {fileID: 3347667022576465629}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8288299965925335516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4040672221064411912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d90a1097c8e9b08429f76838305e98cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  postVolume: {fileID: 1137769450}
+  effectDuration: 8
+--- !u!114 &8288299965925335517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4040672221064411912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d9adb11d639c7d43a6d698edbf927e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mocopiSimpleReciever: {fileID: 0}
+  reactivateDelay: 3
+  leftArmCollider: {fileID: 7240180720484758817}
+  rightArmCollider: {fileID: 6610575478507063977}
 --- !u!4 &8350732984500510376
 Transform:
   m_ObjectHideFlags: 0
