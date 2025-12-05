@@ -3,8 +3,9 @@ using System.Collections;
 
 public class PositionConstraint_NoFollow : MonoBehaviour
 {
-    // --- Inspectorで設定する項目 ---
 
+
+    // --- Inspectorで設定する項目 ---
     [SerializeField] private float maxMovement = 0.5f;        // レバーが動ける最大範囲 (制限幅)
     [SerializeField] private Transform leverHandle;           // レバーの持ち手となるTransform (自分自身を設定)
     [SerializeField] private float returnSpeed = 5f;          // 中心に戻る速さ 
