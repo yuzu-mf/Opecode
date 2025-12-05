@@ -78,7 +78,13 @@ public class GameManagerRemake : MonoBehaviour
                 break;
 
             case Step.Organ:
-                if (IsTagNear("NewOrgan", organHealPoint.position, 0.3f))
+                bool isNewOrganIn = IsTagNear("NewOrgan", organHealPoint.position, 0.3f);
+                bool isOldOrganGone = !IsTagStillNear("organ", organHealPoint.position, 0.3f);
+
+                // 条件：
+                // NewOrgan が範囲内に入っている
+                // Organ が範囲外に出ている
+                if (isNewOrganIn && isOldOrganGone)
                 {
                     CompleteStep(organHealPoint.position, healParticlePrefab);
                     NextStep(Step.Syringe, syringeHealPoint.position);
@@ -151,5 +157,17 @@ public class GameManagerRemake : MonoBehaviour
             }
         }
         return false;
+    }
+
+    // Organ が範囲内に残っているか確認（false = 出た）
+    private bool IsTagStillNear(string tag, Vector3 target, float range)
+    {
+        GameObject[] objs = GameObject.FindGameObjectsWithTag(tag);
+        foreach (var o in objs)
+        {
+            if (Vector3.Distance(o.transform.position, target) <= range)
+                return true;    // まだ範囲内にある
+        }
+        return false;           // すべて範囲外に出た
     }
 }
