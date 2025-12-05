@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class TestButton : MonoBehaviour
 {
+    public LeapInternal
     // Start is called before the first frame update
     void Start()
     {
