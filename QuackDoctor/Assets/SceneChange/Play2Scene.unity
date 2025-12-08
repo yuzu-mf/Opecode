@@ -12517,7 +12517,19 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7910735199092092855, guid: 07963ba8f2e77274b992a91e9ee48f04, type: 3}
+      propertyPath: AvatarSettings.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7910735199092092855, guid: 07963ba8f2e77274b992a91e9ee48f04, type: 3}
+      propertyPath: AvatarSettings.Array.data[1].Port
+      value: 10813
+      objectReference: {fileID: 0}
+    - target: {fileID: 7910735199092092855, guid: 07963ba8f2e77274b992a91e9ee48f04, type: 3}
       propertyPath: AvatarSettings.Array.data[0].MocopiAvatar
+      value: 
+      objectReference: {fileID: 842655513}
+    - target: {fileID: 7910735199092092855, guid: 07963ba8f2e77274b992a91e9ee48f04, type: 3}
+      propertyPath: AvatarSettings.Array.data[1].MocopiAvatar
       value: 
       objectReference: {fileID: 5628293505634576443}
     - target: {fileID: 8033497228414072640, guid: 07963ba8f2e77274b992a91e9ee48f04, type: 3}
@@ -22349,6 +22361,7 @@ GameObject:
   - component: {fileID: 6882989590117528200}
   - component: {fileID: 4423770776989483148}
   - component: {fileID: 389268712643178538}
+  - component: {fileID: 7890179304425793023}
   m_Layer: 0
   m_Name: Organ
   m_TagString: organ
@@ -22356,6 +22369,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &7890179304425793023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7890179304425793022}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afa37f9c3bd2ead4c8e5a800e774c2a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  centerPoint: {fileID: 543450652767815424}
 --- !u!1 &7966698710270612909
 GameObject:
   m_ObjectHideFlags: 0
