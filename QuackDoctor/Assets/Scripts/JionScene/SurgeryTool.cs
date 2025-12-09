@@ -7,15 +7,15 @@ public class SurgeryTool : MonoBehaviour
 {
     public TextMeshProUGUI clearText; // UI参照（Inspectorで割り当て）
 
-    private bool isSceneChange = false;
+    //private bool isSceneChange = false;
 
-    private float time = 0.0f;
-    private GameObject mesObject;
+    //private float time = 0.0f;
+    //private GameObject mesObject;
 
     private void Start()
     {
         // 事前に参照しておく
-        mesObject = GameObject.FindWithTag("mes");
+        //mesObject = GameObject.FindWithTag("mes");
     }
     private void Update()
     {
