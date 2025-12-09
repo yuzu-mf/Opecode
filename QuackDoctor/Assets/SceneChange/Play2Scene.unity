@@ -14414,6 +14414,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6957206588445199878}
   - component: {fileID: 7240180720484758817}
+  - component: {fileID: 7240180720484758818}
   m_Layer: 0
   m_Name: QuickRigCharacter4_LeftHand
   m_TagString: Untagged
@@ -14442,6 +14443,19 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.06
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &7240180720484758818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7240180720484758816}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cb619b8cbb7c124381b2d6241626f2e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  flingForce: 100
 --- !u!4 &7260557381884533906
 Transform:
   m_ObjectHideFlags: 0
