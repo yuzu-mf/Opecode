@@ -5,7 +5,7 @@ using UnityEngine;
 
 public class CameraTest : MonoBehaviour
 {
-    public LimitDetector detector;
+    public CameraButton cButton;
     public LeapServiceProvider provider;
     public HandManager handManager;
 
@@ -18,13 +18,13 @@ public class CameraTest : MonoBehaviour
 
         bool isMoving = false;
 
-        if (detector.isHittingLeftLimit == true)
+        if (cButton.OnLeft() == true)
         {
             //親指
             transform.Rotate(Vector3.up, -rotateSpeed * Time.deltaTime, Space.World);
             isMoving = true;
         }
-        else if (detector.isHittingRightLimit == true)
+        else if (cButton.OnRight() == true)
         {
             //人差し指
             transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime, Space.World);
@@ -40,12 +40,12 @@ public class CameraTest : MonoBehaviour
             float minX = -20f;
             float maxX = 40f;
             //下
-            if (detector.isHittingBackLimit == true && currentRotation.x < maxX)
+            if (cButton.OnDown() == true && currentRotation.x < maxX)
             {
                 transform.Rotate(Vector3.right, rotateSpeed * Time.deltaTime, Space.Self);
             }
             //上
-            else if (detector.isHittingForwardLimit== true && currentRotation.x > minX)
+            else if (cButton.OnUp()== true && currentRotation.x > minX)
             {
                 transform.Rotate(Vector3.right, -rotateSpeed * Time.deltaTime, Space.Self);
             }
