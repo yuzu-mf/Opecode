@@ -1,24 +1,27 @@
 using UnityEngine;
 using System.Collections;
 
-// ★ クラス名を AnesthesiaButton に変更！
 public class AnesthesiaButton : MonoBehaviour
 {
     // --- Inspectorで設定する項目 ---
 
     [Header("連携対象")]
     [SerializeField] private GameObject mocopiSimpleReciever;    // 【必須】mocopiの受信ON/OFFを切り替えるオブジェクト
-    [SerializeField] private float anesthesiaDuration = 15f;    // 動きを再開するまでの時間（麻酔が効く秒数）
+
+    [Header("時間設定")]
+    [SerializeField] private float anesthesiaDuration = 15f;    // 動きを止める時間（麻酔効果時間）
+    [SerializeField] private float cooldownDuration = 15f;      // 再度ボタンを押せるようになるまでのクールタイム
 
     // --- 内部変数 ---
-    private bool isMotionStopped = false; // 現在、相手の動きが停止中かどうか
+    // ボタンのロック状態（麻酔中 + クールタイム中 = true）
+    private bool isButtonLocked = false;
 
     // --- 初期設定 ---
     void Start()
     {
         if (mocopiSimpleReciever == null)
         {
-            Debug.LogError("AnesthesiaButton: mocopiSimpleReciever の設定が不足しています！Inspectorを確認してください。");
+            Debug.LogError("AnesthesiaButton: mocopiSimpleReciever の設定が不足しています。Inspectorを確認してください。");
         }
     }
 
@@ -26,47 +29,55 @@ public class AnesthesiaButton : MonoBehaviour
 
     public void OnAnesthesiaButtonPressed()
     {
-        // 既に麻酔中の場合は、何もしない（連打防止）
-        if (isMotionStopped)
+        // ロック中の場合は、何もしない（麻酔中またはクールタイム中）
+        if (isButtonLocked)
         {
-            Debug.Log("AnesthesiaButton: 相手は既に麻酔中です。");
+            Debug.Log("AnesthesiaButton: クールタイム中です。ボタンを使えません。");
             return;
         }
 
         // 停止ロジックを実行
         StopMotion();
 
-        Debug.Log("AnesthesiaButtonを押して、相手の動きを停止。");
+        Debug.Log("AnesthesiaButtonを押しました。相手の動きを停止しました。");
     }
 
     // --- 動きの停止ロジック ---
 
     private void StopMotion()
     {
-        isMotionStopped = true;
+        // 1. ボタンをロック
+        isButtonLocked = true;
 
-        // mocopi受信停止（動きを止める核となる処理）
+        // 2. mocopi受信停止（動きを止める）
         if (mocopiSimpleReciever != null)
             mocopiSimpleReciever.SetActive(false);
 
         Debug.Log("mocopiの受信をOFFにし、動きを止めました。");
 
-        // タイマーを開始
-        StartCoroutine(ReactivateTarget());
+        // 3. タイマー（麻酔時間 + クールタイム）を開始
+        StartCoroutine(AnesthesiaAndCooldown());
     }
 
-    // --- 再開処理 (コルーチン) ---
+    // --- 麻酔とクールタイムの管理 (コルーチン) ---
 
-    private IEnumerator ReactivateTarget()
+    private IEnumerator AnesthesiaAndCooldown()
     {
-        // 設定された麻酔時間 (15秒) だけ待つ
+        // 【フェーズ1: 麻酔効果時間 (15秒)】
         yield return new WaitForSeconds(anesthesiaDuration);
 
-        // mocopi再起動（動きを再開させる核となる処理）
+        // mocopi再起動（動きを再開させる）
         if (mocopiSimpleReciever != null)
             mocopiSimpleReciever.SetActive(true);
 
-        isMotionStopped = false; // フラグをリセット
-        Debug.Log("15秒経過。mocopiの動きを再開しました。");
+        Debug.Log("麻酔効果終了。mocopiの動きを再開しました。");
+
+        // 【フェーズ2: クールタイム (15秒)】
+        Debug.Log("クールタイム開始: 15秒間ボタンを押せません。");
+        yield return new WaitForSeconds(cooldownDuration);
+
+        // 4. ボタンのロックを解除
+        isButtonLocked = false;
+        Debug.Log("クールタイム終了。ボタンを再度使用できます。");
     }
 }
