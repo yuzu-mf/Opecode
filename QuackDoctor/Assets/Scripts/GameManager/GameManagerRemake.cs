@@ -13,7 +13,6 @@ public class GameManagerRemake : MonoBehaviour
     [SerializeField] GameObject healParticlePrefab;
     [SerializeField] GameObject woundParticlePrefab;
     [SerializeField] GameObject houtaiParticlePrefab;
-    [SerializeField] GameObject bloodSplashParticlePrefab;
 
     [Header("ƒvƒŒƒnƒu - ”ç•†")]
     [SerializeField] GameObject skinPrefab;
@@ -63,7 +62,6 @@ public class GameManagerRemake : MonoBehaviour
             case Step.Mes:
                 if (AreTagsIntersecting("mes", "skin", 0.4f))
                 {
-                    SplashStep(patientCenter.position, bloodSplashParticlePrefab);
                     NextStep(Step.Bone, boneHealPoint.position);
                     skinPrefab.SetActive(false);
                     checkImageUi?.StomachCheck();
@@ -120,12 +118,6 @@ public class GameManagerRemake : MonoBehaviour
             Destroy(currentWoundParticle);
 
         currentWoundParticle = Instantiate(woundParticlePrefab, woundPos, Quaternion.identity);
-    }
-
-    private void SplashStep(Vector3 pos, GameObject splashEffect)
-    {
-        if (bloodSplashParticlePrefab != null) Destroy(bloodSplashParticlePrefab);
-        Instantiate(splashEffect, pos, Quaternion.identity);
     }
 
     private void CompleteStep(Vector3 pos, GameObject healEffect)
