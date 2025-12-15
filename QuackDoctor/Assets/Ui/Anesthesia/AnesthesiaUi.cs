@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 using UnityEngine.UIElements;
 
@@ -14,25 +15,41 @@ public class AnesthesiaUi : MonoBehaviour
     private float coolTimer=0f;
     private bool isUp;
     private bool isCoolTime;
+    private bool isWaitForFirstSpace;
 
     // Start is called before the first frame update
     void Start()
     {
-        slider.value = 0f;
-       isUp = true;
-       isCoolTime = true;
+        slider.value = 1f;
+
+        isUp = false;    
+        isCoolTime = true;
+        isWaitForFirstSpace = true;
+
+        timer = downDuration;
     }
 
     // Update is called once per frame
     void Update()
     {
+        
+        if (isWaitForFirstSpace)
+        {
+            if (Input.GetKeyDown(KeyCode.Space))
+            {
+                isWaitForFirstSpace = false;
+                isUp = false;          
+                timer = downDuration; 
+            }
+            return;
+        }
         SetCoolTime(isCoolTime);
         if (isUp&&isCoolTime==true)
         {
             timer += Time.deltaTime;
             slider.value = Mathf.Clamp01(timer / duration);
 
-            if (slider.value >= 1f)
+            if (slider.value >= 1f && Input.GetKey(KeyCode.Space))
             {
                 isUp = false;
                 timer = downDuration;
