@@ -11,34 +11,49 @@ public class AnesthesiaUi : MonoBehaviour
     private float duration = 15f;
     private float downDuration = 3f;
     private float timer = 0f;
-    private float coolTimer=0f;
+    private float coolTimer = 0f;
     private bool isUp;
     private bool isCoolTime;
+    private bool waitForFirstSpace;
 
     // Start is called before the first frame update
     void Start()
     {
-        slider.value = 0f;
-       isUp = true;
-       isCoolTime = true;
-    }
+        slider.value = 1f;
 
-    // Update is called once per frame
-    void Update()
+        isUp = false;
+        isCoolTime = true;
+        waitForFirstSpace = true;
+
+        timer = downDuration;
+    }
+    private void Update()
     {
+        if (waitForFirstSpace)
+        {
+            if (Input.GetKeyDown(KeyCode.Space))
+            {
+                waitForFirstSpace = false;
+                isUp = false;
+                timer = downDuration;
+            }
+            return;
+        }
+
         SetCoolTime(isCoolTime);
-        if (isUp&&isCoolTime==true)
+
+        if (isUp && isCoolTime == true)
         {
             timer += Time.deltaTime;
             slider.value = Mathf.Clamp01(timer / duration);
 
-            if (slider.value >= 1f)
+            if (slider.value >= 1f&& Input.GetKeyDown(KeyCode.Space))
             {
                 isUp = false;
                 timer = downDuration;
             }
         }
-        else 
+        else
         {
             timer -= Time.deltaTime;
             slider.value = Mathf.Clamp01(timer / downDuration);
@@ -52,16 +67,14 @@ public class AnesthesiaUi : MonoBehaviour
         }
     }
     private void SetCoolTime(bool time)
-    {
-        if (!time)
-        {
-            coolTimer += Time.deltaTime;
-            if (coolTimer >= 5f)
-            {
-                isCoolTime = true;
-                coolTimer = 0f;       
-            }
-            return;
+    { 
+        if (!time) 
+        { 
+            coolTimer += Time.deltaTime; if (coolTimer >= 5f) 
+            { 
+                isCoolTime = true; coolTimer = 0f; 
+            } 
+            return; 
         }
     }
 }
