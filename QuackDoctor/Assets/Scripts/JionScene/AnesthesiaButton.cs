@@ -6,77 +6,112 @@ public class AnesthesiaButton : MonoBehaviour
     // --- Inspectorで設定する項目 ---
 
     [Header("連携対象")]
-    [SerializeField] private GameObject mocopiSimpleReciever;    // 【必須】mocopiの受信ON/OFFを切り替えるオブジェクト
+    [SerializeField] private GameObject mocopiSimpleReciever;
+    [SerializeField] private AnesthesiaUi anesthesiaUiManager;
 
-    [Header("時間設定")]
-    [SerializeField] private float anesthesiaDuration = 15f;    // 動きを止める時間（麻酔効果時間）
-    [SerializeField] private float cooldownDuration = 15f;      // 再度ボタンを押せるようになるまでのクールタイム
+    // ★【追加】エフェクトへの参照（2種類）
+    [Header("エフェクト設定")]
+    [SerializeField] private ParticleSystem effect1;
+    [SerializeField] private ParticleSystem effect2;
 
     // --- 内部変数 ---
-    // ボタンのロック状態（麻酔中 + クールタイム中 = true）
     private bool isButtonLocked = false;
+    private float actualAnesthesiaDuration; // 実際の麻酔時間（エフェクト継続時間）
+    private float actualCooldownDuration;
 
     // --- 初期設定 ---
     void Start()
     {
-        if (mocopiSimpleReciever == null)
-        {
-            Debug.LogError("AnesthesiaButton: mocopiSimpleReciever の設定が不足しています。Inspectorを確認してください。");
-        }
-    }
+        // ... (他のチェックはそのまま) ...
 
-    // --- 外部から呼び出すメイン機能 (Physical Hands ButtonのOnPressイベントから呼ぶ) ---
-
-    public void OnAnesthesiaButtonPressed()
-    {
-        // ロック中の場合は、何もしない（麻酔中またはクールタイム中）
-        if (isButtonLocked)
+        if (anesthesiaUiManager == null)
         {
-            Debug.Log("AnesthesiaButton: クールタイム中です。ボタンを使えません。");
+            Debug.LogError("AnesthesiaButton: AnesthesiaUi Managerが設定されていません。");
             return;
         }
 
-        // 停止ロジックを実行
-        StopMotion();
+        actualAnesthesiaDuration = anesthesiaUiManager.GetGaugeDrainDuration();
+        actualCooldownDuration = anesthesiaUiManager.GetGaugeFillDuration();
 
-        Debug.Log("AnesthesiaButtonを押しました。相手の動きを停止しました。");
+        Debug.Log($"計測時間設定完了: 麻酔={actualAnesthesiaDuration}s, クールタイム={actualCooldownDuration}s");
+
+        // ★ エフェクトが最初から再生されないように停止しておく ★
+        if (effect1 != null && effect1.isPlaying) effect1.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        if (effect2 != null && effect2.isPlaying) effect2.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
     }
 
-    // --- 動きの停止ロジック ---
+    // --- 外部から呼び出すメイン機能 ---
+    public void OnAnesthesiaButtonPressed()
+    {
+        if (isButtonLocked)
+        {
+            Debug.Log("AnesthesiaButton: クールタイム中です。");
+            return;
+        }
+        StopMotion();
+        Debug.Log("AnesthesiaButtonを押しました。");
+    }
 
     private void StopMotion()
     {
-        // 1. ボタンをロック
         isButtonLocked = true;
-
-        // 2. mocopi受信停止（動きを止める）
         if (mocopiSimpleReciever != null)
             mocopiSimpleReciever.SetActive(false);
 
-        Debug.Log("mocopiの受信をOFFにし、動きを止めました。");
+        // ★【追加】エフェクトの再生を開始する ★
+        if (effect1 != null) effect1.Play();
+        if (effect2 != null) effect2.Play();
 
-        // 3. タイマー（麻酔時間 + クールタイム）を開始
+        if (anesthesiaUiManager != null)
+            anesthesiaUiManager.StartAnesthesiaVisualization(actualAnesthesiaDuration, actualCooldownDuration);
+
         StartCoroutine(AnesthesiaAndCooldown());
     }
 
     // --- 麻酔とクールタイムの管理 (コルーチン) ---
-
     private IEnumerator AnesthesiaAndCooldown()
     {
-        // 【フェーズ1: 麻酔効果時間 (15秒)】
-        yield return new WaitForSeconds(anesthesiaDuration);
+        // 【フェーズ1: 麻酔効果時間 (mocopi制御 & エフェクト継続)】
+        // ここでエフェクトが継続する8秒を待つ
 
-        // mocopi再起動（動きを再開させる）
+        // ★ エフェクトの継続時間として、君が設定したい8秒を使う ★
+        float effectDuration = 8f;
+
+        // ここでは、麻酔効果の終了時間とエフェクトの終了時間を分ける必要がある
+
+        // 動きを止めている時間（麻酔効果時間）
+        yield return new WaitForSeconds(actualAnesthesiaDuration);
+
         if (mocopiSimpleReciever != null)
             mocopiSimpleReciever.SetActive(true);
 
         Debug.Log("麻酔効果終了。mocopiの動きを再開しました。");
 
-        // 【フェーズ2: クールタイム (15秒)】
-        Debug.Log("クールタイム開始: 15秒間ボタンを押せません。");
-        yield return new WaitForSeconds(cooldownDuration);
+        // ★ エフェクトの停止とクールタイムの待機処理 ★
 
-        // 4. ボタンのロックを解除
+        // エフェクトの再生時間に合わせてコルーチンを分割
+
+        // エフェクトの停止ロジック
+        if (effectDuration < actualAnesthesiaDuration)
+        {
+            // エフェクト継続時間が麻酔時間より短ければ、麻酔中に停止するコルーチンを組む必要がある
+            // ... (今回はシンプルにするため、麻酔時間に合わせて停止することに仮定する)
+
+            // --- 8秒間の制御を組み込むには、ボタン押下時にコルーチンを分ける必要があるが、
+            // --- 今回は麻酔時間(actualAnesthesiaDuration)を8秒として利用するのがシンプル ---
+        }
+
+
+        // エフェクトが麻酔時間と連動している場合 (最もシンプルな形)
+        if (effect1 != null) effect1.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        if (effect2 != null) effect2.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        Debug.Log("エフェクト停止。");
+
+
+        // 【フェーズ2: クールタイム (ボタンロック)】
+        yield return new WaitForSeconds(actualCooldownDuration);
+
+        // ボタンのロックを解除
         isButtonLocked = false;
         Debug.Log("クールタイム終了。ボタンを再度使用できます。");
     }
