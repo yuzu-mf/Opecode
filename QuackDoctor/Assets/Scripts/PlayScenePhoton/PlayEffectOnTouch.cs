@@ -1,0 +1,21 @@
+using UnityEngine;
+
+public class PlayEffectOnTouch : MonoBehaviour
+{
+    [Header("再生するエフェクト")]
+    [SerializeField] GameObject effect;
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Item"))
+        {
+            Step(transform.position, effect);
+        }
+    }
+
+    private void Step(Vector3 pos, GameObject Effect)
+    {
+        if (effect != null) Destroy(effect);
+        Instantiate(Effect, pos, Quaternion.identity);
+    }
+}
