@@ -15,7 +15,7 @@ public class PlayEffectOnTouch : MonoBehaviour
 
     private void Step(Vector3 pos, GameObject Effect)
     {
-        if (effect != null) Destroy(effect);
+        //sif (effect != null) Destroy(effect);
         Instantiate(Effect, pos, Quaternion.identity);
     }
 }

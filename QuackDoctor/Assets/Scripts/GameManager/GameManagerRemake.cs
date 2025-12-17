@@ -55,6 +55,7 @@ public class GameManagerRemake : MonoBehaviour
 
     private void Update()
     {
+        Debug.Log(skinPrefab.transform.position);
         if (!startTimer.SetStartTime()) return;
 
         switch (currentStep)
@@ -63,6 +64,7 @@ public class GameManagerRemake : MonoBehaviour
                 if (AreTagsIntersecting("mes", "skin", 0.4f))
                 {
                     NextStep(Step.Bone, boneHealPoint.position);
+                    Debug.Log("ï†êÿÇ¡ÇΩ");
                     skinPrefab.SetActive(false);
                     checkImageUi?.StomachCheck();
                 }
