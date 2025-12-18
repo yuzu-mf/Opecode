@@ -55,9 +55,6 @@ public class GameManagerRemake : MonoBehaviour
 
     private void Update()
     {
-        Debug.Log(skinPrefab.transform.position);
-        if (!startTimer.SetStartTime()) return;
-
         switch (currentStep)
         {
             case Step.Mes:

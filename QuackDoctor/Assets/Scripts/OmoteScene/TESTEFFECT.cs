@@ -10,10 +10,10 @@ public class TESTEFFECT : MonoBehaviour
     public HandManager handManager;
     private void OnTriggerEnter(Collider other)
     {
-        if(other.gameObject.CompareTag("houtai"))
-        {
-            particle.Play();
-            Debug.Log("触ってエフェクトが出てます");
-        }
+        //if(other.gameObject.CompareTag("houtai"))
+        //{
+        //    particle.Play();
+        //    Debug.Log("触ってエフェクトが出てます");
+        //}
     }
 }

@@ -7,7 +7,7 @@ public class OrganGravity : MonoBehaviour
     private Rigidbody rb;
 
 
-    private const float radius = 0.3f;
+    private const float radius = 0.5f;
 
 
     private void Awake()
