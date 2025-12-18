@@ -7,31 +7,28 @@ public class LeapObjectActive : MonoBehaviour
     public ResultLeap result;
     //•‰‚¯‚½‚Æ‚«
     [Header("”s–k")]
-    [SerializeField] private GameObject koushi;
-    [SerializeField] private GameObject floor;
-    [SerializeField] private GameObject wall;
+    [SerializeField] private GameObject lose;
+    [Header("Ÿ—˜")]
+    [SerializeField] private GameObject win;
 
     // Start is called before the first frame update
     void Start()
     {
-        koushi.SetActive(false);
-        floor.SetActive(false);
-        wall.SetActive(false);
+        lose.SetActive(false);
+        win.SetActive(false);
     }
 
     // Update is called once per frame
     void Update()
     {
-        //false•‰‚¯ trueŸ‚¿
+        //true•‰‚¯ falseŸ‚¿
         if (result == true)
         {
-            koushi.gameObject.SetActive(true);
-            floor.gameObject.SetActive(true);
-            wall.gameObject.SetActive(true);
+            lose.gameObject.SetActive(true);
         }
         else
         {
-
+            win.gameObject.SetActive(true);
         }
     }
 }
