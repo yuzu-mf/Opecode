@@ -18,6 +18,10 @@ public class CameraTest : MonoBehaviour
 
         bool isMoving = false;
 
+        Vector3 currentRotation = transform.localEulerAngles;
+        if (currentRotation.x > 180f) currentRotation.x -= 360f;
+        if (currentRotation.y > 180f) currentRotation.y -= 360f;
+
         if (cButton.OnLeft() == true&&isStop==true)
         {
             //eŽw
@@ -33,11 +37,7 @@ public class CameraTest : MonoBehaviour
 
         if (!isMoving && isStop == true)
         {
-            Vector3 currentRotation = transform.localEulerAngles;
-            if (currentRotation.x > 180f)
-                currentRotation.x -= 360f;
-
-            float minX = -20f;
+            float minX = -5f;
             float maxX = 40f;
             //‰º
             if (cButton.OnDown() == true && currentRotation.x < maxX)
