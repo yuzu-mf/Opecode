@@ -13,6 +13,7 @@ public class AnesthesiaButton : MonoBehaviour
     [Header("エフェクト設定")]
     [SerializeField] private ParticleSystem effect1;
     [SerializeField] private ParticleSystem effect2;
+    [SerializeField] private ParticleSystem effect3;
 
     // --- 内部変数 ---
     private bool isButtonLocked = false;
@@ -28,6 +29,8 @@ public class AnesthesiaButton : MonoBehaviour
         // ★ エフェクトが最初から再生されないように停止しておく ★
         if (effect1 != null && effect1.isPlaying) effect1.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
         if (effect2 != null && effect2.isPlaying) effect2.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        if (effect3 != null && effect3.isPlaying) effect3.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+
     }
     public void OnAnesthesiaButtonPressed()
     {
@@ -43,6 +46,8 @@ public class AnesthesiaButton : MonoBehaviour
         isButtonLocked = true;
         if (effect1 != null) effect1.Play();
         if (effect2 != null) effect2.Play();
+        if (effect3 != null) effect3.Play();
+
 
         if (anesthesiaUiManager != null)
             anesthesiaUiManager.StartAnesthesiaVisualization(actualAnesthesiaDuration, actualCooldownDuration);
@@ -61,6 +66,8 @@ public class AnesthesiaButton : MonoBehaviour
         // エフェクトが麻酔時間と連動している場合 (最もシンプルな形)
         if (effect1 != null) effect1.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
         if (effect2 != null) effect2.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        if (effect3 != null) effect3.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+
         Debug.Log("エフェクト停止。");
 
         yield return new WaitForSeconds(actualCooldownDuration);
