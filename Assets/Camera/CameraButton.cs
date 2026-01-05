@@ -100,4 +100,11 @@ public class CameraButton : MonoBehaviour
     {
         return isRight;
     }
+    public void SetFinger(bool set)
+    {
+        isUp = set;
+        isDown = set;
+        isLeft = set;
+        isRight = set;
+    }
 }

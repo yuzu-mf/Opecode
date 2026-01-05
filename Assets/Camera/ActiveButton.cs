@@ -5,8 +5,8 @@ using UnityEngine;
 public class ActiveButton : MonoBehaviour
 {
     public HandManager handmanager;
+    [SerializeField] CameraButton camerabutton;
     public GameObject button;
-    public Transform handTransform;
 
     // Start is called before the first frame update
     void Start()
@@ -28,6 +28,7 @@ public class ActiveButton : MonoBehaviour
         else
         {
             button.SetActive(false);
+            camerabutton.SetFinger(false);
         }
     }
 }
