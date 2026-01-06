@@ -31,7 +31,9 @@ public class UltimateGameManager : MonoBehaviour
     [Header("BGM関係")]
     [SerializeField] private AudioSource BGM1;
     [SerializeField] private AudioSource SE1; // カルテに線引く音
-    [SerializeField] private AudioSource SE2; // 音
+    [SerializeField] private AudioSource SE_KIGU;
+    [SerializeField] private AudioSource SE_HEAL;
+    [SerializeField] private AudioSource SE_GO_RESULT;
 
     private enum Step
     {
@@ -74,9 +76,10 @@ public class UltimateGameManager : MonoBehaviour
                 {
                     Debug.Log("腹切ったでぇ");
                     SoundManager.Instance.PlaySE(SE1);
+                    SoundManager.Instance.PlaySE(SE_HEAL);
+                    PlayParticle(opeSpot.position, splushparticlePrefab);
                     checkImageUi?.StomachCheck();
                     NextStep(Step.Bone, opeSpot.position);
-                    //PlayParticle(opeSpot.position, splushparticlePrefab);
                 }
                 break;
 
@@ -85,8 +88,9 @@ public class UltimateGameManager : MonoBehaviour
                 {
                     Debug.Log("包帯巻いたでぇ");
                     SoundManager.Instance.PlaySE(SE1);
+                    SoundManager.Instance.PlaySE(SE_HEAL);
+                    PlayParticle(opeSpot.position, healParticlePrefab);
                     checkImageUi?.FractureCheck();
-                    //PlayParticle(opeSpot.position, healParticlePrefab);
                     NextStep(Step.Organ, opeSpot.position);
                 }
                 break;
@@ -101,8 +105,9 @@ public class UltimateGameManager : MonoBehaviour
                 {
                     Debug.Log("移植したでぇ");
                     SoundManager.Instance.PlaySE(SE1);
+                    SoundManager.Instance.PlaySE(SE_HEAL);
+                    PlayParticle(opeSpot.position, healParticlePrefab);
                     NextStep(Step.Syringe, opeSpot.position);
-                    //PlayParticle(opeSpot.position, healParticlePrefab);
                     checkImageUi?.TransplantCheck();
                 }
                 break;
@@ -110,9 +115,13 @@ public class UltimateGameManager : MonoBehaviour
             case Step.Syringe:
                 if (syringeEnterScript.IsObjectEnter())
                 {
+                    SoundManager.Instance.PlaySE(SE_HEAL);
+                    SoundManager.Instance.PlaySE(SE_GO_RESULT);
+
+                    PlayParticle(opeSpot.position, healParticlePrefab);
+
                     checkImageUi?.InjectionCheck();
                     RefereeManager.isWinner = true;
-                    //PlayParticle(opeSpot.position, healParticlePrefab);
 
                     Debug.Log("治療完了！ResultScene行くでぇ");
                     SceneManager.LoadScene("ResultScene");
