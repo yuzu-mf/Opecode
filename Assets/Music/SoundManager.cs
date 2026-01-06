@@ -48,11 +48,11 @@ public class SoundManager : MonoBehaviour
     // -------------------------
     // BGMçƒê∂
     // -------------------------
-    public void PlayBGM(AudioClip clip, bool loop = true)
+    public void PlayBGM(AudioSource clip, bool loop = true)
     {
         if (bgmSource.clip == clip) return;
 
-        bgmSource.clip = clip;
+        bgmSource.clip = clip.clip;
         bgmSource.loop = loop;
         bgmSource.volume = bgmVolume;
         bgmSource.Play();
@@ -70,8 +70,8 @@ public class SoundManager : MonoBehaviour
     // -------------------------
     // SEçƒê∂
     // -------------------------
-    public void PlaySE(AudioClip clip)
+    public void PlaySE(AudioSource clip)
     {
-        seSource.PlayOneShot(clip, seVolume);
+        seSource.PlayOneShot(clip.clip, seVolume);
     }
 }

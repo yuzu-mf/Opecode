@@ -28,6 +28,10 @@ public class UltimateGameManager : MonoBehaviour
 
     private GameObject currentWoundParticle;
 
+    [Header("BGM関係")]
+    [SerializeField] private AudioSource BGM1;
+    [SerializeField] private AudioSource SE1;
+
     private enum Step
     {
         WaitStart,
@@ -56,6 +60,8 @@ public class UltimateGameManager : MonoBehaviour
     {
         currentStep = Step.Mes;
         Debug.Log("ゲーム開始待機中...");
+
+        SoundManager.Instance.PlayBGM(BGM1);
     }
 
     private void Update()
