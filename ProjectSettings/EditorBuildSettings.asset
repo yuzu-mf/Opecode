@@ -4,5 +4,21 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
-  m_configObjects: {}
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/KaoruScene.unity
+    guid: 09b7da85324ca5b4d86f5aaf4e631976
+  - enabled: 1
+    path: Assets/SceneChange/TitleScene.unity
+    guid: e02905cd18669d64faf4187aec172d22
+  - enabled: 1
+    path: Assets/SceneChange/Play2Scene.unity
+    guid: 32ab7c211042ca74dbb88643afb58187
+  - enabled: 1
+    path: Assets/SceneChange/ResultScene.unity
+    guid: d5ae08d0c961a544bbcda5a37adaa502
+  - enabled: 0
+    path: Assets/Scenes/OmoteScene.unity
+    guid: 73c22844c29876244b3fc68395eab79b
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 87876aec832694d44b896745311a0526, type: 2}
