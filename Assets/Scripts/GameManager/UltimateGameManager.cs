@@ -30,7 +30,8 @@ public class UltimateGameManager : MonoBehaviour
 
     [Header("BGMä÷åW")]
     [SerializeField] private AudioSource BGM1;
-    [SerializeField] private AudioSource SE1;
+    [SerializeField] private AudioSource SE1; // ÉJÉãÉeÇ…ê¸à¯Ç≠âπ
+    [SerializeField] private AudioSource SE2; // âπ
 
     private enum Step
     {
@@ -72,6 +73,7 @@ public class UltimateGameManager : MonoBehaviour
                 if (skinDeleterScript.IsObjectEnter())
                 {
                     Debug.Log("ï†êÿÇ¡ÇΩÇ≈Ç•");
+                    SoundManager.Instance.PlaySE(SE1);
                     checkImageUi?.StomachCheck();
                     NextStep(Step.Bone, opeSpot.position);
                     //PlayParticle(opeSpot.position, splushparticlePrefab);
@@ -82,6 +84,7 @@ public class UltimateGameManager : MonoBehaviour
                 if (houtaiEnterScript.IsObjectEnter())
                 {
                     Debug.Log("ïÔë—ä™Ç¢ÇΩÇ≈Ç•");
+                    SoundManager.Instance.PlaySE(SE1);
                     checkImageUi?.FractureCheck();
                     //PlayParticle(opeSpot.position, healParticlePrefab);
                     NextStep(Step.Organ, opeSpot.position);
@@ -97,6 +100,7 @@ public class UltimateGameManager : MonoBehaviour
                 if (isNewOrganEnter && isOrganExit)
                 {
                     Debug.Log("à⁄êAÇµÇΩÇ≈Ç•");
+                    SoundManager.Instance.PlaySE(SE1);
                     NextStep(Step.Syringe, opeSpot.position);
                     //PlayParticle(opeSpot.position, healParticlePrefab);
                     checkImageUi?.TransplantCheck();

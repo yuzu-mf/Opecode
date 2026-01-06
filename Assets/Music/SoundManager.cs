@@ -27,7 +27,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioSource seSource;
 
     [Header("Volume")]
-    [Range(0f, 1f)] public float bgmVolume = 0.5f;
+    [Range(0f, 1f)] public float bgmVolume = 0.3f;
     [Range(0f, 1f)] public float seVolume = 0.5f;
 
     private void Awake()
