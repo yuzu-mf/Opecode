@@ -138,16 +138,30 @@ public class UltimateGameManager : MonoBehaviour
         Debug.Log($"{next} ステップへ移行");
         currentStep = next;
 
-        if (currentWoundParticle != null)
-            Destroy(currentWoundParticle);
+        //if (currentWoundParticle != null)
+        //    Destroy(currentWoundParticle);
 
-        currentWoundParticle = Instantiate(woundParticlePrefab, woundPos, Quaternion.identity);
+        //currentWoundParticle = Instantiate(woundParticlePrefab, woundPos, Quaternion.identity);
+        if (currentWoundParticle != null)
+        {
+            Destroy(currentWoundParticle);
+            currentWoundParticle = null;
+        }
+
+        currentWoundParticle =
+            Instantiate(woundParticlePrefab, woundPos, Quaternion.identity);
     }
 
     private void PlayParticle(Vector3 pos, GameObject effect)
     {
-        if (effect != null) Destroy(effect);
-        Instantiate(effect, pos, Quaternion.identity);
+        //if (effect != null) Destroy(effect);
+        //Instantiate(effect, pos, Quaternion.identity);
+        if (effect == null) return;
+
+        GameObject instance =
+            Instantiate(effect, pos, Quaternion.identity);
+
+        Destroy(instance, 2f); // ← パーティクル寿命
     }
 
 
