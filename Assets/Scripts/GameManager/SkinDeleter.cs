@@ -13,6 +13,13 @@ public class SkinDeleter : MonoBehaviour
             Destroy(gameObject);
         }
     }
+    public bool ConsumeObjectEnter() // ƒCƒxƒ“ƒgÁ”ï
+    {
+        if (!isObjectEnter) return false;
+
+        isObjectEnter = false;
+        return true;
+    }
 
     public bool IsObjectEnter()
     {

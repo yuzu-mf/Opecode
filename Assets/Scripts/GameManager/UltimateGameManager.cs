@@ -72,7 +72,7 @@ public class UltimateGameManager : MonoBehaviour
         switch (currentStep)
         {
             case Step.Mes:
-                if (skinDeleterScript.IsObjectEnter())
+                if (skinDeleterScript.ConsumeObjectEnter())
                 {
                     Debug.Log("ï†êÿÇ¡ÇΩÇ≈Ç•");
                     SoundManager.Instance.PlaySE(SE1);
