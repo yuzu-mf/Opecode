@@ -21,8 +21,8 @@ public class LeapObjectActive : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //true•‰‚¯ falseŸ‚¿
-        if (result == true)
+        //true‚©‚¿ false‚Ü‚¯
+        if (result.Judge() == false)
         {
             lose.gameObject.SetActive(true);
         }

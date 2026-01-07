@@ -579,6 +579,7 @@ GameObject:
   - component: {fileID: 124195578}
   - component: {fileID: 124195577}
   - component: {fileID: 124195579}
+  - component: {fileID: 124195580}
   m_Layer: 0
   m_Name: OpeSpot
   m_TagString: opeSpot
@@ -656,6 +657,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1abd1f2812874724289c2104f9c51b0c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &124195580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 124195572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbb93bc25399d604ba0f91364462b099, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1001 &126622510
@@ -6145,7 +6158,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: 6d57b8d1f7b9e2f49a8e4f455bc13d6d, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -9667,7 +9680,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 919132148818714056}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.261, y: 0.029978156, z: -3.81}
   m_LocalScale: {x: 2.5, y: 2.5, z: 2.5}
   m_ConstrainProportionsScale: 0
@@ -19503,7 +19516,7 @@ SphereCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -23430,6 +23443,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92e5926477a7c0446958215e111d46e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  old: {fileID: 124195580}
 --- !u!64 &7952442093849781158
 MeshCollider:
   m_ObjectHideFlags: 0

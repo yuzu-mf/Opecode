@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class OrganEnter : MonoBehaviour
 {
+    [SerializeField] OldTrigger old;
     private bool isObjectExit = false;
     private Rigidbody rb;
 
@@ -13,16 +14,14 @@ public class OrganEnter : MonoBehaviour
 
         rb.useGravity = false;
     }
-
-    private void OnTriggerExit(Collider other)
+    private void Update()
     {
-        if (other.CompareTag("opeSpot"))
+        if (old.IsOldTrigger() == true)
         {
             rb.useGravity = true;
             isObjectExit = true;
         }
     }
-
     public bool IsObjectExit()
     {
         return isObjectExit;
