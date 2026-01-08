@@ -30,7 +30,7 @@ public class UltimateGameManager : MonoBehaviour
 
     [Header("BGM関係")]
     [SerializeField] private AudioSource BGM1;
-    [SerializeField] private AudioSource SE1; // カルテに線引く音
+    [SerializeField] private AudioSource SE_KARUTE;
     [SerializeField] private AudioSource SE_KIGU;
     [SerializeField] private AudioSource SE_HEAL;
     [SerializeField] private AudioSource SE_GO_RESULT;
@@ -64,7 +64,7 @@ public class UltimateGameManager : MonoBehaviour
         currentStep = Step.Mes;
         Debug.Log("ゲーム開始待機中...");
 
-        SoundManager.Instance.PlayBGM(BGM1);
+        PlayBGM(BGM1);
     }
 
     private void Update()
@@ -75,8 +75,8 @@ public class UltimateGameManager : MonoBehaviour
                 if (skinDeleterScript.ConsumeObjectEnter())
                 {
                     Debug.Log("腹切ったでぇ");
-                    SoundManager.Instance.PlaySE(SE1);
-                    SoundManager.Instance.PlaySE(SE_HEAL);
+                    PlayKaruteSE(SE_KARUTE);
+                    PlayHealSE(SE_HEAL);
                     PlayParticle(opeSpot.position, splushparticlePrefab);
                     checkImageUi?.StomachCheck();
                     NextStep(Step.Bone, opeSpot.position);
@@ -87,8 +87,8 @@ public class UltimateGameManager : MonoBehaviour
                 if (houtaiEnterScript.IsObjectEnter())
                 {
                     Debug.Log("包帯巻いたでぇ");
-                    SoundManager.Instance.PlaySE(SE1);
-                    SoundManager.Instance.PlaySE(SE_HEAL);
+                    PlayKaruteSE(SE_KARUTE);
+                    PlayHealSE(SE_HEAL);
                     PlayParticle(opeSpot.position, healParticlePrefab);
                     checkImageUi?.FractureCheck();
                     NextStep(Step.Organ, opeSpot.position);
@@ -104,8 +104,8 @@ public class UltimateGameManager : MonoBehaviour
                 if (isNewOrganEnter && isOrganExit)
                 {
                     Debug.Log("移植したでぇ");
-                    SoundManager.Instance.PlaySE(SE1);
-                    SoundManager.Instance.PlaySE(SE_HEAL);
+                    PlayKaruteSE(SE_KARUTE);
+                    PlayHealSE(SE_HEAL);
                     PlayParticle(opeSpot.position, healParticlePrefab);
                     NextStep(Step.Syringe, opeSpot.position);
                     checkImageUi?.TransplantCheck();
@@ -115,8 +115,8 @@ public class UltimateGameManager : MonoBehaviour
             case Step.Syringe:
                 if (syringeEnterScript.IsObjectEnter())
                 {
-                    SoundManager.Instance.PlaySE(SE_HEAL);
-                    SoundManager.Instance.PlaySE(SE_GO_RESULT);
+                    PlayHealSE(SE_HEAL);
+                    PlayGoResultSE(SE_GO_RESULT);
 
                     PlayParticle(opeSpot.position, healParticlePrefab);
 
@@ -164,7 +164,29 @@ public class UltimateGameManager : MonoBehaviour
         Destroy(instance, 2f); // ← パーティクル寿命
     }
 
+    public void PlayBGM(AudioSource clip, bool loop = true)
+    {
+        if (BGM1.clip == clip) return;
 
+        BGM1.clip = clip.clip;
+        BGM1.loop = loop;
+        BGM1.Play();
+    }
 
-
+    public void PlayKaruteSE(AudioSource se)
+    {
+        SE_KARUTE.PlayOneShot(se.clip, 0.75f);
+    }
+    public void PlayKiguSE(AudioSource se)
+    {
+        SE_KIGU.PlayOneShot(se.clip, 0.75f);
+    }
+    public void PlayHealSE(AudioSource se)
+    {
+        SE_HEAL.PlayOneShot(se.clip, 0.75f);
+    }
+    public void PlayGoResultSE(AudioSource se)
+    {
+        SE_GO_RESULT.PlayOneShot(se.clip, 0.75f);
+    }
 }

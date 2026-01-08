@@ -24,11 +24,13 @@ public class SoundManager : MonoBehaviour
 
     [Header("Audio Source")]
     [SerializeField] private AudioSource bgmSource;
-    [SerializeField] private AudioSource seSource;
+    [SerializeField] private AudioSource se_karute_ni_sen_hiku_Source;
+    [SerializeField] private AudioSource se_kigu_Source;
 
     [Header("Volume")]
     [Range(0f, 1f)] public float bgmVolume = 0.3f;
-    [Range(0f, 1f)] public float seVolume = 0.5f;
+    [Range(0f, 1f)] public float se_karuteVolume = 0.5f;
+    [Range(0f, 1f)] public float se_kigu_Volume = 0.5f;
 
     private void Awake()
     {
@@ -42,7 +44,7 @@ public class SoundManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         bgmSource.volume = bgmVolume;
-        seSource.volume = seVolume;
+        se_karute_ni_sen_hiku_Source.volume = se_karuteVolume;
     }
 
     // -------------------------
@@ -72,6 +74,6 @@ public class SoundManager : MonoBehaviour
     // -------------------------
     public void PlaySE(AudioSource clip)
     {
-        seSource.PlayOneShot(clip.clip, seVolume);
+        //seSource.PlayOneShot(clip.clip, seVolume);
     }
 }
