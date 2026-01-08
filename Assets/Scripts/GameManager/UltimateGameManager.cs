@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using static UnityEditor.PlayerSettings;
 
 public class UltimateGameManager : MonoBehaviour
 {
@@ -34,6 +35,8 @@ public class UltimateGameManager : MonoBehaviour
     [SerializeField] private AudioSource SE_KIGU;
     [SerializeField] private AudioSource SE_HEAL;
     [SerializeField] private AudioSource SE_GO_RESULT;
+
+    [SerializeField] GameObject organPrefab;
 
     private enum Step
     {
@@ -91,7 +94,15 @@ public class UltimateGameManager : MonoBehaviour
                     PlayHealSE(SE_HEAL);
                     PlayParticle(opeSpot.position, healParticlePrefab);
                     checkImageUi?.FractureCheck();
+
+                    // OrganÇ÷
                     NextStep(Step.Organ, opeSpot.position);
+
+                    if (organPrefab != null)
+                    {
+                        Instantiate(organPrefab, opeSpot.position, Quaternion.identity);
+                        Debug.Log("ëüäÌÉXÉ|Å[ÉìÇµÇΩÇ≈Ç•");
+                    }
                 }
                 break;
 
