@@ -16,6 +16,7 @@ public class ArmSceneTrigger : MonoBehaviour
     }
     public bool GetIsActive()
     {
+        Debug.Log("TrueÇ…Ç»Ç¡ÇΩÇÊÅI");
         return isActive;
     }
     public void  SetIsActive(bool isAct)
