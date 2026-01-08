@@ -7385,7 +7385,7 @@ MonoBehaviour:
   checkImageUi: {fileID: 3168414419485523473}
   startTimer: {fileID: 1437293077}
   BGM1: {fileID: 1470442205}
-  SE1: {fileID: 2064000121}
+  SE_KARUTE: {fileID: 2064000121}
   SE_KIGU: {fileID: 49436219}
   SE_HEAL: {fileID: 1197744373}
   SE_GO_RESULT: {fileID: 1852141}
@@ -17703,9 +17703,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   bgmSource: {fileID: 1470442205}
-  seSource: {fileID: 2064000121}
+  se_karute_ni_sen_hiku_Source: {fileID: 0}
+  se_kigu_Source: {fileID: 0}
   bgmVolume: 0.5
-  seVolume: 0.75
+  se_karuteVolume: 0.5
+  se_kigu_Volume: 0.5
 --- !u!4 &3411606699646131157
 Transform:
   m_ObjectHideFlags: 0
