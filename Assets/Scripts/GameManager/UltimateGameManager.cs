@@ -10,11 +10,10 @@ public class UltimateGameManager : MonoBehaviour
     [SerializeField] Transform opeSpot;
 
     [Header("各判定の座標取得用")]
-    [SerializeField] SkinDeleter skinDeleterScript;     // メスと皮膚
-    [SerializeField] HoutaiEnter houtaiEnterScript;     // 包帯
-    [SerializeField] OrganEnter organEnterScript;       // 古い臓器
-    [SerializeField] NewOrganEnter newOrganEnterScript; // 新しい臓器
-    [SerializeField] SyringeEnter syringeEnterScript;   // 注射器
+    [SerializeField] SkinDeleter skinDeleterScript;         // メスと皮膚
+    [SerializeField] HoutaiEnter houtaiEnterScript;         // 包帯
+    [SerializeField] OpeSpotTrigger opeSpotTriggerScript;   // 移植
+    [SerializeField] SyringeEnter syringeEnterScript;       // 注射器
 
 
     [Header("プレハブ - パーティクル")]
@@ -108,9 +107,9 @@ public class UltimateGameManager : MonoBehaviour
 
             case Step.Organ:
                 // 新しい臓器がエリアに入っているか
-                bool isNewOrganEnter = newOrganEnterScript.IsObjectEnter();
+                bool isNewOrganEnter = opeSpotTriggerScript.IsNewOrganEnter_ToOpeSpot();
                 // 古い臓器がエリアから出ているか
-                bool isOrganExit = organEnterScript.IsObjectExit();
+                bool isOrganExit = opeSpotTriggerScript.IsOrganExist_ToOpeSpot();
 
                 if (isNewOrganEnter && isOrganExit)
                 {
