@@ -577,7 +577,6 @@ GameObject:
   - component: {fileID: 124195573}
   - component: {fileID: 124195574}
   - component: {fileID: 124195578}
-  - component: {fileID: 124195577}
   - component: {fileID: 124195579}
   - component: {fileID: 124195580}
   m_Layer: 0
@@ -623,18 +622,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.07, y: 0.03, z: 0.07}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &124195577
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 124195572}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6db774bc234cd6146b470e4ce3673ef6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &124195578
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -668,7 +655,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 124195572}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cbb93bc25399d604ba0f91364462b099, type: 3}
+  m_Script: {fileID: 11500000, guid: 20205e993faaf154f9969c15d8b32c5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1001 &126622510
@@ -7300,8 +7287,7 @@ MonoBehaviour:
   opeSpot: {fileID: 124195573}
   skinDeleterScript: {fileID: 3469287836549712039}
   houtaiEnterScript: {fileID: 124195578}
-  organEnterScript: {fileID: 1474807964728446004, guid: b1692d6cf73c4ae4ebcb9c52aa3903c6, type: 3}
-  newOrganEnterScript: {fileID: 124195577}
+  opeSpotTriggerScript: {fileID: 124195580}
   syringeEnterScript: {fileID: 124195579}
   healParticlePrefab: {fileID: 269236634998706495, guid: 31485dc76cd10ab4bae23dea4e5d6700, type: 3}
   woundParticlePrefab: {fileID: 5571963186690823113, guid: 5939aad16bcfc124fa85b12bcfdf716c, type: 3}

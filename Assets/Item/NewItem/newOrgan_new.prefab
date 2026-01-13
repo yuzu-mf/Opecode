@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 4107390992832319580}
   - component: {fileID: 2900236421784267766}
   - component: {fileID: 2785866395970267486}
-  - component: {fileID: 1887355714288024700}
   m_Layer: 0
   m_Name: newOrgan_new
   m_TagString: NewOrgan
@@ -136,18 +135,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &1887355714288024700
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4971594610124633245}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6db774bc234cd6146b470e4ce3673ef6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &7760330763481296432
 GameObject:
   m_ObjectHideFlags: 0
