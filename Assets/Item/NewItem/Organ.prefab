@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5826999798578665338}
   - component: {fileID: 6395839414949668410}
   - component: {fileID: 4864993986899101651}
+  - component: {fileID: 3312788920069897894}
   - component: {fileID: 4214101512639532498}
   m_Layer: 0
   m_Name: Organ
@@ -121,6 +122,18 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.4595296
   m_Center: {x: 0.23334073, y: -0.00000004057725, z: -0.2738112}
+--- !u!114 &3312788920069897894
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5742981187167849406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 583f2e65181c5d443beb1fc794969f5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!54 &4214101512639532498
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -144,7 +157,7 @@ Rigidbody:
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
   m_UseGravity: 0
-  m_IsKinematic: 0
+  m_IsKinematic: 1
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0

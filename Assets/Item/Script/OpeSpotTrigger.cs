@@ -11,10 +11,6 @@ public class OpeSpotTrigger : MonoBehaviour
         {
             newOrganEntered = true;
         }
-        else
-        {
-            newOrganEntered = false;
-        }
     }
 
     private void OnTriggerExit(Collider other)
@@ -22,10 +18,6 @@ public class OpeSpotTrigger : MonoBehaviour
         if (other.CompareTag("organ"))
         {
             oldOrganExited = true;
-        }
-        else
-        {
-            oldOrganExited = false;
         }
     }
 

@@ -2335,7 +2335,6 @@ GameObject:
   m_Component:
   - component: {fileID: 514489696}
   - component: {fileID: 514489698}
-  - component: {fileID: 514489697}
   m_Layer: 0
   m_Name: LeftHand
   m_TagString: Untagged
@@ -2358,20 +2357,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 801804095211878947}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &514489697
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 514489695}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b645bf2136c79c14d9b70b808c1aa8ac, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  effect: {fileID: 23875809877094597, guid: 7e8ec0af7c9ae214494e8cae18f2b09f, type: 3}
-  SE_ATTACK: {fileID: 1380163470}
 --- !u!65 &514489698
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4152,7 +4137,6 @@ GameObject:
   m_Component:
   - component: {fileID: 909357135}
   - component: {fileID: 909357136}
-  - component: {fileID: 909357137}
   m_Layer: 0
   m_Name: RightHand
   m_TagString: Untagged
@@ -4196,20 +4180,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15, y: 0.07, z: 0.04}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &909357137
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 909357134}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b645bf2136c79c14d9b70b808c1aa8ac, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  effect: {fileID: 23875809877094597, guid: 7e8ec0af7c9ae214494e8cae18f2b09f, type: 3}
-  SE_ATTACK: {fileID: 1380163470}
 --- !u!198 &929296148 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 7481869009926214084, guid: 7aaffa063ca556e4cba1462879229bed, type: 3}
@@ -9587,7 +9557,7 @@ Transform:
   m_GameObject: {fileID: 919132149047516602}
   serializedVersion: 2
   m_LocalRotation: {x: -0.5095654, y: 0.49024805, z: 0.5095654, w: 0.49024805}
-  m_LocalPosition: {x: 0.0020136647, y: 0.03586575, z: 0.0070818886}
+  m_LocalPosition: {x: -0.0013, y: 0.0332, z: 0}
   m_LocalScale: {x: 2.1999998, y: 2.1399999, z: 0.86}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -15478,7 +15448,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6212117154770331223}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!1 &1683366140129791580
 GameObject:
   m_ObjectHideFlags: 0
@@ -18928,7 +18898,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2392704715254404812}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!1001 &4190715398420723828
 PrefabInstance:
   m_ObjectHideFlags: 0

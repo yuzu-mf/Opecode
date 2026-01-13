@@ -45,7 +45,7 @@ public class StartTimer : MonoBehaviour
             leapThree.gameObject.SetActive(true);
             mocopiThree.gameObject.SetActive(true);
 
-            UnityEngine.Debug.Log(3);
+            //UnityEngine.Debug.Log(3);
         }
         else if(time > 2 )
         {

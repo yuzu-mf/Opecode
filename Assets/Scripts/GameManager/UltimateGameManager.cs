@@ -98,8 +98,8 @@ public class UltimateGameManager : MonoBehaviour
 
                     if (organPrefab != null)
                     {
-                        Instantiate(organPrefab, opeSpot.position, Quaternion.identity);
-                        Debug.Log("臓器スポーンしたでぇ");
+                        //Instantiate(organPrefab, opeSpot.position, Quaternion.identity);
+                        //Debug.Log("臓器スポーンしたでぇ");
                     }
                 }
                 break;
@@ -108,9 +108,9 @@ public class UltimateGameManager : MonoBehaviour
                 // 新しい臓器がエリアに入っているか
                 bool isNewOrganEnter = opeSpotTriggerScript.IsNewOrganEnter_ToOpeSpot();
                 // 古い臓器がエリアから出ているか
-                bool isOrganExit = opeSpotTriggerScript.IsOrganExist_ToOpeSpot();
+                //bool isOrganExit = opeSpotTriggerScript.IsOrganExist_ToOpeSpot();
 
-                if (isNewOrganEnter && isOrganExit)
+                if (isNewOrganEnter)
                 {
                     Debug.Log("移植したでぇ");
                     PlayKaruteSE(SE_KARUTE);
