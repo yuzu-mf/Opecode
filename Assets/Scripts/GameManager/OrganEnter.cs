@@ -1,22 +1,23 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Security.Cryptography;
 using UnityEngine;
 
 public class OrganEnter : MonoBehaviour
 {
-    [SerializeField] OldTrigger old;
+    private OldTrigger old;
     private bool isObjectExit = false;
     private Rigidbody rb;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
-
+        old = GetComponent<OldTrigger>();
         rb.useGravity = false;
     }
     private void Update()
     {
-        if (old.IsOldTrigger() == true)
+        if (old != null && old.IsOldTrigger())
         {
             rb.useGravity = true;
             isObjectExit = true;
