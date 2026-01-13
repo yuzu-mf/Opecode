@@ -17,7 +17,6 @@ public class TitleChanger : MonoBehaviour
 
     private void Update()
     {
-        
         if (armscene.GetIsActive() == true && isPush == true)
         {
             openDoor -= Time.deltaTime;
@@ -25,7 +24,6 @@ public class TitleChanger : MonoBehaviour
             titleAnim.Play("TitleCamera");
             startImg.gameObject.SetActive(false);
             endImg.gameObject.SetActive(false);
-            Debug.Log("ドアドア");
             if (openDoor<0)
             {
                 SceneManager.LoadScene("Play2Scene");
@@ -40,7 +38,6 @@ public class TitleChanger : MonoBehaviour
     }
     public void OnPush()
     {
-        Debug.Log("押した");
         isPush = true;
     }
     public void OnPushEnd()
